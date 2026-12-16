@@ -54,8 +54,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/1.png",
-      "large": "https://images.pokemontcg.io/tk2b/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-1/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-1/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-1/large"
     },
     "tcgdexId": "tk-ex-m-1",
     "variants": {
@@ -120,8 +121,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/2.png",
-      "large": "https://images.pokemontcg.io/tk2b/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-2/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-2/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-2/large"
     },
     "tcgdexId": "tk-ex-m-2",
     "variants": {
@@ -190,8 +192,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/3.png",
-      "large": "https://images.pokemontcg.io/tk2b/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-3/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-3/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-3/large"
     },
     "tcgdexId": "tk-ex-m-3",
     "variants": {
@@ -258,8 +261,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/4.png",
-      "large": "https://images.pokemontcg.io/tk2b/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-4/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-4/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-4/large"
     },
     "tcgdexId": "tk-ex-m-4",
     "variants": {
@@ -324,8 +328,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/5.png",
-      "large": "https://images.pokemontcg.io/tk2b/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-5/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-5/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-5/large"
     },
     "tcgdexId": "tk-ex-m-5",
     "variants": {
@@ -393,8 +398,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/6.png",
-      "large": "https://images.pokemontcg.io/tk2b/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-6/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-6/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-6/large"
     },
     "tcgdexId": "tk-ex-m-6",
     "variants": {
@@ -459,8 +465,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/7.png",
-      "large": "https://images.pokemontcg.io/tk2b/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-7/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-7/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-7/large"
     },
     "tcgdexId": "tk-ex-m-7",
     "variants": {
@@ -488,8 +495,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/8.png",
-      "large": "https://images.pokemontcg.io/tk2b/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-8/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-8/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-8/large"
     },
     "tcgdexId": "tk-ex-m-8",
     "variants": {
@@ -518,8 +526,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/9.png",
-      "large": "https://images.pokemontcg.io/tk2b/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-9/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-9/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-9/large"
     },
     "tcgdexId": "tk-ex-m-9",
     "variants": {
@@ -548,8 +557,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/10.png",
-      "large": "https://images.pokemontcg.io/tk2b/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-10/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-10/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-10/large"
     },
     "tcgdexId": "tk-ex-m-10",
     "variants": {
@@ -574,8 +584,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/11.png",
-      "large": "https://images.pokemontcg.io/tk2b/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-11/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-11/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-11/large"
     },
     "tcgdexId": "tk-ex-m-11",
     "variants": {
@@ -600,8 +611,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk2b/12.png",
-      "large": "https://images.pokemontcg.io/tk2b/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk2b-12/small",
+      "medium": "https://images.scrydex.com/pokemon/tk2b-12/medium",
+      "large": "https://images.scrydex.com/pokemon/tk2b-12/large"
     },
     "tcgdexId": "tk-ex-m-12",
     "variants": {

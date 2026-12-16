@@ -54,8 +54,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/fut20/1.png",
-      "large": "https://images.pokemontcg.io/fut20/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/fut20-1/small",
+      "medium": "https://images.scrydex.com/pokemon/fut20-1/medium",
+      "large": "https://images.scrydex.com/pokemon/fut20-1/large"
     },
     "tcgdexId": "fut2020-1",
     "variants": {
@@ -120,8 +121,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/fut20/2.png",
-      "large": "https://images.pokemontcg.io/fut20/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/fut20-2/small",
+      "medium": "https://images.scrydex.com/pokemon/fut20-2/medium",
+      "large": "https://images.scrydex.com/pokemon/fut20-2/large"
     },
     "tcgdexId": "fut2020-2",
     "variants": {
@@ -187,8 +189,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/fut20/3.png",
-      "large": "https://images.pokemontcg.io/fut20/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/fut20-3/small",
+      "medium": "https://images.scrydex.com/pokemon/fut20-3/medium",
+      "large": "https://images.scrydex.com/pokemon/fut20-3/large"
     },
     "tcgdexId": "fut2020-3",
     "variants": {
@@ -253,8 +256,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/fut20/4.png",
-      "large": "https://images.pokemontcg.io/fut20/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/fut20-4/small",
+      "medium": "https://images.scrydex.com/pokemon/fut20-4/medium",
+      "large": "https://images.scrydex.com/pokemon/fut20-4/large"
     },
     "tcgdexId": "fut2020-4",
     "variants": {
@@ -319,8 +323,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/fut20/5.png",
-      "large": "https://images.pokemontcg.io/fut20/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/fut20-5/small",
+      "medium": "https://images.scrydex.com/pokemon/fut20-5/medium",
+      "large": "https://images.scrydex.com/pokemon/fut20-5/large"
     },
     "tcgdexId": "fut2020-5",
     "variants": {

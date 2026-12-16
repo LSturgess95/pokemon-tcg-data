@@ -49,8 +49,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/1.png",
-      "large": "https://images.pokemontcg.io/swsh11/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-1/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-1/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-1/large"
     },
     "tcgdexId": "swsh11-001",
     "variants": {
@@ -114,8 +115,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/2.png",
-      "large": "https://images.pokemontcg.io/swsh11/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-2/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-2/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-2/large"
     },
     "tcgdexId": "swsh11-002",
     "variants": {
@@ -186,8 +188,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/3.png",
-      "large": "https://images.pokemontcg.io/swsh11/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-3/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-3/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-3/large"
     },
     "tcgdexId": "swsh11-003",
     "variants": {
@@ -248,8 +251,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/4.png",
-      "large": "https://images.pokemontcg.io/swsh11/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-4/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-4/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-4/large"
     },
     "tcgdexId": "swsh11-004",
     "variants": {
@@ -316,8 +320,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/5.png",
-      "large": "https://images.pokemontcg.io/swsh11/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-5/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-5/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-5/large"
     },
     "tcgdexId": "swsh11-005",
     "variants": {
@@ -389,8 +394,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/6.png",
-      "large": "https://images.pokemontcg.io/swsh11/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-6/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-6/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-6/large"
     },
     "tcgdexId": "swsh11-006",
     "variants": {
@@ -463,8 +469,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/7.png",
-      "large": "https://images.pokemontcg.io/swsh11/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-7/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-7/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-7/large"
     },
     "tcgdexId": "swsh11-007",
     "variants": {
@@ -530,8 +537,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/8.png",
-      "large": "https://images.pokemontcg.io/swsh11/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-8/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-8/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-8/large"
     },
     "tcgdexId": "swsh11-008",
     "variants": {
@@ -604,8 +612,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/9.png",
-      "large": "https://images.pokemontcg.io/swsh11/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-9/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-9/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-9/large"
     },
     "tcgdexId": "swsh11-009",
     "variants": {
@@ -675,8 +684,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/10.png",
-      "large": "https://images.pokemontcg.io/swsh11/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-10/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-10/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-10/large"
     },
     "tcgdexId": "swsh11-010",
     "variants": {
@@ -736,8 +746,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/11.png",
-      "large": "https://images.pokemontcg.io/swsh11/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-11/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-11/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-11/large"
     },
     "tcgdexId": "swsh11-011",
     "variants": {
@@ -799,8 +810,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/12.png",
-      "large": "https://images.pokemontcg.io/swsh11/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-12/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-12/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-12/large"
     },
     "tcgdexId": "swsh11-012",
     "variants": {
@@ -868,8 +880,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/13.png",
-      "large": "https://images.pokemontcg.io/swsh11/13_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-13/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-13/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-13/large"
     },
     "tcgdexId": "swsh11-013",
     "variants": {
@@ -929,8 +942,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/14.png",
-      "large": "https://images.pokemontcg.io/swsh11/14_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-14/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-14/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-14/large"
     },
     "tcgdexId": "swsh11-014",
     "variants": {
@@ -998,8 +1012,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/15.png",
-      "large": "https://images.pokemontcg.io/swsh11/15_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-15/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-15/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-15/large"
     },
     "tcgdexId": "swsh11-015",
     "variants": {
@@ -1060,8 +1075,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/16.png",
-      "large": "https://images.pokemontcg.io/swsh11/16_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-16/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-16/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-16/large"
     },
     "tcgdexId": "swsh11-016",
     "variants": {
@@ -1130,8 +1146,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/17.png",
-      "large": "https://images.pokemontcg.io/swsh11/17_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-17/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-17/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-17/large"
     },
     "tcgdexId": "swsh11-017",
     "variants": {
@@ -1192,8 +1209,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/18.png",
-      "large": "https://images.pokemontcg.io/swsh11/18_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-18/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-18/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-18/large"
     },
     "tcgdexId": "swsh11-018",
     "variants": {
@@ -1256,8 +1274,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/19.png",
-      "large": "https://images.pokemontcg.io/swsh11/19_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-19/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-19/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-19/large"
     },
     "tcgdexId": "swsh11-019",
     "variants": {
@@ -1323,8 +1342,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/20.png",
-      "large": "https://images.pokemontcg.io/swsh11/20_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-20/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-20/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-20/large"
     },
     "tcgdexId": "swsh11-020",
     "variants": {
@@ -1396,8 +1416,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/21.png",
-      "large": "https://images.pokemontcg.io/swsh11/21_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-21/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-21/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-21/large"
     },
     "tcgdexId": "swsh11-021",
     "variants": {
@@ -1468,8 +1489,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/22.png",
-      "large": "https://images.pokemontcg.io/swsh11/22_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-22/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-22/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-22/large"
     },
     "tcgdexId": "swsh11-022",
     "variants": {
@@ -1540,8 +1562,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/23.png",
-      "large": "https://images.pokemontcg.io/swsh11/23_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-23/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-23/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-23/large"
     },
     "tcgdexId": "swsh11-023",
     "variants": {
@@ -1601,8 +1624,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/24.png",
-      "large": "https://images.pokemontcg.io/swsh11/24_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-24/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-24/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-24/large"
     },
     "tcgdexId": "swsh11-024",
     "variants": {
@@ -1663,8 +1687,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/25.png",
-      "large": "https://images.pokemontcg.io/swsh11/25_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-25/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-25/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-25/large"
     },
     "tcgdexId": "swsh11-025",
     "variants": {
@@ -1731,8 +1756,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/26.png",
-      "large": "https://images.pokemontcg.io/swsh11/26_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-26/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-26/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-26/large"
     },
     "tcgdexId": "swsh11-026",
     "variants": {
@@ -1804,8 +1830,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/27.png",
-      "large": "https://images.pokemontcg.io/swsh11/27_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-27/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-27/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-27/large"
     },
     "tcgdexId": "swsh11-027",
     "variants": {
@@ -1866,8 +1893,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/28.png",
-      "large": "https://images.pokemontcg.io/swsh11/28_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-28/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-28/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-28/large"
     },
     "tcgdexId": "swsh11-028",
     "variants": {
@@ -1935,8 +1963,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/29.png",
-      "large": "https://images.pokemontcg.io/swsh11/29_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-29/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-29/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-29/large"
     },
     "tcgdexId": "swsh11-029",
     "variants": {
@@ -1996,8 +2025,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/30.png",
-      "large": "https://images.pokemontcg.io/swsh11/30_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-30/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-30/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-30/large"
     },
     "tcgdexId": "swsh11-030",
     "variants": {
@@ -2072,8 +2102,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/31.png",
-      "large": "https://images.pokemontcg.io/swsh11/31_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-31/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-31/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-31/large"
     },
     "tcgdexId": "swsh11-031",
     "variants": {
@@ -2144,8 +2175,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/32.png",
-      "large": "https://images.pokemontcg.io/swsh11/32_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-32/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-32/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-32/large"
     },
     "tcgdexId": "swsh11-032",
     "variants": {
@@ -2215,8 +2247,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/33.png",
-      "large": "https://images.pokemontcg.io/swsh11/33_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-33/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-33/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-33/large"
     },
     "tcgdexId": "swsh11-033",
     "variants": {
@@ -2285,8 +2318,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/34.png",
-      "large": "https://images.pokemontcg.io/swsh11/34_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-34/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-34/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-34/large"
     },
     "tcgdexId": "swsh11-034",
     "variants": {
@@ -2346,8 +2380,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/35.png",
-      "large": "https://images.pokemontcg.io/swsh11/35_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-35/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-35/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-35/large"
     },
     "tcgdexId": "swsh11-035",
     "variants": {
@@ -2417,8 +2452,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/36.png",
-      "large": "https://images.pokemontcg.io/swsh11/36_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-36/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-36/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-36/large"
     },
     "tcgdexId": "swsh11-036",
     "variants": {
@@ -2484,8 +2520,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/37.png",
-      "large": "https://images.pokemontcg.io/swsh11/37_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-37/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-37/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-37/large"
     },
     "tcgdexId": "swsh11-037",
     "variants": {
@@ -2552,8 +2589,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/38.png",
-      "large": "https://images.pokemontcg.io/swsh11/38_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-38/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-38/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-38/large"
     },
     "tcgdexId": "swsh11-038",
     "variants": {
@@ -2625,8 +2663,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/39.png",
-      "large": "https://images.pokemontcg.io/swsh11/39_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-39/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-39/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-39/large"
     },
     "tcgdexId": "swsh11-039",
     "variants": {
@@ -2693,8 +2732,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/40.png",
-      "large": "https://images.pokemontcg.io/swsh11/40_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-40/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-40/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-40/large"
     },
     "tcgdexId": "swsh11-040",
     "variants": {
@@ -2763,8 +2803,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/41.png",
-      "large": "https://images.pokemontcg.io/swsh11/41_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-41/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-41/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-41/large"
     },
     "tcgdexId": "swsh11-041",
     "variants": {
@@ -2837,8 +2878,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/42.png",
-      "large": "https://images.pokemontcg.io/swsh11/42_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-42/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-42/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-42/large"
     },
     "tcgdexId": "swsh11-042",
     "variants": {
@@ -2911,8 +2953,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/43.png",
-      "large": "https://images.pokemontcg.io/swsh11/43_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-43/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-43/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-43/large"
     },
     "tcgdexId": "swsh11-043",
     "variants": {
@@ -2967,8 +3010,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/44.png",
-      "large": "https://images.pokemontcg.io/swsh11/44_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-44/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-44/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-44/large"
     },
     "tcgdexId": "swsh11-044",
     "variants": {
@@ -3033,8 +3077,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/45.png",
-      "large": "https://images.pokemontcg.io/swsh11/45_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-45/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-45/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-45/large"
     },
     "tcgdexId": "swsh11-045",
     "variants": {
@@ -3100,8 +3145,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/46.png",
-      "large": "https://images.pokemontcg.io/swsh11/46_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-46/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-46/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-46/large"
     },
     "tcgdexId": "swsh11-046",
     "variants": {
@@ -3177,8 +3223,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/47.png",
-      "large": "https://images.pokemontcg.io/swsh11/47_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-47/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-47/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-47/large"
     },
     "tcgdexId": "swsh11-047",
     "variants": {
@@ -3251,8 +3298,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/48.png",
-      "large": "https://images.pokemontcg.io/swsh11/48_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-48/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-48/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-48/large"
     },
     "tcgdexId": "swsh11-048",
     "variants": {
@@ -3323,8 +3371,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/49.png",
-      "large": "https://images.pokemontcg.io/swsh11/49_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-49/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-49/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-49/large"
     },
     "tcgdexId": "swsh11-049",
     "variants": {
@@ -3390,8 +3439,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/50.png",
-      "large": "https://images.pokemontcg.io/swsh11/50_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-50/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-50/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-50/large"
     },
     "tcgdexId": "swsh11-050",
     "variants": {
@@ -3461,8 +3511,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/51.png",
-      "large": "https://images.pokemontcg.io/swsh11/51_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-51/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-51/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-51/large"
     },
     "tcgdexId": "swsh11-051",
     "variants": {
@@ -3531,8 +3582,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/52.png",
-      "large": "https://images.pokemontcg.io/swsh11/52_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-52/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-52/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-52/large"
     },
     "tcgdexId": "swsh11-052",
     "variants": {
@@ -3601,8 +3653,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/53.png",
-      "large": "https://images.pokemontcg.io/swsh11/53_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-53/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-53/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-53/large"
     },
     "tcgdexId": "swsh11-053",
     "variants": {
@@ -3672,8 +3725,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/54.png",
-      "large": "https://images.pokemontcg.io/swsh11/54_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-54/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-54/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-54/large"
     },
     "tcgdexId": "swsh11-054",
     "variants": {
@@ -3743,8 +3797,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/55.png",
-      "large": "https://images.pokemontcg.io/swsh11/55_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-55/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-55/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-55/large"
     },
     "tcgdexId": "swsh11-055",
     "variants": {
@@ -3817,8 +3872,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/56.png",
-      "large": "https://images.pokemontcg.io/swsh11/56_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-56/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-56/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-56/large"
     },
     "tcgdexId": "swsh11-056",
     "variants": {
@@ -3891,8 +3947,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/57.png",
-      "large": "https://images.pokemontcg.io/swsh11/57_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-57/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-57/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-57/large"
     },
     "tcgdexId": "swsh11-057",
     "variants": {
@@ -3960,8 +4017,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/58.png",
-      "large": "https://images.pokemontcg.io/swsh11/58_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-58/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-58/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-58/large"
     },
     "tcgdexId": "swsh11-058",
     "variants": {
@@ -4030,8 +4088,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/59.png",
-      "large": "https://images.pokemontcg.io/swsh11/59_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-59/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-59/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-59/large"
     },
     "tcgdexId": "swsh11-059",
     "variants": {
@@ -4100,8 +4159,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/60.png",
-      "large": "https://images.pokemontcg.io/swsh11/60_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-60/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-60/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-60/large"
     },
     "tcgdexId": "swsh11-060",
     "variants": {
@@ -4171,8 +4231,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/61.png",
-      "large": "https://images.pokemontcg.io/swsh11/61_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-61/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-61/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-61/large"
     },
     "tcgdexId": "swsh11-061",
     "variants": {
@@ -4242,8 +4303,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/62.png",
-      "large": "https://images.pokemontcg.io/swsh11/62_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-62/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-62/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-62/large"
     },
     "tcgdexId": "swsh11-062",
     "variants": {
@@ -4311,8 +4373,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/63.png",
-      "large": "https://images.pokemontcg.io/swsh11/63_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-63/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-63/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-63/large"
     },
     "tcgdexId": "swsh11-063",
     "variants": {
@@ -4374,8 +4437,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/64.png",
-      "large": "https://images.pokemontcg.io/swsh11/64_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-64/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-64/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-64/large"
     },
     "tcgdexId": "swsh11-064",
     "variants": {
@@ -4442,8 +4506,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/65.png",
-      "large": "https://images.pokemontcg.io/swsh11/65_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-65/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-65/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-65/large"
     },
     "tcgdexId": "swsh11-065",
     "variants": {
@@ -4515,8 +4580,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/66.png",
-      "large": "https://images.pokemontcg.io/swsh11/66_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-66/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-66/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-66/large"
     },
     "tcgdexId": "swsh11-066",
     "variants": {
@@ -4591,8 +4657,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/67.png",
-      "large": "https://images.pokemontcg.io/swsh11/67_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-67/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-67/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-67/large"
     },
     "tcgdexId": "swsh11-067",
     "variants": {
@@ -4667,8 +4734,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/68.png",
-      "large": "https://images.pokemontcg.io/swsh11/68_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-68/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-68/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-68/large"
     },
     "tcgdexId": "swsh11-068",
     "variants": {
@@ -4739,8 +4807,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/69.png",
-      "large": "https://images.pokemontcg.io/swsh11/69_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-69/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-69/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-69/large"
     },
     "tcgdexId": "swsh11-069",
     "variants": {
@@ -4812,8 +4881,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/70.png",
-      "large": "https://images.pokemontcg.io/swsh11/70_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-70/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-70/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-70/large"
     },
     "tcgdexId": "swsh11-070",
     "variants": {
@@ -4881,8 +4951,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/71.png",
-      "large": "https://images.pokemontcg.io/swsh11/71_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-71/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-71/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-71/large"
     },
     "tcgdexId": "swsh11-071",
     "variants": {
@@ -4949,8 +5020,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/72.png",
-      "large": "https://images.pokemontcg.io/swsh11/72_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-72/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-72/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-72/large"
     },
     "tcgdexId": "swsh11-072",
     "variants": {
@@ -5022,8 +5094,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/73.png",
-      "large": "https://images.pokemontcg.io/swsh11/73_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-73/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-73/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-73/large"
     },
     "tcgdexId": "swsh11-073",
     "variants": {
@@ -5097,8 +5170,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/74.png",
-      "large": "https://images.pokemontcg.io/swsh11/74_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-74/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-74/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-74/large"
     },
     "tcgdexId": "swsh11-074",
     "variants": {
@@ -5171,8 +5245,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/75.png",
-      "large": "https://images.pokemontcg.io/swsh11/75_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-75/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-75/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-75/large"
     },
     "tcgdexId": "swsh11-075",
     "variants": {
@@ -5244,8 +5319,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/76.png",
-      "large": "https://images.pokemontcg.io/swsh11/76_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-76/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-76/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-76/large"
     },
     "tcgdexId": "swsh11-076",
     "variants": {
@@ -5311,8 +5387,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/77.png",
-      "large": "https://images.pokemontcg.io/swsh11/77_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-77/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-77/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-77/large"
     },
     "tcgdexId": "swsh11-077",
     "variants": {
@@ -5388,8 +5465,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/78.png",
-      "large": "https://images.pokemontcg.io/swsh11/78_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-78/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-78/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-78/large"
     },
     "tcgdexId": "swsh11-078",
     "variants": {
@@ -5454,8 +5532,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/79.png",
-      "large": "https://images.pokemontcg.io/swsh11/79_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-79/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-79/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-79/large"
     },
     "tcgdexId": "swsh11-079",
     "variants": {
@@ -5528,8 +5607,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/80.png",
-      "large": "https://images.pokemontcg.io/swsh11/80_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-80/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-80/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-80/large"
     },
     "tcgdexId": "swsh11-080",
     "variants": {
@@ -5603,8 +5683,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/81.png",
-      "large": "https://images.pokemontcg.io/swsh11/81_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-81/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-81/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-81/large"
     },
     "tcgdexId": "swsh11-081",
     "variants": {
@@ -5674,8 +5755,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/82.png",
-      "large": "https://images.pokemontcg.io/swsh11/82_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-82/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-82/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-82/large"
     },
     "tcgdexId": "swsh11-082",
     "variants": {
@@ -5734,8 +5816,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/83.png",
-      "large": "https://images.pokemontcg.io/swsh11/83_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-83/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-83/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-83/large"
     },
     "tcgdexId": "swsh11-083",
     "variants": {
@@ -5803,8 +5886,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/84.png",
-      "large": "https://images.pokemontcg.io/swsh11/84_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-84/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-84/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-84/large"
     },
     "tcgdexId": "swsh11-084",
     "variants": {
@@ -5874,8 +5958,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/85.png",
-      "large": "https://images.pokemontcg.io/swsh11/85_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-85/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-85/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-85/large"
     },
     "tcgdexId": "swsh11-085",
     "variants": {
@@ -5936,8 +6021,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/86.png",
-      "large": "https://images.pokemontcg.io/swsh11/86_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-86/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-86/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-86/large"
     },
     "tcgdexId": "swsh11-086",
     "variants": {
@@ -6009,8 +6095,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/87.png",
-      "large": "https://images.pokemontcg.io/swsh11/87_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-87/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-87/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-87/large"
     },
     "tcgdexId": "swsh11-087",
     "variants": {
@@ -6077,8 +6164,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/88.png",
-      "large": "https://images.pokemontcg.io/swsh11/88_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-88/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-88/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-88/large"
     },
     "tcgdexId": "swsh11-088",
     "variants": {
@@ -6142,8 +6230,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/89.png",
-      "large": "https://images.pokemontcg.io/swsh11/89_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-89/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-89/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-89/large"
     },
     "tcgdexId": "swsh11-089",
     "variants": {
@@ -6218,8 +6307,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/90.png",
-      "large": "https://images.pokemontcg.io/swsh11/90_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-90/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-90/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-90/large"
     },
     "tcgdexId": "swsh11-090",
     "variants": {
@@ -6292,8 +6382,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/91.png",
-      "large": "https://images.pokemontcg.io/swsh11/91_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-91/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-91/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-91/large"
     },
     "tcgdexId": "swsh11-091",
     "variants": {
@@ -6365,8 +6456,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/92.png",
-      "large": "https://images.pokemontcg.io/swsh11/92_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-92/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-92/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-92/large"
     },
     "tcgdexId": "swsh11-092",
     "variants": {
@@ -6438,8 +6530,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/93.png",
-      "large": "https://images.pokemontcg.io/swsh11/93_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-93/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-93/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-93/large"
     },
     "tcgdexId": "swsh11-093",
     "variants": {
@@ -6507,8 +6600,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/94.png",
-      "large": "https://images.pokemontcg.io/swsh11/94_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-94/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-94/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-94/large"
     },
     "tcgdexId": "swsh11-094",
     "variants": {
@@ -6568,8 +6662,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/95.png",
-      "large": "https://images.pokemontcg.io/swsh11/95_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-95/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-95/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-95/large"
     },
     "tcgdexId": "swsh11-095",
     "variants": {
@@ -6629,8 +6724,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/96.png",
-      "large": "https://images.pokemontcg.io/swsh11/96_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-96/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-96/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-96/large"
     },
     "tcgdexId": "swsh11-096",
     "variants": {
@@ -6693,8 +6789,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/97.png",
-      "large": "https://images.pokemontcg.io/swsh11/97_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-97/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-97/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-97/large"
     },
     "tcgdexId": "swsh11-097",
     "variants": {
@@ -6766,8 +6863,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/98.png",
-      "large": "https://images.pokemontcg.io/swsh11/98_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-98/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-98/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-98/large"
     },
     "tcgdexId": "swsh11-098",
     "variants": {
@@ -6827,8 +6925,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/99.png",
-      "large": "https://images.pokemontcg.io/swsh11/99_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-99/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-99/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-99/large"
     },
     "tcgdexId": "swsh11-099",
     "variants": {
@@ -6886,8 +6985,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/100.png",
-      "large": "https://images.pokemontcg.io/swsh11/100_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-100/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-100/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-100/large"
     },
     "tcgdexId": "swsh11-100",
     "variants": {
@@ -6955,8 +7055,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/101.png",
-      "large": "https://images.pokemontcg.io/swsh11/101_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-101/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-101/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-101/large"
     },
     "tcgdexId": "swsh11-101",
     "variants": {
@@ -7027,8 +7128,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/102.png",
-      "large": "https://images.pokemontcg.io/swsh11/102_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-102/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-102/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-102/large"
     },
     "tcgdexId": "swsh11-102",
     "variants": {
@@ -7098,8 +7200,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/103.png",
-      "large": "https://images.pokemontcg.io/swsh11/103_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-103/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-103/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-103/large"
     },
     "tcgdexId": "swsh11-103",
     "variants": {
@@ -7167,8 +7270,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/104.png",
-      "large": "https://images.pokemontcg.io/swsh11/104_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-104/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-104/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-104/large"
     },
     "tcgdexId": "swsh11-104",
     "variants": {
@@ -7236,8 +7340,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/105.png",
-      "large": "https://images.pokemontcg.io/swsh11/105_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-105/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-105/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-105/large"
     },
     "tcgdexId": "swsh11-105",
     "variants": {
@@ -7308,8 +7413,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/106.png",
-      "large": "https://images.pokemontcg.io/swsh11/106_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-106/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-106/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-106/large"
     },
     "tcgdexId": "swsh11-106",
     "variants": {
@@ -7378,8 +7484,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/107.png",
-      "large": "https://images.pokemontcg.io/swsh11/107_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-107/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-107/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-107/large"
     },
     "tcgdexId": "swsh11-107",
     "variants": {
@@ -7447,8 +7554,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/108.png",
-      "large": "https://images.pokemontcg.io/swsh11/108_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-108/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-108/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-108/large"
     },
     "tcgdexId": "swsh11-108",
     "variants": {
@@ -7519,8 +7627,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/109.png",
-      "large": "https://images.pokemontcg.io/swsh11/109_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-109/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-109/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-109/large"
     },
     "tcgdexId": "swsh11-109",
     "variants": {
@@ -7588,8 +7697,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/110.png",
-      "large": "https://images.pokemontcg.io/swsh11/110_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-110/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-110/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-110/large"
     },
     "tcgdexId": "swsh11-110",
     "variants": {
@@ -7661,8 +7771,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/111.png",
-      "large": "https://images.pokemontcg.io/swsh11/111_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-111/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-111/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-111/large"
     },
     "tcgdexId": "swsh11-111",
     "variants": {
@@ -7722,8 +7833,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/112.png",
-      "large": "https://images.pokemontcg.io/swsh11/112_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-112/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-112/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-112/large"
     },
     "tcgdexId": "swsh11-112",
     "variants": {
@@ -7792,8 +7904,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/113.png",
-      "large": "https://images.pokemontcg.io/swsh11/113_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-113/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-113/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-113/large"
     },
     "tcgdexId": "swsh11-113",
     "variants": {
@@ -7869,8 +7982,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/114.png",
-      "large": "https://images.pokemontcg.io/swsh11/114_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-114/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-114/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-114/large"
     },
     "tcgdexId": "swsh11-114",
     "variants": {
@@ -7945,8 +8059,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/115.png",
-      "large": "https://images.pokemontcg.io/swsh11/115_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-115/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-115/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-115/large"
     },
     "tcgdexId": "swsh11-115",
     "variants": {
@@ -8005,8 +8120,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/116.png",
-      "large": "https://images.pokemontcg.io/swsh11/116_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-116/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-116/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-116/large"
     },
     "tcgdexId": "swsh11-116",
     "variants": {
@@ -8072,8 +8188,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/117.png",
-      "large": "https://images.pokemontcg.io/swsh11/117_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-117/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-117/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-117/large"
     },
     "tcgdexId": "swsh11-117",
     "variants": {
@@ -8144,8 +8261,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/118.png",
-      "large": "https://images.pokemontcg.io/swsh11/118_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-118/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-118/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-118/large"
     },
     "tcgdexId": "swsh11-118",
     "variants": {
@@ -8216,8 +8334,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/119.png",
-      "large": "https://images.pokemontcg.io/swsh11/119_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-119/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-119/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-119/large"
     },
     "tcgdexId": "swsh11-119",
     "variants": {
@@ -8287,8 +8406,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/120.png",
-      "large": "https://images.pokemontcg.io/swsh11/120_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-120/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-120/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-120/large"
     },
     "tcgdexId": "swsh11-120",
     "variants": {
@@ -8358,8 +8478,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/121.png",
-      "large": "https://images.pokemontcg.io/swsh11/121_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-121/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-121/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-121/large"
     },
     "tcgdexId": "swsh11-121",
     "variants": {
@@ -8427,8 +8548,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/122.png",
-      "large": "https://images.pokemontcg.io/swsh11/122_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-122/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-122/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-122/large"
     },
     "tcgdexId": "swsh11-122",
     "variants": {
@@ -8498,8 +8620,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/123.png",
-      "large": "https://images.pokemontcg.io/swsh11/123_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-123/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-123/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-123/large"
     },
     "tcgdexId": "swsh11-123",
     "variants": {
@@ -8580,8 +8703,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/124.png",
-      "large": "https://images.pokemontcg.io/swsh11/124_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-124/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-124/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-124/large"
     },
     "tcgdexId": "swsh11-124",
     "variants": {
@@ -8648,8 +8772,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/125.png",
-      "large": "https://images.pokemontcg.io/swsh11/125_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-125/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-125/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-125/large"
     },
     "tcgdexId": "swsh11-125",
     "variants": {
@@ -8727,8 +8852,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/126.png",
-      "large": "https://images.pokemontcg.io/swsh11/126_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-126/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-126/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-126/large"
     },
     "tcgdexId": "swsh11-126",
     "variants": {
@@ -8803,8 +8929,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/127.png",
-      "large": "https://images.pokemontcg.io/swsh11/127_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-127/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-127/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-127/large"
     },
     "tcgdexId": "swsh11-127",
     "variants": {
@@ -8878,8 +9005,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/128.png",
-      "large": "https://images.pokemontcg.io/swsh11/128_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-128/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-128/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-128/large"
     },
     "tcgdexId": "swsh11-128",
     "variants": {
@@ -8956,8 +9084,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/129.png",
-      "large": "https://images.pokemontcg.io/swsh11/129_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-129/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-129/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-129/large"
     },
     "tcgdexId": "swsh11-129",
     "variants": {
@@ -9023,8 +9152,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/130.png",
-      "large": "https://images.pokemontcg.io/swsh11/130_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-130/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-130/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-130/large"
     },
     "tcgdexId": "swsh11-130",
     "variants": {
@@ -9091,8 +9221,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/131.png",
-      "large": "https://images.pokemontcg.io/swsh11/131_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-131/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-131/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-131/large"
     },
     "tcgdexId": "swsh11-131",
     "variants": {
@@ -9157,8 +9288,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/132.png",
-      "large": "https://images.pokemontcg.io/swsh11/132_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-132/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-132/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-132/large"
     },
     "tcgdexId": "swsh11-132",
     "variants": {
@@ -9223,8 +9355,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/133.png",
-      "large": "https://images.pokemontcg.io/swsh11/133_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-133/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-133/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-133/large"
     },
     "tcgdexId": "swsh11-133",
     "variants": {
@@ -9287,8 +9420,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/134.png",
-      "large": "https://images.pokemontcg.io/swsh11/134_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-134/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-134/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-134/large"
     },
     "tcgdexId": "swsh11-134",
     "variants": {
@@ -9356,8 +9490,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/135.png",
-      "large": "https://images.pokemontcg.io/swsh11/135_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-135/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-135/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-135/large"
     },
     "tcgdexId": "swsh11-135",
     "variants": {
@@ -9422,8 +9557,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/136.png",
-      "large": "https://images.pokemontcg.io/swsh11/136_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-136/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-136/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-136/large"
     },
     "tcgdexId": "swsh11-136",
     "variants": {
@@ -9498,8 +9634,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/137.png",
-      "large": "https://images.pokemontcg.io/swsh11/137_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-137/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-137/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-137/large"
     },
     "tcgdexId": "swsh11-137",
     "variants": {
@@ -9563,8 +9700,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/138.png",
-      "large": "https://images.pokemontcg.io/swsh11/138_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-138/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-138/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-138/large"
     },
     "tcgdexId": "swsh11-138",
     "variants": {
@@ -9638,8 +9776,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/139.png",
-      "large": "https://images.pokemontcg.io/swsh11/139_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-139/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-139/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-139/large"
     },
     "tcgdexId": "swsh11-139",
     "variants": {
@@ -9708,8 +9847,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/140.png",
-      "large": "https://images.pokemontcg.io/swsh11/140_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-140/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-140/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-140/large"
     },
     "tcgdexId": "swsh11-140",
     "variants": {
@@ -9770,8 +9910,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/141.png",
-      "large": "https://images.pokemontcg.io/swsh11/141_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-141/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-141/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-141/large"
     },
     "tcgdexId": "swsh11-141",
     "variants": {
@@ -9842,8 +9983,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/142.png",
-      "large": "https://images.pokemontcg.io/swsh11/142_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-142/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-142/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-142/large"
     },
     "tcgdexId": "swsh11-142",
     "variants": {
@@ -9912,8 +10054,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/143.png",
-      "large": "https://images.pokemontcg.io/swsh11/143_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-143/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-143/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-143/large"
     },
     "tcgdexId": "swsh11-143",
     "variants": {
@@ -9982,8 +10125,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/144.png",
-      "large": "https://images.pokemontcg.io/swsh11/144_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-144/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-144/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-144/large"
     },
     "tcgdexId": "swsh11-144",
     "variants": {
@@ -10051,8 +10195,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/145.png",
-      "large": "https://images.pokemontcg.io/swsh11/145_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-145/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-145/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-145/large"
     },
     "tcgdexId": "swsh11-145",
     "variants": {
@@ -10122,8 +10267,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/146.png",
-      "large": "https://images.pokemontcg.io/swsh11/146_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-146/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-146/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-146/large"
     },
     "tcgdexId": "swsh11-146",
     "variants": {
@@ -10192,8 +10338,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/147.png",
-      "large": "https://images.pokemontcg.io/swsh11/147_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-147/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-147/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-147/large"
     },
     "tcgdexId": "swsh11-147",
     "variants": {
@@ -10265,8 +10412,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/148.png",
-      "large": "https://images.pokemontcg.io/swsh11/148_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-148/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-148/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-148/large"
     },
     "tcgdexId": "swsh11-148",
     "variants": {
@@ -10332,8 +10480,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/149.png",
-      "large": "https://images.pokemontcg.io/swsh11/149_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-149/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-149/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-149/large"
     },
     "tcgdexId": "swsh11-149",
     "variants": {
@@ -10393,8 +10542,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/150.png",
-      "large": "https://images.pokemontcg.io/swsh11/150_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-150/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-150/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-150/large"
     },
     "tcgdexId": "swsh11-150",
     "variants": {
@@ -10464,8 +10614,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/151.png",
-      "large": "https://images.pokemontcg.io/swsh11/151_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-151/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-151/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-151/large"
     },
     "tcgdexId": "swsh11-151",
     "variants": {
@@ -10497,8 +10648,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/152.png",
-      "large": "https://images.pokemontcg.io/swsh11/152_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-152/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-152/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-152/large"
     },
     "tcgdexId": "swsh11-152",
     "variants": {
@@ -10530,8 +10682,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/153.png",
-      "large": "https://images.pokemontcg.io/swsh11/153_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-153/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-153/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-153/large"
     },
     "tcgdexId": "swsh11-153",
     "variants": {
@@ -10565,8 +10718,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/154.png",
-      "large": "https://images.pokemontcg.io/swsh11/154_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-154/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-154/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-154/large"
     },
     "tcgdexId": "swsh11-154",
     "variants": {
@@ -10598,8 +10752,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/155.png",
-      "large": "https://images.pokemontcg.io/swsh11/155_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-155/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-155/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-155/large"
     },
     "tcgdexId": "swsh11-155",
     "variants": {
@@ -10631,8 +10786,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/156.png",
-      "large": "https://images.pokemontcg.io/swsh11/156_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-156/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-156/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-156/large"
     },
     "tcgdexId": "swsh11-156",
     "variants": {
@@ -10664,8 +10820,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/157.png",
-      "large": "https://images.pokemontcg.io/swsh11/157_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-157/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-157/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-157/large"
     },
     "tcgdexId": "swsh11-157",
     "variants": {
@@ -10697,8 +10854,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/158.png",
-      "large": "https://images.pokemontcg.io/swsh11/158_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-158/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-158/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-158/large"
     },
     "tcgdexId": "swsh11-158",
     "variants": {
@@ -10730,8 +10888,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/159.png",
-      "large": "https://images.pokemontcg.io/swsh11/159_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-159/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-159/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-159/large"
     },
     "tcgdexId": "swsh11-159",
     "variants": {
@@ -10762,8 +10921,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/160.png",
-      "large": "https://images.pokemontcg.io/swsh11/160_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-160/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-160/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-160/large"
     },
     "tcgdexId": "swsh11-160",
     "variants": {
@@ -10794,8 +10954,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/161.png",
-      "large": "https://images.pokemontcg.io/swsh11/161_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-161/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-161/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-161/large"
     },
     "tcgdexId": "swsh11-161",
     "variants": {
@@ -10827,8 +10988,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/162.png",
-      "large": "https://images.pokemontcg.io/swsh11/162_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-162/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-162/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-162/large"
     },
     "tcgdexId": "swsh11-162",
     "variants": {
@@ -10860,8 +11022,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/163.png",
-      "large": "https://images.pokemontcg.io/swsh11/163_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-163/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-163/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-163/large"
     },
     "tcgdexId": "swsh11-163",
     "variants": {
@@ -10893,8 +11056,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/164.png",
-      "large": "https://images.pokemontcg.io/swsh11/164_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-164/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-164/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-164/large"
     },
     "tcgdexId": "swsh11-164",
     "variants": {
@@ -10928,8 +11092,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/165.png",
-      "large": "https://images.pokemontcg.io/swsh11/165_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-165/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-165/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-165/large"
     },
     "tcgdexId": "swsh11-165",
     "variants": {
@@ -10961,8 +11126,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/166.png",
-      "large": "https://images.pokemontcg.io/swsh11/166_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-166/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-166/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-166/large"
     },
     "tcgdexId": "swsh11-166",
     "variants": {
@@ -10994,8 +11160,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/167.png",
-      "large": "https://images.pokemontcg.io/swsh11/167_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-167/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-167/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-167/large"
     },
     "tcgdexId": "swsh11-167",
     "variants": {
@@ -11027,8 +11194,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/168.png",
-      "large": "https://images.pokemontcg.io/swsh11/168_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-168/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-168/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-168/large"
     },
     "tcgdexId": "swsh11-168",
     "variants": {
@@ -11060,8 +11228,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/169.png",
-      "large": "https://images.pokemontcg.io/swsh11/169_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-169/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-169/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-169/large"
     },
     "tcgdexId": "swsh11-169",
     "variants": {
@@ -11095,8 +11264,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/170.png",
-      "large": "https://images.pokemontcg.io/swsh11/170_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-170/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-170/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-170/large"
     },
     "tcgdexId": "swsh11-170",
     "variants": {
@@ -11126,8 +11296,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/171.png",
-      "large": "https://images.pokemontcg.io/swsh11/171_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-171/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-171/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-171/large"
     },
     "tcgdexId": "swsh11-171",
     "variants": {
@@ -11195,8 +11366,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/172.png",
-      "large": "https://images.pokemontcg.io/swsh11/172_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-172/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-172/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-172/large"
     },
     "tcgdexId": "swsh11-172",
     "variants": {
@@ -11268,8 +11440,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/173.png",
-      "large": "https://images.pokemontcg.io/swsh11/173_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-173/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-173/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-173/large"
     },
     "tcgdexId": "swsh11-173",
     "variants": {
@@ -11342,8 +11515,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/174.png",
-      "large": "https://images.pokemontcg.io/swsh11/174_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-174/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-174/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-174/large"
     },
     "tcgdexId": "swsh11-174",
     "variants": {
@@ -11416,8 +11590,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/175.png",
-      "large": "https://images.pokemontcg.io/swsh11/175_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-175/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-175/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-175/large"
     },
     "tcgdexId": "swsh11-175",
     "variants": {
@@ -11485,8 +11660,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/176.png",
-      "large": "https://images.pokemontcg.io/swsh11/176_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-176/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-176/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-176/large"
     },
     "tcgdexId": "swsh11-176",
     "variants": {
@@ -11554,8 +11730,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/177.png",
-      "large": "https://images.pokemontcg.io/swsh11/177_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-177/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-177/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-177/large"
     },
     "tcgdexId": "swsh11-177",
     "variants": {
@@ -11625,8 +11802,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/178.png",
-      "large": "https://images.pokemontcg.io/swsh11/178_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-178/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-178/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-178/large"
     },
     "tcgdexId": "swsh11-178",
     "variants": {
@@ -11698,8 +11876,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/179.png",
-      "large": "https://images.pokemontcg.io/swsh11/179_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-179/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-179/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-179/large"
     },
     "tcgdexId": "swsh11-179",
     "variants": {
@@ -11771,8 +11950,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/180.png",
-      "large": "https://images.pokemontcg.io/swsh11/180_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-180/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-180/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-180/large"
     },
     "tcgdexId": "swsh11-180",
     "variants": {
@@ -11845,8 +12025,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/181.png",
-      "large": "https://images.pokemontcg.io/swsh11/181_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-181/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-181/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-181/large"
     },
     "tcgdexId": "swsh11-181",
     "variants": {
@@ -11917,8 +12098,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/182.png",
-      "large": "https://images.pokemontcg.io/swsh11/182_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-182/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-182/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-182/large"
     },
     "tcgdexId": "swsh11-182",
     "variants": {
@@ -11995,8 +12177,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/183.png",
-      "large": "https://images.pokemontcg.io/swsh11/183_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-183/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-183/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-183/large"
     },
     "tcgdexId": "swsh11-183",
     "variants": {
@@ -12073,8 +12256,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/184.png",
-      "large": "https://images.pokemontcg.io/swsh11/184_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-184/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-184/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-184/large"
     },
     "tcgdexId": "swsh11-184",
     "variants": {
@@ -12140,8 +12324,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/185.png",
-      "large": "https://images.pokemontcg.io/swsh11/185_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-185/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-185/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-185/large"
     },
     "tcgdexId": "swsh11-185",
     "variants": {
@@ -12207,8 +12392,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/186.png",
-      "large": "https://images.pokemontcg.io/swsh11/186_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-186/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-186/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-186/large"
     },
     "tcgdexId": "swsh11-186",
     "variants": {
@@ -12276,8 +12462,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/187.png",
-      "large": "https://images.pokemontcg.io/swsh11/187_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-187/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-187/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-187/large"
     },
     "tcgdexId": "swsh11-187",
     "variants": {
@@ -12352,8 +12539,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/188.png",
-      "large": "https://images.pokemontcg.io/swsh11/188_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-188/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-188/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-188/large"
     },
     "tcgdexId": "swsh11-188",
     "variants": {
@@ -12385,8 +12573,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/189.png",
-      "large": "https://images.pokemontcg.io/swsh11/189_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-189/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-189/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-189/large"
     },
     "tcgdexId": "swsh11-189",
     "variants": {
@@ -12418,8 +12607,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/190.png",
-      "large": "https://images.pokemontcg.io/swsh11/190_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-190/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-190/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-190/large"
     },
     "tcgdexId": "swsh11-190",
     "variants": {
@@ -12451,8 +12641,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/191.png",
-      "large": "https://images.pokemontcg.io/swsh11/191_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-191/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-191/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-191/large"
     },
     "tcgdexId": "swsh11-191",
     "variants": {
@@ -12484,8 +12675,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/192.png",
-      "large": "https://images.pokemontcg.io/swsh11/192_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-192/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-192/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-192/large"
     },
     "tcgdexId": "swsh11-192",
     "variants": {
@@ -12517,8 +12709,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/193.png",
-      "large": "https://images.pokemontcg.io/swsh11/193_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-193/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-193/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-193/large"
     },
     "tcgdexId": "swsh11-193",
     "variants": {
@@ -12550,8 +12743,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/194.png",
-      "large": "https://images.pokemontcg.io/swsh11/194_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-194/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-194/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-194/large"
     },
     "tcgdexId": "swsh11-194",
     "variants": {
@@ -12583,8 +12777,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/195.png",
-      "large": "https://images.pokemontcg.io/swsh11/195_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-195/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-195/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-195/large"
     },
     "tcgdexId": "swsh11-195",
     "variants": {
@@ -12616,8 +12811,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/196.png",
-      "large": "https://images.pokemontcg.io/swsh11/196_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-196/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-196/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-196/large"
     },
     "tcgdexId": "swsh11-196",
     "variants": {
@@ -12688,8 +12884,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/197.png",
-      "large": "https://images.pokemontcg.io/swsh11/197_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-197/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-197/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-197/large"
     },
     "tcgdexId": "swsh11-197",
     "variants": {
@@ -12762,8 +12959,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/198.png",
-      "large": "https://images.pokemontcg.io/swsh11/198_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-198/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-198/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-198/large"
     },
     "tcgdexId": "swsh11-198",
     "variants": {
@@ -12835,8 +13033,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/199.png",
-      "large": "https://images.pokemontcg.io/swsh11/199_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-199/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-199/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-199/large"
     },
     "tcgdexId": "swsh11-199",
     "variants": {
@@ -12907,8 +13106,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/200.png",
-      "large": "https://images.pokemontcg.io/swsh11/200_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-200/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-200/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-200/large"
     },
     "tcgdexId": "swsh11-200",
     "variants": {
@@ -12975,8 +13175,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/201.png",
-      "large": "https://images.pokemontcg.io/swsh11/201_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-201/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-201/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-201/large"
     },
     "tcgdexId": "swsh11-201",
     "variants": {
@@ -13041,8 +13242,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/202.png",
-      "large": "https://images.pokemontcg.io/swsh11/202_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-202/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-202/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-202/large"
     },
     "tcgdexId": "swsh11-202",
     "variants": {
@@ -13111,8 +13313,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/203.png",
-      "large": "https://images.pokemontcg.io/swsh11/203_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-203/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-203/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-203/large"
     },
     "tcgdexId": "swsh11-203",
     "variants": {
@@ -13144,8 +13347,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/204.png",
-      "large": "https://images.pokemontcg.io/swsh11/204_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-204/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-204/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-204/large"
     },
     "tcgdexId": "swsh11-204",
     "variants": {
@@ -13177,8 +13381,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/205.png",
-      "large": "https://images.pokemontcg.io/swsh11/205_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-205/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-205/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-205/large"
     },
     "tcgdexId": "swsh11-205",
     "variants": {
@@ -13210,8 +13415,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/206.png",
-      "large": "https://images.pokemontcg.io/swsh11/206_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-206/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-206/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-206/large"
     },
     "tcgdexId": "swsh11-206",
     "variants": {
@@ -13243,8 +13449,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/207.png",
-      "large": "https://images.pokemontcg.io/swsh11/207_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-207/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-207/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-207/large"
     },
     "tcgdexId": "swsh11-207",
     "variants": {
@@ -13276,8 +13483,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/208.png",
-      "large": "https://images.pokemontcg.io/swsh11/208_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-208/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-208/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-208/large"
     },
     "tcgdexId": "swsh11-208",
     "variants": {
@@ -13309,8 +13517,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/209.png",
-      "large": "https://images.pokemontcg.io/swsh11/209_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-209/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-209/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-209/large"
     },
     "tcgdexId": "swsh11-209",
     "variants": {
@@ -13342,8 +13551,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/210.png",
-      "large": "https://images.pokemontcg.io/swsh11/210_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-210/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-210/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-210/large"
     },
     "tcgdexId": "swsh11-210",
     "variants": {
@@ -13375,8 +13585,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/211.png",
-      "large": "https://images.pokemontcg.io/swsh11/211_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-211/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-211/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-211/large"
     },
     "tcgdexId": "swsh11-211",
     "variants": {
@@ -13443,8 +13654,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/212.png",
-      "large": "https://images.pokemontcg.io/swsh11/212_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-212/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-212/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-212/large"
     },
     "tcgdexId": "swsh11-212",
     "variants": {
@@ -13513,8 +13725,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/213.png",
-      "large": "https://images.pokemontcg.io/swsh11/213_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-213/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-213/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-213/large"
     },
     "tcgdexId": "swsh11-213",
     "variants": {
@@ -13548,8 +13761,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/214.png",
-      "large": "https://images.pokemontcg.io/swsh11/214_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-214/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-214/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-214/large"
     },
     "tcgdexId": "swsh11-214",
     "variants": {
@@ -13580,8 +13794,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/215.png",
-      "large": "https://images.pokemontcg.io/swsh11/215_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-215/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-215/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-215/large"
     },
     "tcgdexId": "swsh11-215",
     "variants": {
@@ -13613,8 +13828,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/216.png",
-      "large": "https://images.pokemontcg.io/swsh11/216_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-216/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-216/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-216/large"
     },
     "tcgdexId": "swsh11-216",
     "variants": {
@@ -13646,8 +13862,9 @@
     },
     "regulationMark": "F",
     "images": {
-      "small": "https://images.pokemontcg.io/swsh11/217.png",
-      "large": "https://images.pokemontcg.io/swsh11/217_hires.png"
+      "small": "https://images.scrydex.com/pokemon/swsh11-217/small",
+      "medium": "https://images.scrydex.com/pokemon/swsh11-217/medium",
+      "large": "https://images.scrydex.com/pokemon/swsh11-217/large"
     },
     "tcgdexId": "swsh11-217",
     "variants": {

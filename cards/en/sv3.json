@@ -57,8 +57,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/1.png",
-      "large": "https://images.pokemontcg.io/sv3/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-1/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-1/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-1/large"
     },
     "tcgdexId": "sv03-001",
     "variants": {
@@ -130,8 +131,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/2.png",
-      "large": "https://images.pokemontcg.io/sv3/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-2/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-2/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-2/large"
     },
     "tcgdexId": "sv03-002",
     "variants": {
@@ -198,8 +200,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/3.png",
-      "large": "https://images.pokemontcg.io/sv3/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-3/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-3/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-3/large"
     },
     "tcgdexId": "sv03-003",
     "variants": {
@@ -270,8 +273,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/4.png",
-      "large": "https://images.pokemontcg.io/sv3/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-4/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-4/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-4/large"
     },
     "tcgdexId": "sv03-004",
     "variants": {
@@ -338,8 +342,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/5.png",
-      "large": "https://images.pokemontcg.io/sv3/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-5/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-5/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-5/large"
     },
     "tcgdexId": "sv03-005",
     "variants": {
@@ -399,8 +404,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/6.png",
-      "large": "https://images.pokemontcg.io/sv3/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-6/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-6/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-6/large"
     },
     "tcgdexId": "sv03-006",
     "variants": {
@@ -468,8 +474,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/7.png",
-      "large": "https://images.pokemontcg.io/sv3/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-7/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-7/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-7/large"
     },
     "tcgdexId": "sv03-007",
     "variants": {
@@ -539,8 +546,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/8.png",
-      "large": "https://images.pokemontcg.io/sv3/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-8/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-8/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-8/large"
     },
     "tcgdexId": "sv03-008",
     "variants": {
@@ -610,8 +618,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/9.png",
-      "large": "https://images.pokemontcg.io/sv3/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-9/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-9/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-9/large"
     },
     "tcgdexId": "sv03-009",
     "variants": {
@@ -671,8 +680,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/10.png",
-      "large": "https://images.pokemontcg.io/sv3/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-10/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-10/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-10/large"
     },
     "tcgdexId": "sv03-010",
     "variants": {
@@ -733,8 +743,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/11.png",
-      "large": "https://images.pokemontcg.io/sv3/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-11/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-11/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-11/large"
     },
     "tcgdexId": "sv03-011",
     "variants": {
@@ -803,8 +814,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/12.png",
-      "large": "https://images.pokemontcg.io/sv3/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-12/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-12/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-12/large"
     },
     "tcgdexId": "sv03-012",
     "variants": {
@@ -864,8 +876,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/13.png",
-      "large": "https://images.pokemontcg.io/sv3/13_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-13/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-13/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-13/large"
     },
     "tcgdexId": "sv03-013",
     "variants": {
@@ -927,8 +940,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/14.png",
-      "large": "https://images.pokemontcg.io/sv3/14_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-14/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-14/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-14/large"
     },
     "tcgdexId": "sv03-014",
     "variants": {
@@ -998,8 +1012,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/15.png",
-      "large": "https://images.pokemontcg.io/sv3/15_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-15/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-15/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-15/large"
     },
     "tcgdexId": "sv03-015",
     "variants": {
@@ -1069,8 +1084,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/16.png",
-      "large": "https://images.pokemontcg.io/sv3/16_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-16/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-16/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-16/large"
     },
     "tcgdexId": "sv03-016",
     "variants": {
@@ -1141,8 +1157,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/17.png",
-      "large": "https://images.pokemontcg.io/sv3/17_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-17/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-17/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-17/large"
     },
     "tcgdexId": "sv03-017",
     "variants": {
@@ -1211,8 +1228,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/18.png",
-      "large": "https://images.pokemontcg.io/sv3/18_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-18/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-18/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-18/large"
     },
     "tcgdexId": "sv03-018",
     "variants": {
@@ -1272,8 +1290,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/19.png",
-      "large": "https://images.pokemontcg.io/sv3/19_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-19/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-19/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-19/large"
     },
     "tcgdexId": "sv03-019",
     "variants": {
@@ -1334,8 +1353,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/20.png",
-      "large": "https://images.pokemontcg.io/sv3/20_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-20/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-20/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-20/large"
     },
     "tcgdexId": "sv03-020",
     "variants": {
@@ -1403,8 +1423,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/21.png",
-      "large": "https://images.pokemontcg.io/sv3/21_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-21/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-21/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-21/large"
     },
     "tcgdexId": "sv03-021",
     "variants": {
@@ -1474,8 +1495,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/22.png",
-      "large": "https://images.pokemontcg.io/sv3/22_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-22/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-22/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-22/large"
     },
     "tcgdexId": "sv03-022",
     "variants": {
@@ -1535,8 +1557,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/23.png",
-      "large": "https://images.pokemontcg.io/sv3/23_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-23/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-23/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-23/large"
     },
     "tcgdexId": "sv03-023",
     "variants": {
@@ -1599,8 +1622,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/24.png",
-      "large": "https://images.pokemontcg.io/sv3/24_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-24/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-24/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-24/large"
     },
     "tcgdexId": "sv03-024",
     "variants": {
@@ -1668,8 +1692,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/25.png",
-      "large": "https://images.pokemontcg.io/sv3/25_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-25/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-25/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-25/large"
     },
     "tcgdexId": "sv03-025",
     "variants": {
@@ -1729,8 +1754,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/26.png",
-      "large": "https://images.pokemontcg.io/sv3/26_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-26/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-26/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-26/large"
     },
     "tcgdexId": "sv03-026",
     "variants": {
@@ -1793,8 +1819,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/27.png",
-      "large": "https://images.pokemontcg.io/sv3/27_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-27/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-27/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-27/large"
     },
     "tcgdexId": "sv03-027",
     "variants": {
@@ -1864,8 +1891,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/28.png",
-      "large": "https://images.pokemontcg.io/sv3/28_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-28/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-28/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-28/large"
     },
     "tcgdexId": "sv03-028",
     "variants": {
@@ -1933,8 +1961,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/29.png",
-      "large": "https://images.pokemontcg.io/sv3/29_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-29/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-29/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-29/large"
     },
     "tcgdexId": "sv03-029",
     "variants": {
@@ -2001,8 +2030,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/30.png",
-      "large": "https://images.pokemontcg.io/sv3/30_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-30/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-30/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-30/large"
     },
     "tcgdexId": "sv03-030",
     "variants": {
@@ -2065,8 +2095,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/31.png",
-      "large": "https://images.pokemontcg.io/sv3/31_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-31/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-31/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-31/large"
     },
     "tcgdexId": "sv03-031",
     "variants": {
@@ -2138,8 +2169,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/32.png",
-      "large": "https://images.pokemontcg.io/sv3/32_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-32/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-32/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-32/large"
     },
     "tcgdexId": "sv03-032",
     "variants": {
@@ -2210,8 +2242,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/33.png",
-      "large": "https://images.pokemontcg.io/sv3/33_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-33/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-33/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-33/large"
     },
     "tcgdexId": "sv03-033",
     "variants": {
@@ -2284,8 +2317,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/34.png",
-      "large": "https://images.pokemontcg.io/sv3/34_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-34/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-34/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-34/large"
     },
     "tcgdexId": "sv03-034",
     "variants": {
@@ -2359,8 +2393,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/35.png",
-      "large": "https://images.pokemontcg.io/sv3/35_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-35/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-35/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-35/large"
     },
     "tcgdexId": "sv03-035",
     "variants": {
@@ -2420,8 +2455,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/36.png",
-      "large": "https://images.pokemontcg.io/sv3/36_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-36/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-36/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-36/large"
     },
     "tcgdexId": "sv03-036",
     "variants": {
@@ -2492,8 +2528,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/37.png",
-      "large": "https://images.pokemontcg.io/sv3/37_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-37/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-37/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-37/large"
     },
     "tcgdexId": "sv03-037",
     "variants": {
@@ -2563,8 +2600,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/38.png",
-      "large": "https://images.pokemontcg.io/sv3/38_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-38/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-38/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-38/large"
     },
     "tcgdexId": "sv03-038",
     "variants": {
@@ -2622,8 +2660,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/39.png",
-      "large": "https://images.pokemontcg.io/sv3/39_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-39/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-39/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-39/large"
     },
     "tcgdexId": "sv03-039",
     "variants": {
@@ -2694,8 +2733,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/40.png",
-      "large": "https://images.pokemontcg.io/sv3/40_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-40/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-40/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-40/large"
     },
     "tcgdexId": "sv03-040",
     "variants": {
@@ -2765,8 +2805,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/41.png",
-      "large": "https://images.pokemontcg.io/sv3/41_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-41/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-41/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-41/large"
     },
     "tcgdexId": "sv03-041",
     "variants": {
@@ -2831,8 +2872,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/42.png",
-      "large": "https://images.pokemontcg.io/sv3/42_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-42/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-42/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-42/large"
     },
     "tcgdexId": "sv03-042",
     "variants": {
@@ -2903,8 +2945,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/43.png",
-      "large": "https://images.pokemontcg.io/sv3/43_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-43/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-43/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-43/large"
     },
     "tcgdexId": "sv03-043",
     "variants": {
@@ -2970,8 +3013,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/44.png",
-      "large": "https://images.pokemontcg.io/sv3/44_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-44/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-44/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-44/large"
     },
     "tcgdexId": "sv03-044",
     "variants": {
@@ -3040,8 +3084,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/45.png",
-      "large": "https://images.pokemontcg.io/sv3/45_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-45/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-45/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-45/large"
     },
     "tcgdexId": "sv03-045",
     "variants": {
@@ -3101,8 +3146,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/46.png",
-      "large": "https://images.pokemontcg.io/sv3/46_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-46/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-46/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-46/large"
     },
     "tcgdexId": "sv03-046",
     "variants": {
@@ -3170,8 +3216,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/47.png",
-      "large": "https://images.pokemontcg.io/sv3/47_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-47/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-47/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-47/large"
     },
     "tcgdexId": "sv03-047",
     "variants": {
@@ -3231,8 +3278,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/48.png",
-      "large": "https://images.pokemontcg.io/sv3/48_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-48/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-48/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-48/large"
     },
     "tcgdexId": "sv03-048",
     "variants": {
@@ -3300,8 +3348,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/49.png",
-      "large": "https://images.pokemontcg.io/sv3/49_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-49/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-49/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-49/large"
     },
     "tcgdexId": "sv03-049",
     "variants": {
@@ -3361,8 +3410,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/50.png",
-      "large": "https://images.pokemontcg.io/sv3/50_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-50/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-50/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-50/large"
     },
     "tcgdexId": "sv03-050",
     "variants": {
@@ -3425,8 +3475,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/51.png",
-      "large": "https://images.pokemontcg.io/sv3/51_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-51/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-51/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-51/large"
     },
     "tcgdexId": "sv03-051",
     "variants": {
@@ -3494,8 +3545,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/52.png",
-      "large": "https://images.pokemontcg.io/sv3/52_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-52/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-52/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-52/large"
     },
     "tcgdexId": "sv03-052",
     "variants": {
@@ -3566,8 +3618,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/53.png",
-      "large": "https://images.pokemontcg.io/sv3/53_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-53/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-53/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-53/large"
     },
     "tcgdexId": "sv03-053",
     "variants": {
@@ -3638,8 +3691,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/54.png",
-      "large": "https://images.pokemontcg.io/sv3/54_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-54/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-54/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-54/large"
     },
     "tcgdexId": "sv03-054",
     "variants": {
@@ -3696,8 +3750,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/55.png",
-      "large": "https://images.pokemontcg.io/sv3/55_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-55/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-55/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-55/large"
     },
     "tcgdexId": "sv03-055",
     "variants": {
@@ -3757,8 +3812,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/56.png",
-      "large": "https://images.pokemontcg.io/sv3/56_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-56/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-56/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-56/large"
     },
     "tcgdexId": "sv03-056",
     "variants": {
@@ -3820,8 +3876,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/57.png",
-      "large": "https://images.pokemontcg.io/sv3/57_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-57/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-57/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-57/large"
     },
     "tcgdexId": "sv03-057",
     "variants": {
@@ -3881,8 +3938,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/58.png",
-      "large": "https://images.pokemontcg.io/sv3/58_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-58/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-58/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-58/large"
     },
     "tcgdexId": "sv03-058",
     "variants": {
@@ -3940,8 +3998,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/59.png",
-      "large": "https://images.pokemontcg.io/sv3/59_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-59/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-59/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-59/large"
     },
     "tcgdexId": "sv03-059",
     "variants": {
@@ -4011,8 +4070,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/60.png",
-      "large": "https://images.pokemontcg.io/sv3/60_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-60/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-60/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-60/large"
     },
     "tcgdexId": "sv03-060",
     "variants": {
@@ -4074,8 +4134,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/61.png",
-      "large": "https://images.pokemontcg.io/sv3/61_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-61/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-61/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-61/large"
     },
     "tcgdexId": "sv03-061",
     "variants": {
@@ -4144,8 +4205,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/62.png",
-      "large": "https://images.pokemontcg.io/sv3/62_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-62/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-62/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-62/large"
     },
     "tcgdexId": "sv03-062",
     "variants": {
@@ -4215,8 +4277,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/63.png",
-      "large": "https://images.pokemontcg.io/sv3/63_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-63/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-63/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-63/large"
     },
     "tcgdexId": "sv03-063",
     "variants": {
@@ -4289,8 +4352,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/64.png",
-      "large": "https://images.pokemontcg.io/sv3/64_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-64/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-64/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-64/large"
     },
     "tcgdexId": "sv03-064",
     "variants": {
@@ -4360,8 +4424,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/65.png",
-      "large": "https://images.pokemontcg.io/sv3/65_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-65/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-65/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-65/large"
     },
     "tcgdexId": "sv03-065",
     "variants": {
@@ -4437,8 +4502,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/66.png",
-      "large": "https://images.pokemontcg.io/sv3/66_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-66/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-66/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-66/large"
     },
     "tcgdexId": "sv03-066",
     "variants": {
@@ -4508,8 +4574,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/67.png",
-      "large": "https://images.pokemontcg.io/sv3/67_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-67/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-67/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-67/large"
     },
     "tcgdexId": "sv03-067",
     "variants": {
@@ -4582,8 +4649,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/68.png",
-      "large": "https://images.pokemontcg.io/sv3/68_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-68/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-68/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-68/large"
     },
     "tcgdexId": "sv03-068",
     "variants": {
@@ -4654,8 +4722,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/69.png",
-      "large": "https://images.pokemontcg.io/sv3/69_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-69/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-69/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-69/large"
     },
     "tcgdexId": "sv03-069",
     "variants": {
@@ -4721,8 +4790,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/70.png",
-      "large": "https://images.pokemontcg.io/sv3/70_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-70/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-70/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-70/large"
     },
     "tcgdexId": "sv03-070",
     "variants": {
@@ -4782,8 +4852,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/71.png",
-      "large": "https://images.pokemontcg.io/sv3/71_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-71/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-71/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-71/large"
     },
     "tcgdexId": "sv03-071",
     "variants": {
@@ -4852,8 +4923,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/72.png",
-      "large": "https://images.pokemontcg.io/sv3/72_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-72/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-72/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-72/large"
     },
     "tcgdexId": "sv03-072",
     "variants": {
@@ -4920,8 +4992,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/73.png",
-      "large": "https://images.pokemontcg.io/sv3/73_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-73/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-73/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-73/large"
     },
     "tcgdexId": "sv03-073",
     "variants": {
@@ -4992,8 +5065,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/74.png",
-      "large": "https://images.pokemontcg.io/sv3/74_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-74/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-74/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-74/large"
     },
     "tcgdexId": "sv03-074",
     "variants": {
@@ -5054,8 +5128,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/75.png",
-      "large": "https://images.pokemontcg.io/sv3/75_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-75/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-75/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-75/large"
     },
     "tcgdexId": "sv03-075",
     "variants": {
@@ -5117,8 +5192,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/76.png",
-      "large": "https://images.pokemontcg.io/sv3/76_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-76/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-76/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-76/large"
     },
     "tcgdexId": "sv03-076",
     "variants": {
@@ -5178,8 +5254,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/77.png",
-      "large": "https://images.pokemontcg.io/sv3/77_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-77/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-77/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-77/large"
     },
     "tcgdexId": "sv03-077",
     "variants": {
@@ -5248,8 +5325,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/78.png",
-      "large": "https://images.pokemontcg.io/sv3/78_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-78/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-78/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-78/large"
     },
     "tcgdexId": "sv03-078",
     "variants": {
@@ -5316,8 +5394,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/79.png",
-      "large": "https://images.pokemontcg.io/sv3/79_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-79/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-79/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-79/large"
     },
     "tcgdexId": "sv03-079",
     "variants": {
@@ -5371,8 +5450,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/80.png",
-      "large": "https://images.pokemontcg.io/sv3/80_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-80/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-80/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-80/large"
     },
     "tcgdexId": "sv03-080",
     "variants": {
@@ -5433,8 +5513,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/81.png",
-      "large": "https://images.pokemontcg.io/sv3/81_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-81/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-81/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-81/large"
     },
     "tcgdexId": "sv03-081",
     "variants": {
@@ -5505,8 +5586,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/82.png",
-      "large": "https://images.pokemontcg.io/sv3/82_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-82/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-82/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-82/large"
     },
     "tcgdexId": "sv03-082",
     "variants": {
@@ -5576,8 +5658,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/83.png",
-      "large": "https://images.pokemontcg.io/sv3/83_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-83/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-83/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-83/large"
     },
     "tcgdexId": "sv03-083",
     "variants": {
@@ -5648,8 +5731,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/84.png",
-      "large": "https://images.pokemontcg.io/sv3/84_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-84/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-84/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-84/large"
     },
     "tcgdexId": "sv03-084",
     "variants": {
@@ -5711,8 +5795,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/85.png",
-      "large": "https://images.pokemontcg.io/sv3/85_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-85/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-85/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-85/large"
     },
     "tcgdexId": "sv03-085",
     "variants": {
@@ -5786,8 +5871,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/86.png",
-      "large": "https://images.pokemontcg.io/sv3/86_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-86/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-86/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-86/large"
     },
     "tcgdexId": "sv03-086",
     "variants": {
@@ -5858,8 +5944,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/87.png",
-      "large": "https://images.pokemontcg.io/sv3/87_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-87/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-87/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-87/large"
     },
     "tcgdexId": "sv03-087",
     "variants": {
@@ -5930,8 +6017,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/88.png",
-      "large": "https://images.pokemontcg.io/sv3/88_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-88/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-88/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-88/large"
     },
     "tcgdexId": "sv03-088",
     "variants": {
@@ -5989,8 +6077,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/89.png",
-      "large": "https://images.pokemontcg.io/sv3/89_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-89/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-89/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-89/large"
     },
     "tcgdexId": "sv03-089",
     "variants": {
@@ -6066,8 +6155,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/90.png",
-      "large": "https://images.pokemontcg.io/sv3/90_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-90/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-90/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-90/large"
     },
     "tcgdexId": "sv03-090",
     "variants": {
@@ -6142,8 +6232,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/91.png",
-      "large": "https://images.pokemontcg.io/sv3/91_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-91/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-91/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-91/large"
     },
     "tcgdexId": "sv03-091",
     "variants": {
@@ -6215,8 +6306,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/92.png",
-      "large": "https://images.pokemontcg.io/sv3/92_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-92/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-92/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-92/large"
     },
     "tcgdexId": "sv03-092",
     "variants": {
@@ -6289,8 +6381,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/93.png",
-      "large": "https://images.pokemontcg.io/sv3/93_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-93/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-93/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-93/large"
     },
     "tcgdexId": "sv03-093",
     "variants": {
@@ -6357,8 +6450,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/94.png",
-      "large": "https://images.pokemontcg.io/sv3/94_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-94/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-94/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-94/large"
     },
     "tcgdexId": "sv03-094",
     "variants": {
@@ -6432,8 +6526,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/95.png",
-      "large": "https://images.pokemontcg.io/sv3/95_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-95/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-95/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-95/large"
     },
     "tcgdexId": "sv03-095",
     "variants": {
@@ -6514,8 +6609,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/96.png",
-      "large": "https://images.pokemontcg.io/sv3/96_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-96/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-96/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-96/large"
     },
     "tcgdexId": "sv03-096",
     "variants": {
@@ -6581,8 +6677,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/97.png",
-      "large": "https://images.pokemontcg.io/sv3/97_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-97/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-97/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-97/large"
     },
     "tcgdexId": "sv03-097",
     "variants": {
@@ -6656,8 +6753,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/98.png",
-      "large": "https://images.pokemontcg.io/sv3/98_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-98/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-98/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-98/large"
     },
     "tcgdexId": "sv03-098",
     "variants": {
@@ -6734,8 +6832,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/99.png",
-      "large": "https://images.pokemontcg.io/sv3/99_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-99/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-99/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-99/large"
     },
     "tcgdexId": "sv03-099",
     "variants": {
@@ -6805,8 +6904,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/100.png",
-      "large": "https://images.pokemontcg.io/sv3/100_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-100/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-100/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-100/large"
     },
     "tcgdexId": "sv03-100",
     "variants": {
@@ -6884,8 +6984,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/101.png",
-      "large": "https://images.pokemontcg.io/sv3/101_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-101/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-101/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-101/large"
     },
     "tcgdexId": "sv03-101",
     "variants": {
@@ -6965,8 +7066,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/102.png",
-      "large": "https://images.pokemontcg.io/sv3/102_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-102/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-102/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-102/large"
     },
     "tcgdexId": "sv03-102",
     "variants": {
@@ -7026,8 +7128,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/103.png",
-      "large": "https://images.pokemontcg.io/sv3/103_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-103/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-103/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-103/large"
     },
     "tcgdexId": "sv03-103",
     "variants": {
@@ -7085,8 +7188,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/104.png",
-      "large": "https://images.pokemontcg.io/sv3/104_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-104/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-104/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-104/large"
     },
     "tcgdexId": "sv03-104",
     "variants": {
@@ -7156,8 +7260,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/105.png",
-      "large": "https://images.pokemontcg.io/sv3/105_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-105/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-105/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-105/large"
     },
     "tcgdexId": "sv03-105",
     "variants": {
@@ -7228,8 +7333,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/106.png",
-      "large": "https://images.pokemontcg.io/sv3/106_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-106/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-106/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-106/large"
     },
     "tcgdexId": "sv03-106",
     "variants": {
@@ -7301,8 +7407,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/107.png",
-      "large": "https://images.pokemontcg.io/sv3/107_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-107/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-107/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-107/large"
     },
     "tcgdexId": "sv03-107",
     "variants": {
@@ -7373,8 +7480,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/108.png",
-      "large": "https://images.pokemontcg.io/sv3/108_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-108/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-108/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-108/large"
     },
     "tcgdexId": "sv03-108",
     "variants": {
@@ -7446,8 +7554,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/109.png",
-      "large": "https://images.pokemontcg.io/sv3/109_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-109/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-109/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-109/large"
     },
     "tcgdexId": "sv03-109",
     "variants": {
@@ -7501,8 +7610,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/110.png",
-      "large": "https://images.pokemontcg.io/sv3/110_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-110/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-110/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-110/large"
     },
     "tcgdexId": "sv03-110",
     "variants": {
@@ -7563,8 +7673,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/111.png",
-      "large": "https://images.pokemontcg.io/sv3/111_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-111/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-111/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-111/large"
     },
     "tcgdexId": "sv03-111",
     "variants": {
@@ -7630,8 +7741,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/112.png",
-      "large": "https://images.pokemontcg.io/sv3/112_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-112/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-112/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-112/large"
     },
     "tcgdexId": "sv03-112",
     "variants": {
@@ -7704,8 +7816,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/113.png",
-      "large": "https://images.pokemontcg.io/sv3/113_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-113/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-113/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-113/large"
     },
     "tcgdexId": "sv03-113",
     "variants": {
@@ -7779,8 +7892,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/114.png",
-      "large": "https://images.pokemontcg.io/sv3/114_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-114/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-114/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-114/large"
     },
     "tcgdexId": "sv03-114",
     "variants": {
@@ -7853,8 +7967,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/115.png",
-      "large": "https://images.pokemontcg.io/sv3/115_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-115/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-115/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-115/large"
     },
     "tcgdexId": "sv03-115",
     "variants": {
@@ -7914,8 +8029,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/116.png",
-      "large": "https://images.pokemontcg.io/sv3/116_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-116/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-116/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-116/large"
     },
     "tcgdexId": "sv03-116",
     "variants": {
@@ -7985,8 +8101,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/117.png",
-      "large": "https://images.pokemontcg.io/sv3/117_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-117/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-117/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-117/large"
     },
     "tcgdexId": "sv03-117",
     "variants": {
@@ -8056,8 +8173,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/118.png",
-      "large": "https://images.pokemontcg.io/sv3/118_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-118/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-118/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-118/large"
     },
     "tcgdexId": "sv03-118",
     "variants": {
@@ -8128,8 +8246,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/119.png",
-      "large": "https://images.pokemontcg.io/sv3/119_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-119/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-119/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-119/large"
     },
     "tcgdexId": "sv03-119",
     "variants": {
@@ -8200,8 +8319,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/120.png",
-      "large": "https://images.pokemontcg.io/sv3/120_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-120/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-120/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-120/large"
     },
     "tcgdexId": "sv03-120",
     "variants": {
@@ -8270,8 +8390,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/121.png",
-      "large": "https://images.pokemontcg.io/sv3/121_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-121/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-121/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-121/large"
     },
     "tcgdexId": "sv03-121",
     "variants": {
@@ -8333,8 +8454,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/122.png",
-      "large": "https://images.pokemontcg.io/sv3/122_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-122/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-122/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-122/large"
     },
     "tcgdexId": "sv03-122",
     "variants": {
@@ -8405,8 +8527,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/123.png",
-      "large": "https://images.pokemontcg.io/sv3/123_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-123/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-123/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-123/large"
     },
     "tcgdexId": "sv03-123",
     "variants": {
@@ -8478,8 +8601,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/124.png",
-      "large": "https://images.pokemontcg.io/sv3/124_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-124/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-124/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-124/large"
     },
     "tcgdexId": "sv03-124",
     "variants": {
@@ -8551,8 +8675,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/125.png",
-      "large": "https://images.pokemontcg.io/sv3/125_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-125/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-125/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-125/large"
     },
     "tcgdexId": "sv03-125",
     "variants": {
@@ -8613,8 +8738,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/126.png",
-      "large": "https://images.pokemontcg.io/sv3/126_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-126/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-126/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-126/large"
     },
     "tcgdexId": "sv03-126",
     "variants": {
@@ -8677,8 +8803,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/127.png",
-      "large": "https://images.pokemontcg.io/sv3/127_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-127/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-127/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-127/large"
     },
     "tcgdexId": "sv03-127",
     "variants": {
@@ -8749,8 +8876,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/128.png",
-      "large": "https://images.pokemontcg.io/sv3/128_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-128/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-128/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-128/large"
     },
     "tcgdexId": "sv03-128",
     "variants": {
@@ -8821,8 +8949,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/129.png",
-      "large": "https://images.pokemontcg.io/sv3/129_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-129/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-129/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-129/large"
     },
     "tcgdexId": "sv03-129",
     "variants": {
@@ -8891,8 +9020,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/130.png",
-      "large": "https://images.pokemontcg.io/sv3/130_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-130/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-130/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-130/large"
     },
     "tcgdexId": "sv03-130",
     "variants": {
@@ -8962,8 +9092,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/131.png",
-      "large": "https://images.pokemontcg.io/sv3/131_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-131/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-131/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-131/large"
     },
     "tcgdexId": "sv03-131",
     "variants": {
@@ -9034,8 +9165,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/132.png",
-      "large": "https://images.pokemontcg.io/sv3/132_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-132/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-132/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-132/large"
     },
     "tcgdexId": "sv03-132",
     "variants": {
@@ -9106,8 +9238,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/133.png",
-      "large": "https://images.pokemontcg.io/sv3/133_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-133/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-133/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-133/large"
     },
     "tcgdexId": "sv03-133",
     "variants": {
@@ -9181,8 +9314,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/134.png",
-      "large": "https://images.pokemontcg.io/sv3/134_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-134/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-134/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-134/large"
     },
     "tcgdexId": "sv03-134",
     "variants": {
@@ -9253,8 +9387,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/135.png",
-      "large": "https://images.pokemontcg.io/sv3/135_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-135/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-135/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-135/large"
     },
     "tcgdexId": "sv03-135",
     "variants": {
@@ -9323,8 +9458,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/136.png",
-      "large": "https://images.pokemontcg.io/sv3/136_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-136/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-136/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-136/large"
     },
     "tcgdexId": "sv03-136",
     "variants": {
@@ -9385,8 +9521,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/137.png",
-      "large": "https://images.pokemontcg.io/sv3/137_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-137/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-137/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-137/large"
     },
     "tcgdexId": "sv03-137",
     "variants": {
@@ -9454,8 +9591,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/138.png",
-      "large": "https://images.pokemontcg.io/sv3/138_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-138/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-138/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-138/large"
     },
     "tcgdexId": "sv03-138",
     "variants": {
@@ -9525,8 +9663,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/139.png",
-      "large": "https://images.pokemontcg.io/sv3/139_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-139/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-139/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-139/large"
     },
     "tcgdexId": "sv03-139",
     "variants": {
@@ -9594,8 +9733,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/140.png",
-      "large": "https://images.pokemontcg.io/sv3/140_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-140/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-140/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-140/large"
     },
     "tcgdexId": "sv03-140",
     "variants": {
@@ -9670,8 +9810,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/141.png",
-      "large": "https://images.pokemontcg.io/sv3/141_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-141/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-141/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-141/large"
     },
     "tcgdexId": "sv03-141",
     "variants": {
@@ -9745,8 +9886,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/142.png",
-      "large": "https://images.pokemontcg.io/sv3/142_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-142/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-142/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-142/large"
     },
     "tcgdexId": "sv03-142",
     "variants": {
@@ -9818,8 +9960,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/143.png",
-      "large": "https://images.pokemontcg.io/sv3/143_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-143/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-143/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-143/large"
     },
     "tcgdexId": "sv03-143",
     "variants": {
@@ -9896,8 +10039,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/144.png",
-      "large": "https://images.pokemontcg.io/sv3/144_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-144/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-144/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-144/large"
     },
     "tcgdexId": "sv03-144",
     "variants": {
@@ -9973,8 +10117,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/145.png",
-      "large": "https://images.pokemontcg.io/sv3/145_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-145/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-145/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-145/large"
     },
     "tcgdexId": "sv03-145",
     "variants": {
@@ -10053,8 +10198,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/146.png",
-      "large": "https://images.pokemontcg.io/sv3/146_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-146/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-146/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-146/large"
     },
     "tcgdexId": "sv03-146",
     "variants": {
@@ -10119,8 +10265,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/147.png",
-      "large": "https://images.pokemontcg.io/sv3/147_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-147/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-147/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-147/large"
     },
     "tcgdexId": "sv03-147",
     "variants": {
@@ -10186,8 +10333,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/148.png",
-      "large": "https://images.pokemontcg.io/sv3/148_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-148/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-148/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-148/large"
     },
     "tcgdexId": "sv03-148",
     "variants": {
@@ -10265,8 +10413,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/149.png",
-      "large": "https://images.pokemontcg.io/sv3/149_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-149/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-149/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-149/large"
     },
     "tcgdexId": "sv03-149",
     "variants": {
@@ -10344,8 +10493,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/150.png",
-      "large": "https://images.pokemontcg.io/sv3/150_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-150/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-150/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-150/large"
     },
     "tcgdexId": "sv03-150",
     "variants": {
@@ -10418,8 +10568,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/151.png",
-      "large": "https://images.pokemontcg.io/sv3/151_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-151/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-151/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-151/large"
     },
     "tcgdexId": "sv03-151",
     "variants": {
@@ -10485,8 +10636,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/152.png",
-      "large": "https://images.pokemontcg.io/sv3/152_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-152/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-152/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-152/large"
     },
     "tcgdexId": "sv03-152",
     "variants": {
@@ -10568,8 +10720,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/153.png",
-      "large": "https://images.pokemontcg.io/sv3/153_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-153/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-153/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-153/large"
     },
     "tcgdexId": "sv03-153",
     "variants": {
@@ -10635,8 +10788,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/154.png",
-      "large": "https://images.pokemontcg.io/sv3/154_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-154/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-154/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-154/large"
     },
     "tcgdexId": "sv03-154",
     "variants": {
@@ -10704,8 +10858,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/155.png",
-      "large": "https://images.pokemontcg.io/sv3/155_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-155/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-155/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-155/large"
     },
     "tcgdexId": "sv03-155",
     "variants": {
@@ -10781,8 +10936,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/156.png",
-      "large": "https://images.pokemontcg.io/sv3/156_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-156/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-156/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-156/large"
     },
     "tcgdexId": "sv03-156",
     "variants": {
@@ -10836,8 +10992,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/157.png",
-      "large": "https://images.pokemontcg.io/sv3/157_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-157/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-157/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-157/large"
     },
     "tcgdexId": "sv03-157",
     "variants": {
@@ -10903,8 +11060,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/158.png",
-      "large": "https://images.pokemontcg.io/sv3/158_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-158/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-158/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-158/large"
     },
     "tcgdexId": "sv03-158",
     "variants": {
@@ -10972,8 +11130,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/159.png",
-      "large": "https://images.pokemontcg.io/sv3/159_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-159/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-159/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-159/large"
     },
     "tcgdexId": "sv03-159",
     "variants": {
@@ -11035,8 +11194,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/160.png",
-      "large": "https://images.pokemontcg.io/sv3/160_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-160/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-160/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-160/large"
     },
     "tcgdexId": "sv03-160",
     "variants": {
@@ -11089,8 +11249,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/161.png",
-      "large": "https://images.pokemontcg.io/sv3/161_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-161/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-161/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-161/large"
     },
     "tcgdexId": "sv03-161",
     "variants": {
@@ -11156,8 +11317,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/162.png",
-      "large": "https://images.pokemontcg.io/sv3/162_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-162/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-162/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-162/large"
     },
     "tcgdexId": "sv03-162",
     "variants": {
@@ -11225,8 +11387,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/163.png",
-      "large": "https://images.pokemontcg.io/sv3/163_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-163/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-163/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-163/large"
     },
     "tcgdexId": "sv03-163",
     "variants": {
@@ -11297,8 +11460,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/164.png",
-      "large": "https://images.pokemontcg.io/sv3/164_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-164/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-164/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-164/large"
     },
     "tcgdexId": "sv03-164",
     "variants": {
@@ -11366,8 +11530,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/165.png",
-      "large": "https://images.pokemontcg.io/sv3/165_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-165/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-165/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-165/large"
     },
     "tcgdexId": "sv03-165",
     "variants": {
@@ -11444,8 +11609,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/166.png",
-      "large": "https://images.pokemontcg.io/sv3/166_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-166/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-166/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-166/large"
     },
     "tcgdexId": "sv03-166",
     "variants": {
@@ -11515,8 +11681,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/167.png",
-      "large": "https://images.pokemontcg.io/sv3/167_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-167/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-167/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-167/large"
     },
     "tcgdexId": "sv03-167",
     "variants": {
@@ -11584,8 +11751,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/168.png",
-      "large": "https://images.pokemontcg.io/sv3/168_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-168/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-168/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-168/large"
     },
     "tcgdexId": "sv03-168",
     "variants": {
@@ -11661,8 +11829,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/169.png",
-      "large": "https://images.pokemontcg.io/sv3/169_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-169/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-169/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-169/large"
     },
     "tcgdexId": "sv03-169",
     "variants": {
@@ -11722,8 +11891,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/170.png",
-      "large": "https://images.pokemontcg.io/sv3/170_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-170/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-170/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-170/large"
     },
     "tcgdexId": "sv03-170",
     "variants": {
@@ -11795,8 +11965,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/171.png",
-      "large": "https://images.pokemontcg.io/sv3/171_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-171/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-171/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-171/large"
     },
     "tcgdexId": "sv03-171",
     "variants": {
@@ -11867,8 +12038,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/172.png",
-      "large": "https://images.pokemontcg.io/sv3/172_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-172/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-172/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-172/large"
     },
     "tcgdexId": "sv03-172",
     "variants": {
@@ -11936,8 +12108,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/173.png",
-      "large": "https://images.pokemontcg.io/sv3/173_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-173/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-173/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-173/large"
     },
     "tcgdexId": "sv03-173",
     "variants": {
@@ -12003,8 +12176,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/174.png",
-      "large": "https://images.pokemontcg.io/sv3/174_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-174/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-174/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-174/large"
     },
     "tcgdexId": "sv03-174",
     "variants": {
@@ -12064,8 +12238,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/175.png",
-      "large": "https://images.pokemontcg.io/sv3/175_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-175/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-175/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-175/large"
     },
     "tcgdexId": "sv03-175",
     "variants": {
@@ -12125,8 +12300,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/176.png",
-      "large": "https://images.pokemontcg.io/sv3/176_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-176/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-176/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-176/large"
     },
     "tcgdexId": "sv03-176",
     "variants": {
@@ -12195,8 +12371,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/177.png",
-      "large": "https://images.pokemontcg.io/sv3/177_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-177/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-177/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-177/large"
     },
     "tcgdexId": "sv03-177",
     "variants": {
@@ -12265,8 +12442,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/178.png",
-      "large": "https://images.pokemontcg.io/sv3/178_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-178/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-178/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-178/large"
     },
     "tcgdexId": "sv03-178",
     "variants": {
@@ -12341,8 +12519,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/179.png",
-      "large": "https://images.pokemontcg.io/sv3/179_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-179/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-179/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-179/large"
     },
     "tcgdexId": "sv03-179",
     "variants": {
@@ -12402,8 +12581,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/180.png",
-      "large": "https://images.pokemontcg.io/sv3/180_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-180/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-180/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-180/large"
     },
     "tcgdexId": "sv03-180",
     "variants": {
@@ -12465,8 +12645,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/181.png",
-      "large": "https://images.pokemontcg.io/sv3/181_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-181/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-181/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-181/large"
     },
     "tcgdexId": "sv03-181",
     "variants": {
@@ -12537,8 +12718,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/182.png",
-      "large": "https://images.pokemontcg.io/sv3/182_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-182/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-182/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-182/large"
     },
     "tcgdexId": "sv03-182",
     "variants": {
@@ -12609,8 +12791,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/183.png",
-      "large": "https://images.pokemontcg.io/sv3/183_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-183/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-183/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-183/large"
     },
     "tcgdexId": "sv03-183",
     "variants": {
@@ -12681,8 +12864,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/184.png",
-      "large": "https://images.pokemontcg.io/sv3/184_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-184/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-184/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-184/large"
     },
     "tcgdexId": "sv03-184",
     "variants": {
@@ -12756,8 +12940,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/185.png",
-      "large": "https://images.pokemontcg.io/sv3/185_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-185/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-185/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-185/large"
     },
     "tcgdexId": "sv03-185",
     "variants": {
@@ -12789,8 +12974,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/186.png",
-      "large": "https://images.pokemontcg.io/sv3/186_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-186/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-186/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-186/large"
     },
     "tcgdexId": "sv03-186",
     "variants": {
@@ -12822,8 +13008,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/187.png",
-      "large": "https://images.pokemontcg.io/sv3/187_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-187/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-187/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-187/large"
     },
     "tcgdexId": "sv03-187",
     "variants": {
@@ -12855,8 +13042,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/188.png",
-      "large": "https://images.pokemontcg.io/sv3/188_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-188/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-188/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-188/large"
     },
     "tcgdexId": "sv03-188",
     "variants": {
@@ -12889,8 +13077,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/189.png",
-      "large": "https://images.pokemontcg.io/sv3/189_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-189/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-189/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-189/large"
     },
     "tcgdexId": "sv03-189",
     "variants": {
@@ -12922,8 +13111,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/190.png",
-      "large": "https://images.pokemontcg.io/sv3/190_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-190/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-190/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-190/large"
     },
     "tcgdexId": "sv03-190",
     "variants": {
@@ -12955,8 +13145,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/191.png",
-      "large": "https://images.pokemontcg.io/sv3/191_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-191/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-191/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-191/large"
     },
     "tcgdexId": "sv03-191",
     "variants": {
@@ -12988,8 +13179,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/192.png",
-      "large": "https://images.pokemontcg.io/sv3/192_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-192/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-192/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-192/large"
     },
     "tcgdexId": "sv03-192",
     "variants": {
@@ -13021,8 +13213,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/193.png",
-      "large": "https://images.pokemontcg.io/sv3/193_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-193/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-193/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-193/large"
     },
     "tcgdexId": "sv03-193",
     "variants": {
@@ -13054,8 +13247,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/194.png",
-      "large": "https://images.pokemontcg.io/sv3/194_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-194/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-194/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-194/large"
     },
     "tcgdexId": "sv03-194",
     "variants": {
@@ -13087,8 +13281,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/195.png",
-      "large": "https://images.pokemontcg.io/sv3/195_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-195/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-195/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-195/large"
     },
     "tcgdexId": "sv03-195",
     "variants": {
@@ -13120,8 +13315,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/196.png",
-      "large": "https://images.pokemontcg.io/sv3/196_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-196/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-196/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-196/large"
     },
     "tcgdexId": "sv03-196",
     "variants": {
@@ -13153,8 +13349,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/197.png",
-      "large": "https://images.pokemontcg.io/sv3/197_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-197/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-197/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-197/large"
     },
     "tcgdexId": "sv03-197",
     "variants": {
@@ -13226,8 +13423,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/198.png",
-      "large": "https://images.pokemontcg.io/sv3/198_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-198/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-198/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-198/large"
     },
     "tcgdexId": "sv03-198",
     "variants": {
@@ -13295,8 +13493,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/199.png",
-      "large": "https://images.pokemontcg.io/sv3/199_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-199/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-199/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-199/large"
     },
     "tcgdexId": "sv03-199",
     "variants": {
@@ -13365,8 +13564,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/200.png",
-      "large": "https://images.pokemontcg.io/sv3/200_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-200/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-200/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-200/large"
     },
     "tcgdexId": "sv03-200",
     "variants": {
@@ -13435,8 +13635,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/201.png",
-      "large": "https://images.pokemontcg.io/sv3/201_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-201/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-201/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-201/large"
     },
     "tcgdexId": "sv03-201",
     "variants": {
@@ -13490,8 +13691,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/202.png",
-      "large": "https://images.pokemontcg.io/sv3/202_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-202/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-202/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-202/large"
     },
     "tcgdexId": "sv03-202",
     "variants": {
@@ -13561,8 +13763,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/203.png",
-      "large": "https://images.pokemontcg.io/sv3/203_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-203/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-203/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-203/large"
     },
     "tcgdexId": "sv03-203",
     "variants": {
@@ -13632,8 +13835,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/204.png",
-      "large": "https://images.pokemontcg.io/sv3/204_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-204/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-204/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-204/large"
     },
     "tcgdexId": "sv03-204",
     "variants": {
@@ -13708,8 +13912,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/205.png",
-      "large": "https://images.pokemontcg.io/sv3/205_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-205/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-205/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-205/large"
     },
     "tcgdexId": "sv03-205",
     "variants": {
@@ -13775,8 +13980,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/206.png",
-      "large": "https://images.pokemontcg.io/sv3/206_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-206/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-206/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-206/large"
     },
     "tcgdexId": "sv03-206",
     "variants": {
@@ -13842,8 +14048,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/207.png",
-      "large": "https://images.pokemontcg.io/sv3/207_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-207/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-207/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-207/large"
     },
     "tcgdexId": "sv03-207",
     "variants": {
@@ -13911,8 +14118,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/208.png",
-      "large": "https://images.pokemontcg.io/sv3/208_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-208/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-208/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-208/large"
     },
     "tcgdexId": "sv03-208",
     "variants": {
@@ -13972,8 +14180,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/209.png",
-      "large": "https://images.pokemontcg.io/sv3/209_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-209/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-209/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-209/large"
     },
     "tcgdexId": "sv03-209",
     "variants": {
@@ -14038,8 +14247,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/210.png",
-      "large": "https://images.pokemontcg.io/sv3/210_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-210/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-210/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-210/large"
     },
     "tcgdexId": "sv03-210",
     "variants": {
@@ -14115,8 +14325,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/211.png",
-      "large": "https://images.pokemontcg.io/sv3/211_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-211/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-211/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-211/large"
     },
     "tcgdexId": "sv03-211",
     "variants": {
@@ -14197,8 +14408,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/212.png",
-      "large": "https://images.pokemontcg.io/sv3/212_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-212/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-212/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-212/large"
     },
     "tcgdexId": "sv03-212",
     "variants": {
@@ -14269,8 +14481,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/213.png",
-      "large": "https://images.pokemontcg.io/sv3/213_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-213/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-213/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-213/large"
     },
     "tcgdexId": "sv03-213",
     "variants": {
@@ -14341,8 +14554,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/214.png",
-      "large": "https://images.pokemontcg.io/sv3/214_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-214/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-214/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-214/large"
     },
     "tcgdexId": "sv03-214",
     "variants": {
@@ -14414,8 +14628,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/215.png",
-      "large": "https://images.pokemontcg.io/sv3/215_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-215/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-215/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-215/large"
     },
     "tcgdexId": "sv03-215",
     "variants": {
@@ -14491,8 +14706,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/216.png",
-      "large": "https://images.pokemontcg.io/sv3/216_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-216/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-216/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-216/large"
     },
     "tcgdexId": "sv03-216",
     "variants": {
@@ -14563,8 +14779,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/217.png",
-      "large": "https://images.pokemontcg.io/sv3/217_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-217/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-217/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-217/large"
     },
     "tcgdexId": "sv03-217",
     "variants": {
@@ -14596,8 +14813,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/218.png",
-      "large": "https://images.pokemontcg.io/sv3/218_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-218/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-218/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-218/large"
     },
     "tcgdexId": "sv03-218",
     "variants": {
@@ -14629,8 +14847,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/219.png",
-      "large": "https://images.pokemontcg.io/sv3/219_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-219/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-219/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-219/large"
     },
     "tcgdexId": "sv03-219",
     "variants": {
@@ -14662,8 +14881,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/220.png",
-      "large": "https://images.pokemontcg.io/sv3/220_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-220/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-220/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-220/large"
     },
     "tcgdexId": "sv03-220",
     "variants": {
@@ -14695,8 +14915,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/221.png",
-      "large": "https://images.pokemontcg.io/sv3/221_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-221/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-221/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-221/large"
     },
     "tcgdexId": "sv03-221",
     "variants": {
@@ -14761,8 +14982,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/222.png",
-      "large": "https://images.pokemontcg.io/sv3/222_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-222/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-222/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-222/large"
     },
     "tcgdexId": "sv03-222",
     "variants": {
@@ -14834,8 +15056,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/223.png",
-      "large": "https://images.pokemontcg.io/sv3/223_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-223/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-223/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-223/large"
     },
     "tcgdexId": "sv03-223",
     "variants": {
@@ -14911,8 +15134,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/224.png",
-      "large": "https://images.pokemontcg.io/sv3/224_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-224/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-224/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-224/large"
     },
     "tcgdexId": "sv03-224",
     "variants": {
@@ -14983,8 +15207,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/225.png",
-      "large": "https://images.pokemontcg.io/sv3/225_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-225/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-225/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-225/large"
     },
     "tcgdexId": "sv03-225",
     "variants": {
@@ -15016,8 +15241,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/226.png",
-      "large": "https://images.pokemontcg.io/sv3/226_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-226/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-226/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-226/large"
     },
     "tcgdexId": "sv03-226",
     "variants": {
@@ -15049,8 +15275,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/227.png",
-      "large": "https://images.pokemontcg.io/sv3/227_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-227/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-227/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-227/large"
     },
     "tcgdexId": "sv03-227",
     "variants": {
@@ -15122,8 +15349,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/228.png",
-      "large": "https://images.pokemontcg.io/sv3/228_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-228/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-228/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-228/large"
     },
     "tcgdexId": "sv03-228",
     "variants": {
@@ -15155,8 +15383,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/229.png",
-      "large": "https://images.pokemontcg.io/sv3/229_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-229/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-229/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-229/large"
     },
     "tcgdexId": "sv03-229",
     "variants": {
@@ -15183,8 +15412,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv3/230.png",
-      "large": "https://images.pokemontcg.io/sv3/230_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv3-230/small",
+      "medium": "https://images.scrydex.com/pokemon/sv3-230/medium",
+      "large": "https://images.scrydex.com/pokemon/sv3-230/large"
     },
     "tcgdexId": "sv03-230",
     "variants": {

@@ -52,8 +52,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/1.png",
-      "large": "https://images.pokemontcg.io/ecard1/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-1/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-1/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-1/large"
     },
     "tcgdexId": "ecard1-1",
     "variants": {
@@ -118,8 +119,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/2.png",
-      "large": "https://images.pokemontcg.io/ecard1/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-2/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-2/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-2/large"
     },
     "tcgdexId": "ecard1-2",
     "variants": {
@@ -183,8 +185,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/3.png",
-      "large": "https://images.pokemontcg.io/ecard1/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-3/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-3/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-3/large"
     },
     "tcgdexId": "ecard1-3",
     "variants": {
@@ -248,8 +251,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/4.png",
-      "large": "https://images.pokemontcg.io/ecard1/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-4/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-4/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-4/large"
     },
     "tcgdexId": "ecard1-4",
     "variants": {
@@ -308,8 +312,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/5.png",
-      "large": "https://images.pokemontcg.io/ecard1/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-5/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-5/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-5/large"
     },
     "tcgdexId": "ecard1-5",
     "variants": {
@@ -375,8 +380,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/6.png",
-      "large": "https://images.pokemontcg.io/ecard1/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-6/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-6/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-6/large"
     },
     "tcgdexId": "ecard1-6",
     "variants": {
@@ -438,8 +444,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/7.png",
-      "large": "https://images.pokemontcg.io/ecard1/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-7/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-7/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-7/large"
     },
     "tcgdexId": "ecard1-7",
     "variants": {
@@ -506,8 +513,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/8.png",
-      "large": "https://images.pokemontcg.io/ecard1/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-8/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-8/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-8/large"
     },
     "tcgdexId": "ecard1-8",
     "variants": {
@@ -565,8 +573,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/9.png",
-      "large": "https://images.pokemontcg.io/ecard1/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-9/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-9/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-9/large"
     },
     "tcgdexId": "ecard1-9",
     "variants": {
@@ -637,8 +646,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/10.png",
-      "large": "https://images.pokemontcg.io/ecard1/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-10/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-10/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-10/large"
     },
     "tcgdexId": "ecard1-10",
     "variants": {
@@ -706,8 +716,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/11.png",
-      "large": "https://images.pokemontcg.io/ecard1/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-11/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-11/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-11/large"
     },
     "tcgdexId": "ecard1-11",
     "variants": {
@@ -773,8 +784,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/12.png",
-      "large": "https://images.pokemontcg.io/ecard1/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-12/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-12/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-12/large"
     },
     "tcgdexId": "ecard1-12",
     "variants": {
@@ -843,8 +855,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/13.png",
-      "large": "https://images.pokemontcg.io/ecard1/13_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-13/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-13/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-13/large"
     },
     "tcgdexId": "ecard1-13",
     "variants": {
@@ -911,8 +924,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/14.png",
-      "large": "https://images.pokemontcg.io/ecard1/14_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-14/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-14/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-14/large"
     },
     "tcgdexId": "ecard1-14",
     "variants": {
@@ -978,8 +992,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/15.png",
-      "large": "https://images.pokemontcg.io/ecard1/15_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-15/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-15/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-15/large"
     },
     "tcgdexId": "ecard1-15",
     "variants": {
@@ -1044,8 +1059,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/16.png",
-      "large": "https://images.pokemontcg.io/ecard1/16_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-16/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-16/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-16/large"
     },
     "tcgdexId": "ecard1-16",
     "variants": {
@@ -1098,8 +1114,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/17.png",
-      "large": "https://images.pokemontcg.io/ecard1/17_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-17/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-17/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-17/large"
     },
     "tcgdexId": "ecard1-17",
     "variants": {
@@ -1170,8 +1187,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/18.png",
-      "large": "https://images.pokemontcg.io/ecard1/18_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-18/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-18/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-18/large"
     },
     "tcgdexId": "ecard1-18",
     "variants": {
@@ -1225,8 +1243,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/19.png",
-      "large": "https://images.pokemontcg.io/ecard1/19_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-19/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-19/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-19/large"
     },
     "tcgdexId": "ecard1-19",
     "variants": {
@@ -1291,8 +1310,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/20.png",
-      "large": "https://images.pokemontcg.io/ecard1/20_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-20/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-20/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-20/large"
     },
     "tcgdexId": "ecard1-20",
     "variants": {
@@ -1358,8 +1378,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/21.png",
-      "large": "https://images.pokemontcg.io/ecard1/21_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-21/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-21/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-21/large"
     },
     "tcgdexId": "ecard1-21",
     "variants": {
@@ -1412,8 +1433,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/22.png",
-      "large": "https://images.pokemontcg.io/ecard1/22_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-22/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-22/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-22/large"
     },
     "tcgdexId": "ecard1-22",
     "variants": {
@@ -1478,8 +1500,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/23.png",
-      "large": "https://images.pokemontcg.io/ecard1/23_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-23/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-23/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-23/large"
     },
     "tcgdexId": "ecard1-23",
     "variants": {
@@ -1544,8 +1567,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/24.png",
-      "large": "https://images.pokemontcg.io/ecard1/24_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-24/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-24/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-24/large"
     },
     "tcgdexId": "ecard1-24",
     "variants": {
@@ -1610,8 +1634,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/25.png",
-      "large": "https://images.pokemontcg.io/ecard1/25_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-25/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-25/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-25/large"
     },
     "tcgdexId": "ecard1-25",
     "variants": {
@@ -1673,8 +1698,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/26.png",
-      "large": "https://images.pokemontcg.io/ecard1/26_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-26/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-26/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-26/large"
     },
     "tcgdexId": "ecard1-26",
     "variants": {
@@ -1746,8 +1772,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/27.png",
-      "large": "https://images.pokemontcg.io/ecard1/27_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-27/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-27/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-27/large"
     },
     "tcgdexId": "ecard1-27",
     "variants": {
@@ -1812,8 +1839,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/28.png",
-      "large": "https://images.pokemontcg.io/ecard1/28_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-28/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-28/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-28/large"
     },
     "tcgdexId": "ecard1-28",
     "variants": {
@@ -1886,8 +1914,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/29.png",
-      "large": "https://images.pokemontcg.io/ecard1/29_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-29/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-29/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-29/large"
     },
     "tcgdexId": "ecard1-29",
     "variants": {
@@ -1952,8 +1981,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/30.png",
-      "large": "https://images.pokemontcg.io/ecard1/30_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-30/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-30/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-30/large"
     },
     "tcgdexId": "ecard1-30",
     "variants": {
@@ -2016,8 +2046,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/31.png",
-      "large": "https://images.pokemontcg.io/ecard1/31_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-31/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-31/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-31/large"
     },
     "tcgdexId": "ecard1-31",
     "variants": {
@@ -2084,8 +2115,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/32.png",
-      "large": "https://images.pokemontcg.io/ecard1/32_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-32/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-32/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-32/large"
     },
     "tcgdexId": "ecard1-32",
     "variants": {
@@ -2149,8 +2181,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/33.png",
-      "large": "https://images.pokemontcg.io/ecard1/33_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-33/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-33/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-33/large"
     },
     "tcgdexId": "ecard1-33",
     "variants": {
@@ -2215,8 +2248,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/34.png",
-      "large": "https://images.pokemontcg.io/ecard1/34_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-34/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-34/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-34/large"
     },
     "tcgdexId": "ecard1-34",
     "variants": {
@@ -2280,8 +2314,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/35.png",
-      "large": "https://images.pokemontcg.io/ecard1/35_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-35/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-35/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-35/large"
     },
     "tcgdexId": "ecard1-35",
     "variants": {
@@ -2347,8 +2382,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/36.png",
-      "large": "https://images.pokemontcg.io/ecard1/36_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-36/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-36/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-36/large"
     },
     "tcgdexId": "ecard1-36",
     "variants": {
@@ -2412,8 +2448,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/37.png",
-      "large": "https://images.pokemontcg.io/ecard1/37_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-37/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-37/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-37/large"
     },
     "tcgdexId": "ecard1-37",
     "variants": {
@@ -2472,8 +2509,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/38.png",
-      "large": "https://images.pokemontcg.io/ecard1/38_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-38/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-38/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-38/large"
     },
     "tcgdexId": "ecard1-38",
     "variants": {
@@ -2539,8 +2577,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/39.png",
-      "large": "https://images.pokemontcg.io/ecard1/39_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-39/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-39/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-39/large"
     },
     "tcgdexId": "ecard1-39",
     "variants": {
@@ -2606,8 +2645,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/40.png",
-      "large": "https://images.pokemontcg.io/ecard1/40_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-40/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-40/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-40/large"
     },
     "tcgdexId": "ecard1-40",
     "variants": {
@@ -2669,8 +2709,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/41.png",
-      "large": "https://images.pokemontcg.io/ecard1/41_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-41/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-41/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-41/large"
     },
     "tcgdexId": "ecard1-41",
     "variants": {
@@ -2737,8 +2778,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/42.png",
-      "large": "https://images.pokemontcg.io/ecard1/42_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-42/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-42/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-42/large"
     },
     "tcgdexId": "ecard1-42",
     "variants": {
@@ -2796,8 +2838,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/43.png",
-      "large": "https://images.pokemontcg.io/ecard1/43_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-43/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-43/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-43/large"
     },
     "tcgdexId": "ecard1-43",
     "variants": {
@@ -2868,8 +2911,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/44.png",
-      "large": "https://images.pokemontcg.io/ecard1/44_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-44/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-44/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-44/large"
     },
     "tcgdexId": "ecard1-44",
     "variants": {
@@ -2937,8 +2981,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/45.png",
-      "large": "https://images.pokemontcg.io/ecard1/45_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-45/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-45/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-45/large"
     },
     "tcgdexId": "ecard1-45",
     "variants": {
@@ -3004,8 +3049,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/46.png",
-      "large": "https://images.pokemontcg.io/ecard1/46_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-46/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-46/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-46/large"
     },
     "tcgdexId": "ecard1-46",
     "variants": {
@@ -3071,8 +3117,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/47.png",
-      "large": "https://images.pokemontcg.io/ecard1/47_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-47/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-47/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-47/large"
     },
     "tcgdexId": "ecard1-47",
     "variants": {
@@ -3141,8 +3188,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/48.png",
-      "large": "https://images.pokemontcg.io/ecard1/48_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-48/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-48/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-48/large"
     },
     "tcgdexId": "ecard1-48",
     "variants": {
@@ -3209,8 +3257,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/49.png",
-      "large": "https://images.pokemontcg.io/ecard1/49_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-49/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-49/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-49/large"
     },
     "tcgdexId": "ecard1-49",
     "variants": {
@@ -3276,8 +3325,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/50.png",
-      "large": "https://images.pokemontcg.io/ecard1/50_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-50/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-50/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-50/large"
     },
     "tcgdexId": "ecard1-50",
     "variants": {
@@ -3342,8 +3392,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/51.png",
-      "large": "https://images.pokemontcg.io/ecard1/51_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-51/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-51/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-51/large"
     },
     "tcgdexId": "ecard1-51",
     "variants": {
@@ -3396,8 +3447,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/52.png",
-      "large": "https://images.pokemontcg.io/ecard1/52_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-52/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-52/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-52/large"
     },
     "tcgdexId": "ecard1-52",
     "variants": {
@@ -3470,8 +3522,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/53.png",
-      "large": "https://images.pokemontcg.io/ecard1/53_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-53/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-53/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-53/large"
     },
     "tcgdexId": "ecard1-53",
     "variants": {
@@ -3542,8 +3595,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/54.png",
-      "large": "https://images.pokemontcg.io/ecard1/54_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-54/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-54/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-54/large"
     },
     "tcgdexId": "ecard1-54",
     "variants": {
@@ -3597,8 +3651,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/55.png",
-      "large": "https://images.pokemontcg.io/ecard1/55_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-55/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-55/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-55/large"
     },
     "tcgdexId": "ecard1-55",
     "variants": {
@@ -3663,8 +3718,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/56.png",
-      "large": "https://images.pokemontcg.io/ecard1/56_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-56/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-56/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-56/large"
     },
     "tcgdexId": "ecard1-56",
     "variants": {
@@ -3730,8 +3786,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/57.png",
-      "large": "https://images.pokemontcg.io/ecard1/57_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-57/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-57/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-57/large"
     },
     "tcgdexId": "ecard1-57",
     "variants": {
@@ -3784,8 +3841,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/58.png",
-      "large": "https://images.pokemontcg.io/ecard1/58_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-58/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-58/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-58/large"
     },
     "tcgdexId": "ecard1-58",
     "variants": {
@@ -3850,8 +3908,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/59.png",
-      "large": "https://images.pokemontcg.io/ecard1/59_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-59/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-59/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-59/large"
     },
     "tcgdexId": "ecard1-59",
     "variants": {
@@ -3916,8 +3975,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/60.png",
-      "large": "https://images.pokemontcg.io/ecard1/60_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-60/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-60/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-60/large"
     },
     "tcgdexId": "ecard1-60",
     "variants": {
@@ -3982,8 +4042,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/61.png",
-      "large": "https://images.pokemontcg.io/ecard1/61_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-61/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-61/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-61/large"
     },
     "tcgdexId": "ecard1-61",
     "variants": {
@@ -4045,8 +4106,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/62.png",
-      "large": "https://images.pokemontcg.io/ecard1/62_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-62/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-62/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-62/large"
     },
     "tcgdexId": "ecard1-62",
     "variants": {
@@ -4118,8 +4180,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/63.png",
-      "large": "https://images.pokemontcg.io/ecard1/63_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-63/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-63/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-63/large"
     },
     "tcgdexId": "ecard1-63",
     "variants": {
@@ -4185,8 +4248,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/64.png",
-      "large": "https://images.pokemontcg.io/ecard1/64_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-64/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-64/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-64/large"
     },
     "tcgdexId": "ecard1-64",
     "variants": {
@@ -4251,8 +4315,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/65.png",
-      "large": "https://images.pokemontcg.io/ecard1/65_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-65/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-65/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-65/large"
     },
     "tcgdexId": "ecard1-65",
     "variants": {
@@ -4325,8 +4390,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/66.png",
-      "large": "https://images.pokemontcg.io/ecard1/66_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-66/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-66/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-66/large"
     },
     "tcgdexId": "ecard1-66",
     "variants": {
@@ -4392,8 +4458,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/67.png",
-      "large": "https://images.pokemontcg.io/ecard1/67_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-67/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-67/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-67/large"
     },
     "tcgdexId": "ecard1-67",
     "variants": {
@@ -4458,8 +4525,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/68.png",
-      "large": "https://images.pokemontcg.io/ecard1/68_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-68/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-68/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-68/large"
     },
     "tcgdexId": "ecard1-68",
     "variants": {
@@ -4522,8 +4590,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/69.png",
-      "large": "https://images.pokemontcg.io/ecard1/69_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-69/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-69/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-69/large"
     },
     "tcgdexId": "ecard1-69",
     "variants": {
@@ -4590,8 +4659,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/70.png",
-      "large": "https://images.pokemontcg.io/ecard1/70_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-70/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-70/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-70/large"
     },
     "tcgdexId": "ecard1-70",
     "variants": {
@@ -4664,8 +4734,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/71.png",
-      "large": "https://images.pokemontcg.io/ecard1/71_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-71/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-71/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-71/large"
     },
     "tcgdexId": "ecard1-71",
     "variants": {
@@ -4734,8 +4805,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/72.png",
-      "large": "https://images.pokemontcg.io/ecard1/72_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-72/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-72/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-72/large"
     },
     "tcgdexId": "ecard1-72",
     "variants": {
@@ -4804,8 +4876,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/73.png",
-      "large": "https://images.pokemontcg.io/ecard1/73_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-73/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-73/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-73/large"
     },
     "tcgdexId": "ecard1-73",
     "variants": {
@@ -4874,8 +4947,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/74.png",
-      "large": "https://images.pokemontcg.io/ecard1/74_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-74/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-74/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-74/large"
     },
     "tcgdexId": "ecard1-74",
     "variants": {
@@ -4928,8 +5002,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/75.png",
-      "large": "https://images.pokemontcg.io/ecard1/75_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-75/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-75/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-75/large"
     },
     "tcgdexId": "ecard1-75",
     "variants": {
@@ -4996,8 +5071,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/76.png",
-      "large": "https://images.pokemontcg.io/ecard1/76_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-76/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-76/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-76/large"
     },
     "tcgdexId": "ecard1-76",
     "variants": {
@@ -5066,8 +5142,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/77.png",
-      "large": "https://images.pokemontcg.io/ecard1/77_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-77/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-77/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-77/large"
     },
     "tcgdexId": "ecard1-77",
     "variants": {
@@ -5137,8 +5214,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/78.png",
-      "large": "https://images.pokemontcg.io/ecard1/78_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-78/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-78/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-78/large"
     },
     "tcgdexId": "ecard1-78",
     "variants": {
@@ -5209,8 +5287,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/79.png",
-      "large": "https://images.pokemontcg.io/ecard1/79_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-79/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-79/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-79/large"
     },
     "tcgdexId": "ecard1-79",
     "variants": {
@@ -5284,8 +5363,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/80.png",
-      "large": "https://images.pokemontcg.io/ecard1/80_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-80/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-80/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-80/large"
     },
     "tcgdexId": "ecard1-80",
     "variants": {
@@ -5350,8 +5430,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/81.png",
-      "large": "https://images.pokemontcg.io/ecard1/81_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-81/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-81/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-81/large"
     },
     "tcgdexId": "ecard1-81",
     "variants": {
@@ -5420,8 +5501,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/82.png",
-      "large": "https://images.pokemontcg.io/ecard1/82_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-82/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-82/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-82/large"
     },
     "tcgdexId": "ecard1-82",
     "variants": {
@@ -5486,8 +5568,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/83.png",
-      "large": "https://images.pokemontcg.io/ecard1/83_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-83/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-83/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-83/large"
     },
     "tcgdexId": "ecard1-83",
     "variants": {
@@ -5554,8 +5637,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/84.png",
-      "large": "https://images.pokemontcg.io/ecard1/84_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-84/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-84/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-84/large"
     },
     "tcgdexId": "ecard1-84",
     "variants": {
@@ -5624,8 +5708,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/85.png",
-      "large": "https://images.pokemontcg.io/ecard1/85_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-85/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-85/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-85/large"
     },
     "tcgdexId": "ecard1-85",
     "variants": {
@@ -5693,8 +5778,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/86.png",
-      "large": "https://images.pokemontcg.io/ecard1/86_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-86/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-86/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-86/large"
     },
     "tcgdexId": "ecard1-86",
     "variants": {
@@ -5759,8 +5845,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/87.png",
-      "large": "https://images.pokemontcg.io/ecard1/87_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-87/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-87/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-87/large"
     },
     "tcgdexId": "ecard1-87",
     "variants": {
@@ -5820,8 +5907,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/88.png",
-      "large": "https://images.pokemontcg.io/ecard1/88_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-88/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-88/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-88/large"
     },
     "tcgdexId": "ecard1-88",
     "variants": {
@@ -5891,8 +5979,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/89.png",
-      "large": "https://images.pokemontcg.io/ecard1/89_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-89/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-89/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-89/large"
     },
     "tcgdexId": "ecard1-89",
     "variants": {
@@ -5949,8 +6038,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/90.png",
-      "large": "https://images.pokemontcg.io/ecard1/90_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-90/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-90/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-90/large"
     },
     "tcgdexId": "ecard1-90",
     "variants": {
@@ -6019,8 +6109,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/91.png",
-      "large": "https://images.pokemontcg.io/ecard1/91_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-91/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-91/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-91/large"
     },
     "tcgdexId": "ecard1-91",
     "variants": {
@@ -6087,8 +6178,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/92.png",
-      "large": "https://images.pokemontcg.io/ecard1/92_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-92/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-92/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-92/large"
     },
     "tcgdexId": "ecard1-92",
     "variants": {
@@ -6153,8 +6245,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/93.png",
-      "large": "https://images.pokemontcg.io/ecard1/93_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-93/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-93/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-93/large"
     },
     "tcgdexId": "ecard1-93",
     "variants": {
@@ -6220,8 +6313,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/94.png",
-      "large": "https://images.pokemontcg.io/ecard1/94_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-94/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-94/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-94/large"
     },
     "tcgdexId": "ecard1-94",
     "variants": {
@@ -6287,8 +6381,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/95.png",
-      "large": "https://images.pokemontcg.io/ecard1/95_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-95/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-95/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-95/large"
     },
     "tcgdexId": "ecard1-95",
     "variants": {
@@ -6354,8 +6449,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/96.png",
-      "large": "https://images.pokemontcg.io/ecard1/96_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-96/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-96/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-96/large"
     },
     "tcgdexId": "ecard1-96",
     "variants": {
@@ -6421,8 +6517,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/97.png",
-      "large": "https://images.pokemontcg.io/ecard1/97_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-97/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-97/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-97/large"
     },
     "tcgdexId": "ecard1-97",
     "variants": {
@@ -6488,8 +6585,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/98.png",
-      "large": "https://images.pokemontcg.io/ecard1/98_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-98/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-98/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-98/large"
     },
     "tcgdexId": "ecard1-98",
     "variants": {
@@ -6561,8 +6659,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/99.png",
-      "large": "https://images.pokemontcg.io/ecard1/99_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-99/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-99/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-99/large"
     },
     "tcgdexId": "ecard1-99",
     "variants": {
@@ -6634,8 +6733,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/100.png",
-      "large": "https://images.pokemontcg.io/ecard1/100_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-100/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-100/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-100/large"
     },
     "tcgdexId": "ecard1-100",
     "variants": {
@@ -6700,8 +6800,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/101.png",
-      "large": "https://images.pokemontcg.io/ecard1/101_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-101/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-101/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-101/large"
     },
     "tcgdexId": "ecard1-101",
     "variants": {
@@ -6770,8 +6871,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/102.png",
-      "large": "https://images.pokemontcg.io/ecard1/102_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-102/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-102/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-102/large"
     },
     "tcgdexId": "ecard1-102",
     "variants": {
@@ -6843,8 +6945,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/103.png",
-      "large": "https://images.pokemontcg.io/ecard1/103_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-103/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-103/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-103/large"
     },
     "tcgdexId": "ecard1-103",
     "variants": {
@@ -6910,8 +7013,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/104.png",
-      "large": "https://images.pokemontcg.io/ecard1/104_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-104/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-104/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-104/large"
     },
     "tcgdexId": "ecard1-104",
     "variants": {
@@ -6977,8 +7081,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/105.png",
-      "large": "https://images.pokemontcg.io/ecard1/105_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-105/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-105/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-105/large"
     },
     "tcgdexId": "ecard1-105",
     "variants": {
@@ -7040,8 +7145,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/106.png",
-      "large": "https://images.pokemontcg.io/ecard1/106_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-106/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-106/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-106/large"
     },
     "tcgdexId": "ecard1-106",
     "variants": {
@@ -7092,8 +7198,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/107.png",
-      "large": "https://images.pokemontcg.io/ecard1/107_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-107/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-107/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-107/large"
     },
     "tcgdexId": "ecard1-107",
     "variants": {
@@ -7149,8 +7256,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/108.png",
-      "large": "https://images.pokemontcg.io/ecard1/108_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-108/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-108/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-108/large"
     },
     "tcgdexId": "ecard1-108",
     "variants": {
@@ -7212,8 +7320,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/109.png",
-      "large": "https://images.pokemontcg.io/ecard1/109_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-109/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-109/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-109/large"
     },
     "tcgdexId": "ecard1-109",
     "variants": {
@@ -7269,8 +7378,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/110.png",
-      "large": "https://images.pokemontcg.io/ecard1/110_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-110/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-110/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-110/large"
     },
     "tcgdexId": "ecard1-110",
     "variants": {
@@ -7326,8 +7436,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/111.png",
-      "large": "https://images.pokemontcg.io/ecard1/111_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-111/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-111/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-111/large"
     },
     "tcgdexId": "ecard1-111",
     "variants": {
@@ -7389,8 +7500,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/112.png",
-      "large": "https://images.pokemontcg.io/ecard1/112_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-112/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-112/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-112/large"
     },
     "tcgdexId": "ecard1-112",
     "variants": {
@@ -7452,8 +7564,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/113.png",
-      "large": "https://images.pokemontcg.io/ecard1/113_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-113/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-113/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-113/large"
     },
     "tcgdexId": "ecard1-113",
     "variants": {
@@ -7518,8 +7631,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/114.png",
-      "large": "https://images.pokemontcg.io/ecard1/114_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-114/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-114/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-114/large"
     },
     "tcgdexId": "ecard1-114",
     "variants": {
@@ -7577,8 +7691,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/115.png",
-      "large": "https://images.pokemontcg.io/ecard1/115_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-115/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-115/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-115/large"
     },
     "tcgdexId": "ecard1-115",
     "variants": {
@@ -7644,8 +7759,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/116.png",
-      "large": "https://images.pokemontcg.io/ecard1/116_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-116/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-116/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-116/large"
     },
     "tcgdexId": "ecard1-116",
     "variants": {
@@ -7711,8 +7827,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/117.png",
-      "large": "https://images.pokemontcg.io/ecard1/117_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-117/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-117/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-117/large"
     },
     "tcgdexId": "ecard1-117",
     "variants": {
@@ -7768,8 +7885,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/118.png",
-      "large": "https://images.pokemontcg.io/ecard1/118_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-118/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-118/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-118/large"
     },
     "tcgdexId": "ecard1-118",
     "variants": {
@@ -7825,8 +7943,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/119.png",
-      "large": "https://images.pokemontcg.io/ecard1/119_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-119/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-119/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-119/large"
     },
     "tcgdexId": "ecard1-119",
     "variants": {
@@ -7892,8 +8011,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/120.png",
-      "large": "https://images.pokemontcg.io/ecard1/120_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-120/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-120/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-120/large"
     },
     "tcgdexId": "ecard1-120",
     "variants": {
@@ -7959,8 +8079,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/121.png",
-      "large": "https://images.pokemontcg.io/ecard1/121_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-121/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-121/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-121/large"
     },
     "tcgdexId": "ecard1-121",
     "variants": {
@@ -8026,8 +8147,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/122.png",
-      "large": "https://images.pokemontcg.io/ecard1/122_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-122/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-122/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-122/large"
     },
     "tcgdexId": "ecard1-122",
     "variants": {
@@ -8099,8 +8221,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/123.png",
-      "large": "https://images.pokemontcg.io/ecard1/123_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-123/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-123/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-123/large"
     },
     "tcgdexId": "ecard1-123",
     "variants": {
@@ -8166,8 +8289,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/124.png",
-      "large": "https://images.pokemontcg.io/ecard1/124_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-124/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-124/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-124/large"
     },
     "tcgdexId": "ecard1-124",
     "variants": {
@@ -8233,8 +8357,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/125.png",
-      "large": "https://images.pokemontcg.io/ecard1/125_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-125/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-125/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-125/large"
     },
     "tcgdexId": "ecard1-125",
     "variants": {
@@ -8300,8 +8425,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/126.png",
-      "large": "https://images.pokemontcg.io/ecard1/126_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-126/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-126/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-126/large"
     },
     "tcgdexId": "ecard1-126",
     "variants": {
@@ -8355,8 +8481,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/127.png",
-      "large": "https://images.pokemontcg.io/ecard1/127_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-127/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-127/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-127/large"
     },
     "tcgdexId": "ecard1-127",
     "variants": {
@@ -8412,8 +8539,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/128.png",
-      "large": "https://images.pokemontcg.io/ecard1/128_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-128/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-128/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-128/large"
     },
     "tcgdexId": "ecard1-128",
     "variants": {
@@ -8479,8 +8607,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/129.png",
-      "large": "https://images.pokemontcg.io/ecard1/129_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-129/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-129/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-129/large"
     },
     "tcgdexId": "ecard1-129",
     "variants": {
@@ -8542,8 +8671,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/130.png",
-      "large": "https://images.pokemontcg.io/ecard1/130_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-130/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-130/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-130/large"
     },
     "tcgdexId": "ecard1-130",
     "variants": {
@@ -8609,8 +8739,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/131.png",
-      "large": "https://images.pokemontcg.io/ecard1/131_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-131/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-131/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-131/large"
     },
     "tcgdexId": "ecard1-131",
     "variants": {
@@ -8676,8 +8807,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/132.png",
-      "large": "https://images.pokemontcg.io/ecard1/132_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-132/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-132/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-132/large"
     },
     "tcgdexId": "ecard1-132",
     "variants": {
@@ -8742,8 +8874,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/133.png",
-      "large": "https://images.pokemontcg.io/ecard1/133_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-133/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-133/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-133/large"
     },
     "tcgdexId": "ecard1-133",
     "variants": {
@@ -8809,8 +8942,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/134.png",
-      "large": "https://images.pokemontcg.io/ecard1/134_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-134/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-134/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-134/large"
     },
     "tcgdexId": "ecard1-134",
     "variants": {
@@ -8876,8 +9010,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/135.png",
-      "large": "https://images.pokemontcg.io/ecard1/135_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-135/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-135/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-135/large"
     },
     "tcgdexId": "ecard1-135",
     "variants": {
@@ -8943,8 +9078,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/136.png",
-      "large": "https://images.pokemontcg.io/ecard1/136_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-136/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-136/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-136/large"
     },
     "tcgdexId": "ecard1-136",
     "variants": {
@@ -8974,8 +9110,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/137.png",
-      "large": "https://images.pokemontcg.io/ecard1/137_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-137/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-137/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-137/large"
     },
     "tcgdexId": "ecard1-137",
     "variants": {
@@ -9005,8 +9142,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/138.png",
-      "large": "https://images.pokemontcg.io/ecard1/138_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-138/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-138/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-138/large"
     },
     "tcgdexId": "ecard1-138",
     "variants": {
@@ -9031,8 +9169,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/139.png",
-      "large": "https://images.pokemontcg.io/ecard1/139_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-139/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-139/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-139/large"
     },
     "tcgdexId": "ecard1-139",
     "variants": {
@@ -9057,8 +9196,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/140.png",
-      "large": "https://images.pokemontcg.io/ecard1/140_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-140/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-140/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-140/large"
     },
     "tcgdexId": "ecard1-140",
     "variants": {
@@ -9083,8 +9223,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/141.png",
-      "large": "https://images.pokemontcg.io/ecard1/141_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-141/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-141/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-141/large"
     },
     "tcgdexId": "ecard1-141",
     "variants": {
@@ -9113,8 +9254,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/142.png",
-      "large": "https://images.pokemontcg.io/ecard1/142_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-142/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-142/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-142/large"
     },
     "tcgdexId": "ecard1-142",
     "variants": {
@@ -9139,8 +9281,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/143.png",
-      "large": "https://images.pokemontcg.io/ecard1/143_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-143/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-143/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-143/large"
     },
     "tcgdexId": "ecard1-143",
     "variants": {
@@ -9179,8 +9322,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/144.png",
-      "large": "https://images.pokemontcg.io/ecard1/144_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-144/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-144/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-144/large"
     },
     "tcgdexId": "ecard1-144",
     "variants": {
@@ -9209,8 +9353,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/145.png",
-      "large": "https://images.pokemontcg.io/ecard1/145_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-145/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-145/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-145/large"
     },
     "tcgdexId": "ecard1-145",
     "variants": {
@@ -9235,8 +9380,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/146.png",
-      "large": "https://images.pokemontcg.io/ecard1/146_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-146/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-146/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-146/large"
     },
     "tcgdexId": "ecard1-146",
     "variants": {
@@ -9261,8 +9407,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/147.png",
-      "large": "https://images.pokemontcg.io/ecard1/147_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-147/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-147/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-147/large"
     },
     "tcgdexId": "ecard1-147",
     "variants": {
@@ -9291,8 +9438,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/148.png",
-      "large": "https://images.pokemontcg.io/ecard1/148_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-148/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-148/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-148/large"
     },
     "tcgdexId": "ecard1-148",
     "variants": {
@@ -9321,8 +9469,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/149.png",
-      "large": "https://images.pokemontcg.io/ecard1/149_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-149/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-149/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-149/large"
     },
     "tcgdexId": "ecard1-149",
     "variants": {
@@ -9351,8 +9500,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/150.png",
-      "large": "https://images.pokemontcg.io/ecard1/150_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-150/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-150/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-150/large"
     },
     "tcgdexId": "ecard1-150",
     "variants": {
@@ -9378,8 +9528,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/151.png",
-      "large": "https://images.pokemontcg.io/ecard1/151_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-151/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-151/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-151/large"
     },
     "tcgdexId": "ecard1-151",
     "variants": {
@@ -9404,8 +9555,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/152.png",
-      "large": "https://images.pokemontcg.io/ecard1/152_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-152/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-152/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-152/large"
     },
     "tcgdexId": "ecard1-152",
     "variants": {
@@ -9432,8 +9584,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/153.png",
-      "large": "https://images.pokemontcg.io/ecard1/153_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-153/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-153/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-153/large"
     },
     "tcgdexId": "ecard1-153",
     "variants": {
@@ -9459,8 +9612,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/154.png",
-      "large": "https://images.pokemontcg.io/ecard1/154_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-154/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-154/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-154/large"
     },
     "tcgdexId": "ecard1-154",
     "variants": {
@@ -9485,8 +9639,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/155.png",
-      "large": "https://images.pokemontcg.io/ecard1/155_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-155/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-155/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-155/large"
     },
     "tcgdexId": "ecard1-155",
     "variants": {
@@ -9513,8 +9668,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/156.png",
-      "large": "https://images.pokemontcg.io/ecard1/156_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-156/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-156/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-156/large"
     },
     "tcgdexId": "ecard1-156",
     "variants": {
@@ -9541,8 +9697,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/157.png",
-      "large": "https://images.pokemontcg.io/ecard1/157_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-157/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-157/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-157/large"
     },
     "tcgdexId": "ecard1-157",
     "variants": {
@@ -9570,8 +9727,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/158.png",
-      "large": "https://images.pokemontcg.io/ecard1/158_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-158/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-158/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-158/large"
     },
     "tcgdexId": "ecard1-158",
     "variants": {
@@ -9599,8 +9757,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/159.png",
-      "large": "https://images.pokemontcg.io/ecard1/159_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-159/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-159/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-159/large"
     },
     "tcgdexId": "ecard1-159",
     "variants": {
@@ -9625,8 +9784,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/160.png",
-      "large": "https://images.pokemontcg.io/ecard1/160_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-160/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-160/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-160/large"
     },
     "tcgdexId": "ecard1-160",
     "variants": {
@@ -9651,8 +9811,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/161.png",
-      "large": "https://images.pokemontcg.io/ecard1/161_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-161/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-161/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-161/large"
     },
     "tcgdexId": "ecard1-161",
     "variants": {
@@ -9677,8 +9838,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/162.png",
-      "large": "https://images.pokemontcg.io/ecard1/162_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-162/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-162/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-162/large"
     },
     "tcgdexId": "ecard1-162",
     "variants": {
@@ -9703,8 +9865,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/163.png",
-      "large": "https://images.pokemontcg.io/ecard1/163_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-163/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-163/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-163/large"
     },
     "tcgdexId": "ecard1-163",
     "variants": {
@@ -9729,8 +9892,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/164.png",
-      "large": "https://images.pokemontcg.io/ecard1/164_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-164/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-164/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-164/large"
     },
     "tcgdexId": "ecard1-164",
     "variants": {
@@ -9755,8 +9919,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/ecard1/165.png",
-      "large": "https://images.pokemontcg.io/ecard1/165_hires.png"
+      "small": "https://images.scrydex.com/pokemon/ecard1-165/small",
+      "medium": "https://images.scrydex.com/pokemon/ecard1-165/medium",
+      "large": "https://images.scrydex.com/pokemon/ecard1-165/large"
     },
     "tcgdexId": "ecard1-165",
     "variants": {

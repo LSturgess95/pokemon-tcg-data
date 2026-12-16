@@ -44,8 +44,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/1.png",
-      "large": "https://images.pokemontcg.io/sv2/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-1/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-1/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-1/large"
     },
     "flavorText": "This Pokémon is blown across vast distances by the wind. It is unclear where the Hoppip of Paldea originally came from.",
     "tcgdexId": "sv02-001",
@@ -110,8 +111,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/2.png",
-      "large": "https://images.pokemontcg.io/sv2/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-2/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-2/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-2/large"
     },
     "flavorText": "Skiploom enthusiasts can apparently tell where a Skiploom was born by the scent drifting from the flower on the Pokémon's head.",
     "tcgdexId": "sv02-002",
@@ -176,8 +178,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/3.png",
-      "large": "https://images.pokemontcg.io/sv2/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-3/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-3/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-3/large"
     },
     "flavorText": "Jumpluff travels on seasonal winds. Once its cotton spores run out, its journey ends, as does its life.",
     "tcgdexId": "sv02-003",
@@ -236,8 +239,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/4.png",
-      "large": "https://images.pokemontcg.io/sv2/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-4/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-4/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-4/large"
     },
     "flavorText": "It likes to make its shell thicker by adding layers of tree bark. The additional weight doesn't bother it.",
     "tcgdexId": "sv02-004",
@@ -311,8 +315,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/5.png",
-      "large": "https://images.pokemontcg.io/sv2/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-5/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-5/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-5/large"
     },
     "tcgdexId": "sv02-005",
     "variants": {
@@ -382,8 +387,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/6.png",
-      "large": "https://images.pokemontcg.io/sv2/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-6/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-6/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-6/large"
     },
     "flavorText": "It loves sweet nectar. To keep all the nectar to itself, it hurls rivals away with its prized horn.",
     "tcgdexId": "sv02-006",
@@ -451,8 +457,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/7.png",
-      "large": "https://images.pokemontcg.io/sv2/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-7/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-7/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-7/large"
     },
     "flavorText": "It lives in tropical jungles. The bunch of fruit around its neck is delicious. The fruit grows twice a year.",
     "tcgdexId": "sv02-007",
@@ -509,8 +516,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/8.png",
-      "large": "https://images.pokemontcg.io/sv2/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-8/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-8/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-8/large"
     },
     "flavorText": "At night, Combee sleep in a group of about a hundred, packed closely together in a lump.",
     "tcgdexId": "sv02-008",
@@ -578,8 +586,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/9.png",
-      "large": "https://images.pokemontcg.io/sv2/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-9/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-9/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-9/large"
     },
     "flavorText": "It houses its colony in cells in its body and releases various pheromones to make those grubs do its bidding.",
     "tcgdexId": "sv02-009",
@@ -639,8 +648,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/10.png",
-      "large": "https://images.pokemontcg.io/sv2/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-10/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-10/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-10/large"
     },
     "flavorText": "During cold seasons, it migrates to the mountain's lower reaches. It returns to the snow-covered summit in the spring.",
     "tcgdexId": "sv02-010",
@@ -709,8 +719,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/11.png",
-      "large": "https://images.pokemontcg.io/sv2/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-11/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-11/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-11/large"
     },
     "flavorText": "It lives a quiet life on mountains that are perpetually covered in snow. It hides itself by whipping up blizzards.",
     "tcgdexId": "sv02-011",
@@ -776,8 +787,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/12.png",
-      "large": "https://images.pokemontcg.io/sv2/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-12/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-12/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-12/large"
     },
     "flavorText": "Its fluffy fur is similar in composition to plants. This Pokémon frequently washes its face to keep it from drying out.",
     "tcgdexId": "sv02-012",
@@ -835,8 +847,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/13.png",
-      "large": "https://images.pokemontcg.io/sv2/13_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-13/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-13/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-13/large"
     },
     "flavorText": "Its fluffy fur is similar in composition to plants. This Pokémon frequently washes its face to keep it from drying out.",
     "tcgdexId": "sv02-013",
@@ -904,8 +917,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/14.png",
-      "large": "https://images.pokemontcg.io/sv2/14_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-14/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-14/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-14/large"
     },
     "flavorText": "Floragato deftly wields the vine hidden beneath its long fur, slamming the hard flower bud against its opponents.",
     "tcgdexId": "sv02-014",
@@ -976,8 +990,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/15.png",
-      "large": "https://images.pokemontcg.io/sv2/15_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-15/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-15/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-15/large"
     },
     "tcgdexId": "sv02-015",
     "variants": {
@@ -1033,8 +1048,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/16.png",
-      "large": "https://images.pokemontcg.io/sv2/16_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-16/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-16/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-16/large"
     },
     "flavorText": "The ball of threads wrapped around its body is elastic enough to deflect the scythes of Scyther, this Pokémon's natural enemy.",
     "tcgdexId": "sv02-016",
@@ -1093,8 +1109,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/17.png",
-      "large": "https://images.pokemontcg.io/sv2/17_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-17/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-17/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-17/large"
     },
     "flavorText": "The ball of threads wrapped around its body is elastic enough to deflect the scythes of Scyther, this Pokémon's natural enemy.",
     "tcgdexId": "sv02-017",
@@ -1165,8 +1182,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/18.png",
-      "large": "https://images.pokemontcg.io/sv2/18_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-18/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-18/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-18/large"
     },
     "flavorText": "It clings to branches and ceilings using its threads and moves without a sound. It takes out its prey before the prey even notices it.",
     "tcgdexId": "sv02-018",
@@ -1232,8 +1250,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/19.png",
-      "large": "https://images.pokemontcg.io/sv2/19_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-19/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-19/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-19/large"
     },
     "flavorText": "It has its third set of legs folded up. When it's in a tough spot, this Pokémon jumps over 30 feet using the strength of its legs.",
     "tcgdexId": "sv02-019",
@@ -1290,8 +1309,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/20.png",
-      "large": "https://images.pokemontcg.io/sv2/20_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-20/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-20/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-20/large"
     },
     "flavorText": "It has its third set of legs folded up. When it's in a tough spot, this Pokémon jumps over 30 feet using the strength of its legs.",
     "tcgdexId": "sv02-020",
@@ -1359,8 +1379,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/21.png",
-      "large": "https://images.pokemontcg.io/sv2/21_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-21/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-21/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-21/large"
     },
     "flavorText": "When it decides to fight all out, it stands on its previously folded legs to enter Showdown Mode. It neutralizes its enemies in short order.",
     "tcgdexId": "sv02-021",
@@ -1417,8 +1438,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/22.png",
-      "large": "https://images.pokemontcg.io/sv2/22_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-22/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-22/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-22/large"
     },
     "flavorText": "A soul unable to move on to the afterlife was blown around by the wind until it got tangled up with dried grass and became a Pokémon.",
     "tcgdexId": "sv02-022",
@@ -1475,8 +1497,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/23.png",
-      "large": "https://images.pokemontcg.io/sv2/23_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-23/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-23/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-23/large"
     },
     "flavorText": "A soul unable to move on to the afterlife was blown around by the wind until it got tangled up with dried grass and became a Pokémon.",
     "tcgdexId": "sv02-023",
@@ -1547,8 +1570,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/24.png",
-      "large": "https://images.pokemontcg.io/sv2/24_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-24/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-24/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-24/large"
     },
     "flavorText": "It will open the branches of its head to envelop its prey. Once it absorbs all the life energy it needs, it expels the prey and discards it.",
     "tcgdexId": "sv02-024",
@@ -1605,8 +1629,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/25.png",
-      "large": "https://images.pokemontcg.io/sv2/25_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-25/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-25/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-25/large"
     },
     "flavorText": "This Pokémon creates a mud ball by mixing sand and dirt with psychic energy. It treasures its mud ball more than its own life.",
     "tcgdexId": "sv02-025",
@@ -1664,8 +1689,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/26.png",
-      "large": "https://images.pokemontcg.io/sv2/26_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-26/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-26/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-26/large"
     },
     "flavorText": "This Pokémon creates a mud ball by mixing sand and dirt with psychic energy. It treasures its mud ball more than its own life.",
     "tcgdexId": "sv02-026",
@@ -1743,8 +1769,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/27.png",
-      "large": "https://images.pokemontcg.io/sv2/27_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-27/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-27/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-27/large"
     },
     "tcgdexId": "sv02-027",
     "variants": {
@@ -1813,8 +1840,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/28.png",
-      "large": "https://images.pokemontcg.io/sv2/28_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-28/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-28/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-28/large"
     },
     "flavorText": "People call this kind of Tauros the Blaze Breed due to the hot air it snorts from its nostrils. Its three tails are intertwined.",
     "tcgdexId": "sv02-028",
@@ -1878,8 +1906,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/29.png",
-      "large": "https://images.pokemontcg.io/sv2/29_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-29/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-29/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-29/large"
     },
     "flavorText": "Fletchinder scatters embers in tall grass where bug Pokémon might be hiding and then catches them as they come leaping out.",
     "tcgdexId": "sv02-029",
@@ -1952,8 +1981,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/30.png",
-      "large": "https://images.pokemontcg.io/sv2/30_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-30/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-30/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-30/large"
     },
     "flavorText": "It has top-notch flying capabilities. It flies around easily, even while carrying prey that weighs more than 220 lbs.",
     "tcgdexId": "sv02-030",
@@ -2019,8 +2049,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/31.png",
-      "large": "https://images.pokemontcg.io/sv2/31_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-31/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-31/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-31/large"
     },
     "flavorText": "When Litleo are young, female Pyroar will teach them how to hunt. Once the Litleo mature, they will leave the pride and set out on their own.",
     "tcgdexId": "sv02-031",
@@ -2089,8 +2120,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/32.png",
-      "large": "https://images.pokemontcg.io/sv2/32_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-32/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-32/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-32/large"
     },
     "flavorText": "The females of a pride work together to bring down prey. It's thanks to them that their pride doesn't starve.",
     "tcgdexId": "sv02-032",
@@ -2155,8 +2187,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/33.png",
-      "large": "https://images.pokemontcg.io/sv2/33_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-33/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-33/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-33/large"
     },
     "flavorText": "This Pokémon is incredibly popular, possibly because its passionate dancing is a great match with the temperament of Paldean people.",
     "tcgdexId": "sv02-033",
@@ -2214,8 +2247,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/34.png",
-      "large": "https://images.pokemontcg.io/sv2/34_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-34/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-34/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-34/large"
     },
     "flavorText": "It lies on warm rocks and uses the heat absorbed by its square-shaped scales to create fire energy.",
     "tcgdexId": "sv02-034",
@@ -2284,8 +2318,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/35.png",
-      "large": "https://images.pokemontcg.io/sv2/35_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-35/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-35/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-35/large"
     },
     "flavorText": "It lies on warm rocks and uses the heat absorbed by its square-shaped scales to create fire energy.",
     "tcgdexId": "sv02-035",
@@ -2355,8 +2390,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/36.png",
-      "large": "https://images.pokemontcg.io/sv2/36_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-36/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-36/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-36/large"
     },
     "flavorText": "The combination of Crocalor's fire energy and overflowing vitality has caused an egg-shaped fireball to appear on the Pokémon's head.",
     "tcgdexId": "sv02-036",
@@ -2430,8 +2466,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/37.png",
-      "large": "https://images.pokemontcg.io/sv2/37_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-37/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-37/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-37/large"
     },
     "tcgdexId": "sv02-037",
     "variants": {
@@ -2488,8 +2525,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/38.png",
-      "large": "https://images.pokemontcg.io/sv2/38_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-38/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-38/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-38/large"
     },
     "flavorText": "Burnt charcoal came to life and became a Pokémon. Possessing a fiery fighting spirit, Charcadet will battle even tough opponents.",
     "tcgdexId": "sv02-038",
@@ -2558,8 +2596,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/39.png",
-      "large": "https://images.pokemontcg.io/sv2/39_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-39/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-39/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-39/large"
     },
     "flavorText": "Burnt charcoal came to life and became a Pokémon. Possessing a fiery fighting spirit, Charcadet will battle even tough opponents.",
     "tcgdexId": "sv02-039",
@@ -2630,8 +2669,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/40.png",
-      "large": "https://images.pokemontcg.io/sv2/40_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-40/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-40/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-40/large"
     },
     "tcgdexId": "sv02-040",
     "variants": {
@@ -2700,8 +2740,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/41.png",
-      "large": "https://images.pokemontcg.io/sv2/41_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-41/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-41/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-41/large"
     },
     "flavorText": "It swims by jetting water from its horns. The most notable characteristic of the Aqua Breed is its high body fat, which allows it to float easily.",
     "tcgdexId": "sv02-041",
@@ -2758,8 +2799,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/42.png",
-      "large": "https://images.pokemontcg.io/sv2/42_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-42/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-42/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-42/large"
     },
     "flavorText": "An underpowered, pathetic Pokémon. It may jump high on rare occasions but never more than seven feet.",
     "tcgdexId": "sv02-042",
@@ -2834,8 +2876,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/43.png",
-      "large": "https://images.pokemontcg.io/sv2/43_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-43/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-43/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-43/large"
     },
     "flavorText": "Once it appears, it goes on a rampage. It remains enraged until it demolishes everything around it.",
     "tcgdexId": "sv02-043",
@@ -2893,8 +2936,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/44.png",
-      "large": "https://images.pokemontcg.io/sv2/44_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-44/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-44/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-44/large"
     },
     "flavorText": "The fur on its body naturally repels water. It can stay dry even when it plays in the water.",
     "tcgdexId": "sv02-044",
@@ -2964,8 +3008,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/45.png",
-      "large": "https://images.pokemontcg.io/sv2/45_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-45/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-45/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-45/large"
     },
     "flavorText": "Its long ears are superb sensors. It can distinguish the movements of things in water and tell what they are.",
     "tcgdexId": "sv02-045",
@@ -3032,8 +3077,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/46.png",
-      "large": "https://images.pokemontcg.io/sv2/46_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-46/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-46/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-46/large"
     },
     "flavorText": "It carries food all day long. There are tales about lost people who were saved by the food it had.",
     "tcgdexId": "sv02-046",
@@ -3099,8 +3145,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/47.png",
-      "large": "https://images.pokemontcg.io/sv2/47_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-47/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-47/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-47/large"
     },
     "flavorText": "Its heart-shaped body makes it popular. In some places, you would give a Luvdisc to someone you love.",
     "tcgdexId": "sv02-047",
@@ -3168,8 +3215,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/48.png",
-      "large": "https://images.pokemontcg.io/sv2/48_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-48/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-48/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-48/large"
     },
     "flavorText": "On hot days, these Pokémon press their ice cube heads together and pass the time cooling each other down.",
     "tcgdexId": "sv02-048",
@@ -3227,8 +3275,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/49.png",
-      "large": "https://images.pokemontcg.io/sv2/49_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-49/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-49/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-49/large"
     },
     "flavorText": "This Pokémon migrated to Paldea from distant lands long ago. The gel secreted by its feathers repels water and grime.",
     "tcgdexId": "sv02-049",
@@ -3285,8 +3334,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/50.png",
-      "large": "https://images.pokemontcg.io/sv2/50_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-50/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-50/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-50/large"
     },
     "flavorText": "This Pokémon migrated to Paldea from distant lands long ago. The gel secreted by its feathers repels water and grime.",
     "tcgdexId": "sv02-050",
@@ -3354,8 +3404,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/51.png",
-      "large": "https://images.pokemontcg.io/sv2/51_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-51/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-51/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-51/large"
     },
     "flavorText": "These Pokémon constantly run through shallow waters to train their legs, then compete with each other to see which of them kicks most gracefully.",
     "tcgdexId": "sv02-051",
@@ -3428,8 +3479,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/52.png",
-      "large": "https://images.pokemontcg.io/sv2/52_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-52/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-52/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-52/large"
     },
     "tcgdexId": "sv02-052",
     "variants": {
@@ -3488,8 +3540,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/53.png",
-      "large": "https://images.pokemontcg.io/sv2/53_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-53/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-53/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-53/large"
     },
     "flavorText": "This species left the ocean and began living on land a very long time ago. It seems to be closely related to Wailmer.",
     "tcgdexId": "sv02-053",
@@ -3558,8 +3611,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/54.png",
-      "large": "https://images.pokemontcg.io/sv2/54_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-54/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-54/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-54/large"
     },
     "flavorText": "This species left the ocean and began living on land a very long time ago. It seems to be closely related to Wailmer.",
     "tcgdexId": "sv02-054",
@@ -3631,8 +3685,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/55.png",
-      "large": "https://images.pokemontcg.io/sv2/55_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-55/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-55/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-55/large"
     },
     "flavorText": "This Pokémon wanders around snowy, icy areas. It protects its body with powerful muscles and a thick layer of fat under its skin.",
     "tcgdexId": "sv02-055",
@@ -3702,8 +3757,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/56.png",
-      "large": "https://images.pokemontcg.io/sv2/56_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-56/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-56/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-56/large"
     },
     "flavorText": "When Veluza discards unnecessary flesh, its mind becomes honed and its psychic power increases. The spare flesh has a mild but delicious flavor.",
     "tcgdexId": "sv02-056",
@@ -3761,8 +3817,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/57.png",
-      "large": "https://images.pokemontcg.io/sv2/57_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-57/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-57/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-57/large"
     },
     "flavorText": "Frigibax absorbs heat through its dorsal fin and converts the heat into ice energy. The higher the temperature, the more energy Frigibax stores.",
     "tcgdexId": "sv02-057",
@@ -3831,8 +3888,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/58.png",
-      "large": "https://images.pokemontcg.io/sv2/58_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-58/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-58/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-58/large"
     },
     "flavorText": "Frigibax absorbs heat through its dorsal fin and converts the heat into ice energy. The higher the temperature, the more energy Frigibax stores.",
     "tcgdexId": "sv02-058",
@@ -3903,8 +3961,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/59.png",
-      "large": "https://images.pokemontcg.io/sv2/59_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-59/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-59/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-59/large"
     },
     "flavorText": "Arctibax freezes the air around it, protecting its face with an ice mask and turning its dorsal fin into a blade of ice.",
     "tcgdexId": "sv02-059",
@@ -3972,8 +4031,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/60.png",
-      "large": "https://images.pokemontcg.io/sv2/60_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-60/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-60/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-60/large"
     },
     "flavorText": "This Pokémon blasts cryogenic air out from its mouth. This air can instantly freeze even liquid-hot lava.",
     "tcgdexId": "sv02-060",
@@ -4043,8 +4103,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/61.png",
-      "large": "https://images.pokemontcg.io/sv2/61_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-61/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-61/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-61/large"
     },
     "tcgdexId": "sv02-061",
     "variants": {
@@ -4110,8 +4171,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/62.png",
-      "large": "https://images.pokemontcg.io/sv2/62_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-62/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-62/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-62/large"
     },
     "flavorText": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
     "tcgdexId": "sv02-062",
@@ -4179,8 +4241,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/63.png",
-      "large": "https://images.pokemontcg.io/sv2/63_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-63/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-63/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-63/large"
     },
     "tcgdexId": "sv02-063",
     "variants": {
@@ -4248,8 +4311,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/64.png",
-      "large": "https://images.pokemontcg.io/sv2/64_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-64/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-64/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-64/large"
     },
     "flavorText": "Its tail discharges electricity into the ground, protecting it from getting shocked.",
     "tcgdexId": "sv02-064",
@@ -4316,8 +4380,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/65.png",
-      "large": "https://images.pokemontcg.io/sv2/65_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-65/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-65/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-65/large"
     },
     "flavorText": "The electromagnetic waves emitted by the units at the sides of its head expel antigravity, which allows it to float.",
     "tcgdexId": "sv02-065",
@@ -4384,8 +4449,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/66.png",
-      "large": "https://images.pokemontcg.io/sv2/66_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-66/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-66/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-66/large"
     },
     "flavorText": "It rolls to move. If the ground is uneven, a sudden jolt from hitting a bump can cause it to explode.",
     "tcgdexId": "sv02-066",
@@ -4454,8 +4520,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/67.png",
-      "large": "https://images.pokemontcg.io/sv2/67_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-67/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-67/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-67/large"
     },
     "flavorText": "The more energy it charges up, the faster it gets. But this also makes it more likely to explode.",
     "tcgdexId": "sv02-067",
@@ -4519,8 +4586,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/68.png",
-      "large": "https://images.pokemontcg.io/sv2/68_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-68/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-68/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-68/large"
     },
     "flavorText": "The extension and contraction of its muscles generates electricity. It glows when in trouble.",
     "tcgdexId": "sv02-068",
@@ -4577,8 +4645,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/69.png",
-      "large": "https://images.pokemontcg.io/sv2/69_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-69/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-69/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-69/large"
     },
     "flavorText": "The extension and contraction of its muscles generates electricity. It glows when in trouble.",
     "tcgdexId": "sv02-069",
@@ -4647,8 +4716,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/70.png",
-      "large": "https://images.pokemontcg.io/sv2/70_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-70/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-70/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-70/large"
     },
     "flavorText": "Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.",
     "tcgdexId": "sv02-070",
@@ -4715,8 +4785,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/71.png",
-      "large": "https://images.pokemontcg.io/sv2/71_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-71/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-71/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-71/large"
     },
     "flavorText": "It can see clearly through walls to track down its prey and seek its lost young.",
     "tcgdexId": "sv02-071",
@@ -4776,8 +4847,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/72.png",
-      "large": "https://images.pokemontcg.io/sv2/72_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-72/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-72/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-72/large"
     },
     "flavorText": "This Pokémon generates electricity when it digests food. It uses its five hard teeth to scrape seaweed off surfaces and eat it.",
     "tcgdexId": "sv02-072",
@@ -4845,8 +4917,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/73.png",
-      "large": "https://images.pokemontcg.io/sv2/73_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-73/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-73/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-73/large"
     },
     "flavorText": "This Pokémon generates electricity when it digests food. It uses its five hard teeth to scrape seaweed off surfaces and eat it.",
     "tcgdexId": "sv02-073",
@@ -4903,8 +4976,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/74.png",
-      "large": "https://images.pokemontcg.io/sv2/74_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-74/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-74/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-74/large"
     },
     "flavorText": "It has underdeveloped electric sacs on its cheeks. These sacs can produce electricity only if Pawmi rubs them furiously with the pads on its forepaws.",
     "tcgdexId": "sv02-074",
@@ -4972,8 +5046,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/75.png",
-      "large": "https://images.pokemontcg.io/sv2/75_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-75/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-75/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-75/large"
     },
     "flavorText": "When its group is attacked, Pawmo is the first to leap into battle, defeating enemies with a fighting technique that utilizes electric shocks.",
     "tcgdexId": "sv02-075",
@@ -5041,8 +5116,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/76.png",
-      "large": "https://images.pokemontcg.io/sv2/76_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-76/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-76/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-76/large"
     },
     "flavorText": "This Pokémon normally is slow to react, but once it enters battle, it will strike down its enemies with lightning-fast movements.",
     "tcgdexId": "sv02-076",
@@ -5099,8 +5175,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/77.png",
-      "large": "https://images.pokemontcg.io/sv2/77_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-77/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-77/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-77/large"
     },
     "flavorText": "Tadbulb shakes its tail to generate electricity. If it senses danger, it will make its head blink on and off to alert its allies.",
     "tcgdexId": "sv02-077",
@@ -5167,8 +5244,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/78.png",
-      "large": "https://images.pokemontcg.io/sv2/78_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-78/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-78/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-78/large"
     },
     "flavorText": "Tadbulb shakes its tail to generate electricity. If it senses danger, it will make its head blink on and off to alert its allies.",
     "tcgdexId": "sv02-078",
@@ -5244,8 +5322,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/79.png",
-      "large": "https://images.pokemontcg.io/sv2/79_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-79/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-79/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-79/large"
     },
     "tcgdexId": "sv02-079",
     "variants": {
@@ -5317,8 +5396,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/80.png",
-      "large": "https://images.pokemontcg.io/sv2/80_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-80/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-80/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-80/large"
     },
     "flavorText": "When its wings catch the wind, the bones within produce electricity. This Pokémon dives into the ocean, catching prey by electrocuting them.",
     "tcgdexId": "sv02-080",
@@ -5392,8 +5472,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/81.png",
-      "large": "https://images.pokemontcg.io/sv2/81_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-81/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-81/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-81/large"
     },
     "flavorText": "When its wings catch the wind, the bones within produce electricity. This Pokémon dives into the ocean, catching prey by electrocuting them.",
     "tcgdexId": "sv02-081",
@@ -5464,8 +5545,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/82.png",
-      "large": "https://images.pokemontcg.io/sv2/82_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-82/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-82/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-82/large"
     },
     "flavorText": "Kilowattrel inflates its throat sac to amplify its electricity. By riding the wind, this Pokémon can fly over 430 miles in a day.",
     "tcgdexId": "sv02-082",
@@ -5532,8 +5614,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/83.png",
-      "large": "https://images.pokemontcg.io/sv2/83_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-83/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-83/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-83/large"
     },
     "flavorText": "When its huge eyes waver, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
     "tcgdexId": "sv02-083",
@@ -5601,8 +5684,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/84.png",
-      "large": "https://images.pokemontcg.io/sv2/84_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-84/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-84/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-84/large"
     },
     "flavorText": "It has a very fine fur. Take care not to make it angry, or it may inflate steadily and hit with a body slam.",
     "tcgdexId": "sv02-084",
@@ -5677,8 +5761,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/85.png",
-      "large": "https://images.pokemontcg.io/sv2/85_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-85/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-85/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-85/large"
     },
     "flavorText": "It is incredibly slow and dopey. It takes five seconds for it to feel pain when under attack.",
     "tcgdexId": "sv02-085",
@@ -5760,8 +5845,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/86.png",
-      "large": "https://images.pokemontcg.io/sv2/86_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-86/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-86/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-86/large"
     },
     "tcgdexId": "sv02-086",
     "variants": {
@@ -5824,8 +5910,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/87.png",
-      "large": "https://images.pokemontcg.io/sv2/87_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-87/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-87/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-87/large"
     },
     "flavorText": "This Pokémon startles people in the middle of the night. It gathers fear as its energy.",
     "tcgdexId": "sv02-087",
@@ -5897,8 +5984,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/88.png",
-      "large": "https://images.pokemontcg.io/sv2/88_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-88/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-88/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-88/large"
     },
     "flavorText": "Its cry sounds like an incantation. It is said the cry may rarely be imbued with happiness-giving power.",
     "tcgdexId": "sv02-088",
@@ -5968,8 +6056,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/89.png",
-      "large": "https://images.pokemontcg.io/sv2/89_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-89/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-89/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-89/large"
     },
     "flavorText": "Its constant mischief and misdeeds resulted in it being bound to an Odd Keystone by a mysterious spell.",
     "tcgdexId": "sv02-089",
@@ -6042,8 +6131,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/90.png",
-      "large": "https://images.pokemontcg.io/sv2/90_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-90/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-90/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-90/large"
     },
     "flavorText": "This Pokémon is normally very innocent. When it is staring at something invisible, it is unblinking and utterly silent.",
     "tcgdexId": "sv02-090",
@@ -6117,8 +6207,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/91.png",
-      "large": "https://images.pokemontcg.io/sv2/91_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-91/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-91/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-91/large"
     },
     "flavorText": "This Pokémon will hypnotize children to put them to sleep before carrying them away. Be wary of nights when the starlight is bright.",
     "tcgdexId": "sv02-091",
@@ -6191,8 +6282,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/92.png",
-      "large": "https://images.pokemontcg.io/sv2/92_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-92/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-92/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-92/large"
     },
     "flavorText": "Gothitelle unleashes psychic energy and shows opponents dreams of the universe's end. These dreams are apparently ethereal and beautiful.",
     "tcgdexId": "sv02-092",
@@ -6267,8 +6359,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/93.png",
-      "large": "https://images.pokemontcg.io/sv2/93_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-93/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-93/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-93/large"
     },
     "tcgdexId": "sv02-093",
     "variants": {
@@ -6343,8 +6436,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/94.png",
-      "large": "https://images.pokemontcg.io/sv2/94_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-94/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-94/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-94/large"
     },
     "flavorText": "People used to mistake Oranguru for a human when they saw it issue command after command to the other Pokémon of the forest.",
     "tcgdexId": "sv02-094",
@@ -6421,8 +6515,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/95.png",
-      "large": "https://images.pokemontcg.io/sv2/95_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-95/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-95/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-95/large"
     },
     "flavorText": "If it loses its shovel, it will stick something else— like a branch—in its head to make do until it finds another shovel.",
     "tcgdexId": "sv02-095",
@@ -6501,8 +6596,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/96.png",
-      "large": "https://images.pokemontcg.io/sv2/96_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-96/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-96/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-96/large"
     },
     "flavorText": "The terrifying Palossand drags smaller Pokémon into its sandy body. Once its victims are trapped, it drains them of their vitality whenever it pleases.",
     "tcgdexId": "sv02-096",
@@ -6567,8 +6663,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/97.png",
-      "large": "https://images.pokemontcg.io/sv2/97_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-97/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-97/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-97/large"
     },
     "flavorText": "This Pokémon lives in dark places untouched by sunlight. When it appears before humans, it hides itself under a cloth that resembles a Pikachu.",
     "tcgdexId": "sv02-097",
@@ -6645,8 +6742,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/98.png",
-      "large": "https://images.pokemontcg.io/sv2/98_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-98/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-98/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-98/large"
     },
     "flavorText": "The fiery blades on its arms burn fiercely with the lingering resentment of a sword wielder who fell before accomplishing their goal.",
     "tcgdexId": "sv02-098",
@@ -6720,8 +6818,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/99.png",
-      "large": "https://images.pokemontcg.io/sv2/99_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-99/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-99/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-99/large"
     },
     "flavorText": "The body that supports the ball barely moves. Therefore, it is thought that the true body of this Pokémon is actually inside the ball.",
     "tcgdexId": "sv02-099",
@@ -6788,8 +6887,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/100.png",
-      "large": "https://images.pokemontcg.io/sv2/100_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-100/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-100/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-100/large"
     },
     "flavorText": "It swings its handmade hammer around to protect itself, but the hammer is often stolen by Pokémon that eat metal.",
     "tcgdexId": "sv02-100",
@@ -6857,8 +6957,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/101.png",
-      "large": "https://images.pokemontcg.io/sv2/101_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-101/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-101/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-101/large"
     },
     "flavorText": "It swings its handmade hammer around to protect itself, but the hammer is often stolen by Pokémon that eat metal.",
     "tcgdexId": "sv02-101",
@@ -6915,8 +7016,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/102.png",
-      "large": "https://images.pokemontcg.io/sv2/102_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-102/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-102/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-102/large"
     },
     "flavorText": "It swings its handmade hammer around to protect itself, but the hammer is often stolen by Pokémon that eat metal.",
     "tcgdexId": "sv02-102",
@@ -6985,8 +7087,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/103.png",
-      "large": "https://images.pokemontcg.io/sv2/103_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-103/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-103/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-103/large"
     },
     "flavorText": "This Pokémon will attack groups of Pawniard and Bisharp, gathering metal from them in order to create a large and sturdy hammer.",
     "tcgdexId": "sv02-103",
@@ -7057,8 +7160,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/104.png",
-      "large": "https://images.pokemontcg.io/sv2/104_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-104/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-104/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-104/large"
     },
     "flavorText": "This Pokémon will attack groups of Pawniard and Bisharp, gathering metal from them in order to create a large and sturdy hammer.",
     "tcgdexId": "sv02-104",
@@ -7125,8 +7229,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/105.png",
-      "large": "https://images.pokemontcg.io/sv2/105_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-105/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-105/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-105/large"
     },
     "flavorText": "This intelligent Pokémon has a very daring disposition. It knocks rocks into the sky with its hammer, aiming for flying Corviknight.",
     "tcgdexId": "sv02-105",
@@ -7193,8 +7298,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/106.png",
-      "large": "https://images.pokemontcg.io/sv2/106_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-106/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-106/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-106/large"
     },
     "flavorText": "It lives in groups in the treetops. If it loses sight of its group, it becomes infuriated by its loneliness.",
     "tcgdexId": "sv02-106",
@@ -7263,8 +7369,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/107.png",
-      "large": "https://images.pokemontcg.io/sv2/107_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-107/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-107/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-107/large"
     },
     "flavorText": "It becomes wildly furious if it even senses someone looking at it. It chases anyone that meets its glare.",
     "tcgdexId": "sv02-107",
@@ -7334,8 +7441,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/108.png",
-      "large": "https://images.pokemontcg.io/sv2/108_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-108/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-108/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-108/large"
     },
     "flavorText": "This kind of Tauros, known as the Combat Breed, is distinguished by its thick, powerful muscles and its fierce disposition.",
     "tcgdexId": "sv02-108",
@@ -7403,8 +7511,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/109.png",
-      "large": "https://images.pokemontcg.io/sv2/109_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-109/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-109/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-109/large"
     },
     "flavorText": "Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.",
     "tcgdexId": "sv02-109",
@@ -7462,8 +7571,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/110.png",
-      "large": "https://images.pokemontcg.io/sv2/110_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-110/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-110/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-110/large"
     },
     "flavorText": "Born deep underground, this Pokémon becomes a pupa after eating enough dirt to make a mountain.",
     "tcgdexId": "sv02-110",
@@ -7522,8 +7632,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/111.png",
-      "large": "https://images.pokemontcg.io/sv2/111_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-111/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-111/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-111/large"
     },
     "flavorText": "This pupa flies around wildly by venting with great force the gas pressurized inside its body.",
     "tcgdexId": "sv02-111",
@@ -7583,8 +7694,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/112.png",
-      "large": "https://images.pokemontcg.io/sv2/112_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-112/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-112/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-112/large"
     },
     "flavorText": "It grows stronger by enduring harsh training. It is a gutsy Pokémon that can withstand any attack.",
     "tcgdexId": "sv02-112",
@@ -7653,8 +7765,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/113.png",
-      "large": "https://images.pokemontcg.io/sv2/113_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-113/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-113/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-113/large"
     },
     "flavorText": "It loves challenging others to tests of strength. It has the power to stop a train with a slap.",
     "tcgdexId": "sv02-113",
@@ -7711,8 +7824,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/114.png",
-      "large": "https://images.pokemontcg.io/sv2/114_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-114/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-114/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-114/large"
     },
     "flavorText": "Inflating its poison sacs, it fills the area with an odd sound and hits flinching opponents with a poison jab.",
     "tcgdexId": "sv02-114",
@@ -7780,8 +7894,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/115.png",
-      "large": "https://images.pokemontcg.io/sv2/115_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-115/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-115/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-115/large"
     },
     "flavorText": "Swaying and dodging the attacks of its foes, it weaves its flexible body in close, then lunges out with its poisonous claws.",
     "tcgdexId": "sv02-115",
@@ -7849,8 +7964,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/116.png",
-      "large": "https://images.pokemontcg.io/sv2/116_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-116/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-116/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-116/large"
     },
     "flavorText": "This Pokémon is very friendly when it's young. Its disposition becomes vicious once it matures, but it never forgets the kindness of its master.",
     "tcgdexId": "sv02-116",
@@ -7924,8 +8040,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/117.png",
-      "large": "https://images.pokemontcg.io/sv2/117_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-117/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-117/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-117/large"
     },
     "tcgdexId": "sv02-117",
     "variants": {
@@ -7982,8 +8099,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/118.png",
-      "large": "https://images.pokemontcg.io/sv2/118_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-118/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-118/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-118/large"
     },
     "flavorText": "This Pokémon battles by throwing hard berries. It won't obey a Trainer who throws Poké Balls without skill.",
     "tcgdexId": "sv02-118",
@@ -8052,8 +8170,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/119.png",
-      "large": "https://images.pokemontcg.io/sv2/119_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-119/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-119/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-119/large"
     },
     "flavorText": "The brass, which is the one that stands at the front and issues orders, is the strongest and smartest of the six.",
     "tcgdexId": "sv02-119",
@@ -8111,8 +8230,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/120.png",
-      "large": "https://images.pokemontcg.io/sv2/120_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-120/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-120/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-120/large"
     },
     "flavorText": "It was born in a layer of rock salt deep under the earth. This species was particularly treasured in the old days, as they would share precious salt.",
     "tcgdexId": "sv02-120",
@@ -8181,8 +8301,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/121.png",
-      "large": "https://images.pokemontcg.io/sv2/121_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-121/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-121/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-121/large"
     },
     "flavorText": "It was born in a layer of rock salt deep under the earth. This species was particularly treasured in the old days, as they would share precious salt.",
     "tcgdexId": "sv02-121",
@@ -8243,8 +8364,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/122.png",
-      "large": "https://images.pokemontcg.io/sv2/122_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-122/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-122/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-122/large"
     },
     "flavorText": "This Pokémon dry cures its prey by spraying salt over them. The curing process steals away the water in the prey's body.",
     "tcgdexId": "sv02-122",
@@ -8312,8 +8434,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/123.png",
-      "large": "https://images.pokemontcg.io/sv2/123_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-123/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-123/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-123/large"
     },
     "flavorText": "Garganacl will rub its fingertips together and sprinkle injured Pokémon with salt. Even severe wounds will promptly heal afterward.",
     "tcgdexId": "sv02-123",
@@ -8370,8 +8493,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/124.png",
-      "large": "https://images.pokemontcg.io/sv2/124_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-124/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-124/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-124/large"
     },
     "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
     "tcgdexId": "sv02-124",
@@ -8429,8 +8553,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/125.png",
-      "large": "https://images.pokemontcg.io/sv2/125_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-125/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-125/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-125/large"
     },
     "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
     "tcgdexId": "sv02-125",
@@ -8497,8 +8622,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/126.png",
-      "large": "https://images.pokemontcg.io/sv2/126_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-126/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-126/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-126/large"
     },
     "flavorText": "When this Pokémon detects danger, it will open up its crystalline petals and fire beams from its conical body.",
     "tcgdexId": "sv02-126",
@@ -8571,8 +8697,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/127.png",
-      "large": "https://images.pokemontcg.io/sv2/127_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-127/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-127/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-127/large"
     },
     "tcgdexId": "sv02-127",
     "variants": {
@@ -8638,8 +8765,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/128.png",
-      "large": "https://images.pokemontcg.io/sv2/128_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-128/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-128/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-128/large"
     },
     "flavorText": "After losing a territorial struggle, Wooper began living on land. The Pokémon changed over time, developing a poisonous film to protect its body.",
     "tcgdexId": "sv02-128",
@@ -8706,8 +8834,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/129.png",
-      "large": "https://images.pokemontcg.io/sv2/129_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-129/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-129/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-129/large"
     },
     "flavorText": "After losing a territorial struggle, Wooper began living on land. The Pokémon changed over time, developing a poisonous film to protect its body.",
     "tcgdexId": "sv02-129",
@@ -8780,8 +8909,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/130.png",
-      "large": "https://images.pokemontcg.io/sv2/130_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-130/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-130/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-130/large"
     },
     "tcgdexId": "sv02-130",
     "variants": {
@@ -8852,8 +8982,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/131.png",
-      "large": "https://images.pokemontcg.io/sv2/131_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-131/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-131/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-131/large"
     },
     "flavorText": "Feared and loathed by many, it is believed to bring misfortune to all those who see it at night.",
     "tcgdexId": "sv02-131",
@@ -8928,8 +9059,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/132.png",
-      "large": "https://images.pokemontcg.io/sv2/132_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-132/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-132/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-132/large"
     },
     "flavorText": "It is merciless by nature. It is said that it never forgives the mistakes of its Murkrow followers.",
     "tcgdexId": "sv02-132",
@@ -8986,8 +9118,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/133.png",
-      "large": "https://images.pokemontcg.io/sv2/133_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-133/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-133/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-133/large"
     },
     "flavorText": "This cunning Pokémon hides under the cover of darkness, waiting to attack its prey.",
     "tcgdexId": "sv02-133",
@@ -9053,8 +9186,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/134.png",
-      "large": "https://images.pokemontcg.io/sv2/134_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-134/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-134/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-134/large"
     },
     "flavorText": "Evolution made it even more devious. It communicates by clawing signs in boulders.",
     "tcgdexId": "sv02-134",
@@ -9124,8 +9258,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/135.png",
-      "large": "https://images.pokemontcg.io/sv2/135_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-135/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-135/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-135/large"
     },
     "flavorText": "Extremely strong, it can change the landscape. It is so insolent that it doesn't care about others.",
     "tcgdexId": "sv02-135",
@@ -9191,8 +9326,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/136.png",
-      "large": "https://images.pokemontcg.io/sv2/136_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-136/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-136/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-136/large"
     },
     "flavorText": "It dwells in the darkness of caves. It uses its sharp claws to dig up gems to nourish itself.",
     "tcgdexId": "sv02-136",
@@ -9259,8 +9395,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/137.png",
-      "large": "https://images.pokemontcg.io/sv2/137_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-137/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-137/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-137/large"
     },
     "flavorText": "It sharpens its swordlike tail on hard rocks. It hides in tall grass and strikes unwary prey with venomous fangs.",
     "tcgdexId": "sv02-137",
@@ -9318,8 +9455,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/138.png",
-      "large": "https://images.pokemontcg.io/sv2/138_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-138/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-138/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-138/large"
     },
     "flavorText": "It can't see, so its first approach to examining things is to bite them. You will be covered in wounds until a Deino warms up to you.",
     "tcgdexId": "sv02-138",
@@ -9389,8 +9527,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/139.png",
-      "large": "https://images.pokemontcg.io/sv2/139_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-139/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-139/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-139/large"
     },
     "flavorText": "The two heads do not get along at all. If you don't give each head the same amount of attention, they'll begin fighting out of jealousy.",
     "tcgdexId": "sv02-139",
@@ -9459,8 +9598,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/140.png",
-      "large": "https://images.pokemontcg.io/sv2/140_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-140/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-140/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-140/large"
     },
     "flavorText": "Only the central head has a brain. It is very intelligent, but it thinks only of destruction.",
     "tcgdexId": "sv02-140",
@@ -9517,8 +9657,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/141.png",
-      "large": "https://images.pokemontcg.io/sv2/141_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-141/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-141/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-141/large"
     },
     "flavorText": "It always scowls in an attempt to make opponents take it seriously, but even crying children will burst into laughter when they see Maschiff's face.",
     "tcgdexId": "sv02-141",
@@ -9588,8 +9729,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/142.png",
-      "large": "https://images.pokemontcg.io/sv2/142_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-142/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-142/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-142/large"
     },
     "flavorText": "It always scowls in an attempt to make opponents take it seriously, but even crying children will burst into laughter when they see Maschiff's face.",
     "tcgdexId": "sv02-142",
@@ -9661,8 +9803,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/143.png",
-      "large": "https://images.pokemontcg.io/sv2/143_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-143/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-143/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-143/large"
     },
     "flavorText": "This Pokémon can store energy in its large dewlap. Mabosstiff unleashes this energy all at once to blow away enemies.",
     "tcgdexId": "sv02-143",
@@ -9728,8 +9871,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/144.png",
-      "large": "https://images.pokemontcg.io/sv2/144_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-144/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-144/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-144/large"
     },
     "flavorText": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
     "tcgdexId": "sv02-144",
@@ -9786,8 +9930,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/145.png",
-      "large": "https://images.pokemontcg.io/sv2/145_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-145/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-145/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-145/large"
     },
     "flavorText": "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire.",
     "tcgdexId": "sv02-145",
@@ -9854,8 +9999,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/146.png",
-      "large": "https://images.pokemontcg.io/sv2/146_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-146/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-146/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-146/large"
     },
     "flavorText": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
     "tcgdexId": "sv02-146",
@@ -9929,8 +10075,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/147.png",
-      "large": "https://images.pokemontcg.io/sv2/147_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-147/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-147/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-147/large"
     },
     "flavorText": "It gathers things up in an apron made from shed feathers added to the Pokémon's chest feathers, then drops those things from high places for fun.",
     "tcgdexId": "sv02-147",
@@ -10006,8 +10153,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/148.png",
-      "large": "https://images.pokemontcg.io/sv2/148_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-148/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-148/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-148/large"
     },
     "flavorText": "Corviknight can't serve as a taxi service in Paldea because the Pokémon's natural predators will attack it while it flies, endangering the customer.",
     "tcgdexId": "sv02-148",
@@ -10073,8 +10221,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/149.png",
-      "large": "https://images.pokemontcg.io/sv2/149_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-149/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-149/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-149/large"
     },
     "flavorText": "Using the pointy tip of its trunk, it carves off chunks of hard rocks to eat. It is very docile and helps people with physical labor.",
     "tcgdexId": "sv02-149",
@@ -10154,8 +10303,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/150.png",
-      "large": "https://images.pokemontcg.io/sv2/150_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-150/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-150/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-150/large"
     },
     "tcgdexId": "sv02-150",
     "variants": {
@@ -10228,8 +10378,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/151.png",
-      "large": "https://images.pokemontcg.io/sv2/151_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-151/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-151/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-151/large"
     },
     "flavorText": "When attacked, this Pokémon will wield the tendrils on its body like fists and pelt the opponent with a storm of punches.",
     "tcgdexId": "sv02-151",
@@ -10281,8 +10432,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/152.png",
-      "large": "https://images.pokemontcg.io/sv2/152_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-152/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-152/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-152/large"
     },
     "flavorText": "This Pokémon emits ultrasonic waves from its large ears to search for fruit to eat. It mistakes Applin for its food.",
     "tcgdexId": "sv02-152",
@@ -10345,8 +10497,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/153.png",
-      "large": "https://images.pokemontcg.io/sv2/153_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-153/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-153/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-153/large"
     },
     "tcgdexId": "sv02-153",
     "variants": {
@@ -10415,8 +10568,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/154.png",
-      "large": "https://images.pokemontcg.io/sv2/154_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-154/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-154/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-154/large"
     },
     "flavorText": "Though very small, the brain in its tail is still considered an important organ because it emits powerful psychic energy.",
     "tcgdexId": "sv02-154",
@@ -10486,8 +10640,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/155.png",
-      "large": "https://images.pokemontcg.io/sv2/155_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-155/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-155/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-155/large"
     },
     "flavorText": "Now that the brain waves from the head and tail are synced up, the psychic power of this Pokémon is 10 times stronger than Girafarig's.",
     "tcgdexId": "sv02-155",
@@ -10555,8 +10710,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/156.png",
-      "large": "https://images.pokemontcg.io/sv2/156_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-156/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-156/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-156/large"
     },
     "flavorText": "It creates mazes in dark locations. When spotted, it flees into the ground by digging with its tail.",
     "tcgdexId": "sv02-156",
@@ -10628,8 +10784,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/157.png",
-      "large": "https://images.pokemontcg.io/sv2/157_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-157/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-157/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-157/large"
     },
     "flavorText": "This Pokémon uses its hard tail to make its nest by boring holes into bedrock deep underground. The nest can reach lengths of over six miles.",
     "tcgdexId": "sv02-157",
@@ -10693,8 +10850,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/158.png",
-      "large": "https://images.pokemontcg.io/sv2/158_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-158/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-158/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-158/large"
     },
     "flavorText": "It soars high in the sky, riding on updrafts like a glider. It carries food tucked in its bill.",
     "tcgdexId": "sv02-158",
@@ -10768,8 +10926,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/159.png",
-      "large": "https://images.pokemontcg.io/sv2/159_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-159/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-159/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-159/large"
     },
     "flavorText": "It is a flying transporter that carries small Pokémon in its beak. It bobs on the waves to rest its wings.",
     "tcgdexId": "sv02-159",
@@ -10828,8 +10987,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/160.png",
-      "large": "https://images.pokemontcg.io/sv2/160_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-160/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-160/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-160/large"
     },
     "flavorText": "It sleeps for 20 hours every day. Making drowsy those that see it is one of its abilities.",
     "tcgdexId": "sv02-160",
@@ -10900,8 +11060,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/161.png",
-      "large": "https://images.pokemontcg.io/sv2/161_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-161/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-161/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-161/large"
     },
     "flavorText": "Its stress level rises if it cannot keep moving constantly. Too much stress makes it feel sick.",
     "tcgdexId": "sv02-161",
@@ -10971,8 +11132,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/162.png",
-      "large": "https://images.pokemontcg.io/sv2/162_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-162/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-162/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-162/large"
     },
     "flavorText": "It is the world's most slothful Pokémon. However, it can exert horrifying power by releasing pent-up energy all at once.",
     "tcgdexId": "sv02-162",
@@ -11035,8 +11197,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/163.png",
-      "large": "https://images.pokemontcg.io/sv2/163_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-163/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-163/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-163/large"
     },
     "flavorText": "This Pokémon is normally calm, but once it enters battle, its hormonal balance changes and it becomes aggressive.",
     "tcgdexId": "sv02-163",
@@ -11099,8 +11262,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/164.png",
-      "large": "https://images.pokemontcg.io/sv2/164_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-164/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-164/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-164/large"
     },
     "flavorText": "This Pokémon is brave and reckless. The white markings around a Rookidee's eyes intimidate fainthearted Pokémon.",
     "tcgdexId": "sv02-164",
@@ -11175,8 +11339,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/165.png",
-      "large": "https://images.pokemontcg.io/sv2/165_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-165/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-165/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-165/large"
     },
     "flavorText": "It's said that the reason behind Corvisquire's high level of intelligence is the large size of its brain relative to those of other bird Pokémon.",
     "tcgdexId": "sv02-165",
@@ -11244,8 +11409,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/166.png",
-      "large": "https://images.pokemontcg.io/sv2/166_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-166/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-166/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-166/large"
     },
     "flavorText": "Exhibiting great teamwork, they use their incisors to cut pieces out of any material that might be useful for a nest, then make off with them.",
     "tcgdexId": "sv02-166",
@@ -11312,8 +11478,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/167.png",
-      "large": "https://images.pokemontcg.io/sv2/167_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-167/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-167/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-167/large"
     },
     "flavorText": "Exhibiting great teamwork, they use their incisors to cut pieces out of any material that might be useful for a nest, then make off with them.",
     "tcgdexId": "sv02-167",
@@ -11383,8 +11550,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/168.png",
-      "large": "https://images.pokemontcg.io/sv2/168_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-168/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-168/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-168/large"
     },
     "flavorText": "They build huge nests with many rooms that are used for different purposes, such as eating and sleeping.",
     "tcgdexId": "sv02-168",
@@ -11458,8 +11626,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/169.png",
-      "large": "https://images.pokemontcg.io/sv2/169_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-169/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-169/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-169/large"
     },
     "tcgdexId": "sv02-169",
     "variants": {
@@ -11529,8 +11698,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/170.png",
-      "large": "https://images.pokemontcg.io/sv2/170_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-170/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-170/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-170/large"
     },
     "flavorText": "This Pokémon apparently ties the base of its neck into a knot so that the energy stored in its belly does not escape from its beak.",
     "tcgdexId": "sv02-170",
@@ -11563,8 +11733,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/171.png",
-      "large": "https://images.pokemontcg.io/sv2/171_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-171/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-171/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-171/large"
     },
     "tcgdexId": "sv02-171",
     "variants": {
@@ -11596,8 +11767,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/172.png",
-      "large": "https://images.pokemontcg.io/sv2/172_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-172/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-172/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-172/large"
     },
     "tcgdexId": "sv02-172",
     "variants": {
@@ -11629,8 +11801,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/173.png",
-      "large": "https://images.pokemontcg.io/sv2/173_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-173/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-173/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-173/large"
     },
     "tcgdexId": "sv02-173",
     "variants": {
@@ -11662,8 +11835,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/174.png",
-      "large": "https://images.pokemontcg.io/sv2/174_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-174/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-174/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-174/large"
     },
     "tcgdexId": "sv02-174",
     "variants": {
@@ -11695,8 +11869,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/175.png",
-      "large": "https://images.pokemontcg.io/sv2/175_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-175/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-175/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-175/large"
     },
     "tcgdexId": "sv02-175",
     "variants": {
@@ -11728,8 +11903,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/176.png",
-      "large": "https://images.pokemontcg.io/sv2/176_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-176/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-176/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-176/large"
     },
     "tcgdexId": "sv02-176",
     "variants": {
@@ -11761,8 +11937,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/177.png",
-      "large": "https://images.pokemontcg.io/sv2/177_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-177/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-177/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-177/large"
     },
     "tcgdexId": "sv02-177",
     "variants": {
@@ -11794,8 +11971,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/178.png",
-      "large": "https://images.pokemontcg.io/sv2/178_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-178/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-178/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-178/large"
     },
     "tcgdexId": "sv02-178",
     "variants": {
@@ -11827,8 +12005,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/179.png",
-      "large": "https://images.pokemontcg.io/sv2/179_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-179/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-179/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-179/large"
     },
     "tcgdexId": "sv02-179",
     "variants": {
@@ -11860,8 +12039,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/180.png",
-      "large": "https://images.pokemontcg.io/sv2/180_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-180/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-180/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-180/large"
     },
     "tcgdexId": "sv02-180",
     "variants": {
@@ -11893,8 +12073,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/181.png",
-      "large": "https://images.pokemontcg.io/sv2/181_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-181/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-181/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-181/large"
     },
     "tcgdexId": "sv02-181",
     "variants": {
@@ -11926,8 +12107,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/182.png",
-      "large": "https://images.pokemontcg.io/sv2/182_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-182/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-182/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-182/large"
     },
     "tcgdexId": "sv02-182",
     "variants": {
@@ -11959,8 +12141,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/183.png",
-      "large": "https://images.pokemontcg.io/sv2/183_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-183/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-183/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-183/large"
     },
     "tcgdexId": "sv02-183",
     "variants": {
@@ -11992,8 +12175,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/184.png",
-      "large": "https://images.pokemontcg.io/sv2/184_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-184/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-184/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-184/large"
     },
     "tcgdexId": "sv02-184",
     "variants": {
@@ -12025,8 +12209,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/185.png",
-      "large": "https://images.pokemontcg.io/sv2/185_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-185/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-185/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-185/large"
     },
     "tcgdexId": "sv02-185",
     "variants": {
@@ -12058,8 +12243,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/186.png",
-      "large": "https://images.pokemontcg.io/sv2/186_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-186/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-186/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-186/large"
     },
     "tcgdexId": "sv02-186",
     "variants": {
@@ -12091,8 +12277,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/187.png",
-      "large": "https://images.pokemontcg.io/sv2/187_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-187/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-187/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-187/large"
     },
     "tcgdexId": "sv02-187",
     "variants": {
@@ -12124,8 +12311,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/188.png",
-      "large": "https://images.pokemontcg.io/sv2/188_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-188/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-188/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-188/large"
     },
     "tcgdexId": "sv02-188",
     "variants": {
@@ -12157,8 +12345,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/189.png",
-      "large": "https://images.pokemontcg.io/sv2/189_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-189/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-189/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-189/large"
     },
     "tcgdexId": "sv02-189",
     "variants": {
@@ -12191,8 +12380,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/190.png",
-      "large": "https://images.pokemontcg.io/sv2/190_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-190/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-190/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-190/large"
     },
     "tcgdexId": "sv02-190",
     "variants": {
@@ -12222,8 +12412,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/191.png",
-      "large": "https://images.pokemontcg.io/sv2/191_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-191/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-191/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-191/large"
     },
     "tcgdexId": "sv02-191",
     "variants": {
@@ -12253,8 +12444,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/192.png",
-      "large": "https://images.pokemontcg.io/sv2/192_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-192/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-192/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-192/large"
     },
     "tcgdexId": "sv02-192",
     "variants": {
@@ -12287,8 +12479,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/193.png",
-      "large": "https://images.pokemontcg.io/sv2/193_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-193/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-193/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-193/large"
     },
     "tcgdexId": "sv02-193",
     "variants": {
@@ -12358,8 +12551,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/194.png",
-      "large": "https://images.pokemontcg.io/sv2/194_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-194/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-194/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-194/large"
     },
     "flavorText": "It loves sweet nectar. To keep all the nectar to itself, it hurls rivals away with its prized horn.",
     "tcgdexId": "sv02-194",
@@ -12427,8 +12621,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/195.png",
-      "large": "https://images.pokemontcg.io/sv2/195_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-195/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-195/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-195/large"
     },
     "flavorText": "It lives in tropical jungles. The bunch of fruit around its neck is delicious. The fruit grows twice a year.",
     "tcgdexId": "sv02-195",
@@ -12494,8 +12689,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/196.png",
-      "large": "https://images.pokemontcg.io/sv2/196_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-196/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-196/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-196/large"
     },
     "flavorText": "Its fluffy fur is similar in composition to plants. This Pokémon frequently washes its face to keep it from drying out.",
     "tcgdexId": "sv02-196",
@@ -12563,8 +12759,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/197.png",
-      "large": "https://images.pokemontcg.io/sv2/197_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-197/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-197/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-197/large"
     },
     "flavorText": "Floragato deftly wields the vine hidden beneath its long fur, slamming the hard flower bud against its opponents.",
     "tcgdexId": "sv02-197",
@@ -12621,8 +12818,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/198.png",
-      "large": "https://images.pokemontcg.io/sv2/198_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-198/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-198/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-198/large"
     },
     "flavorText": "A soul unable to move on to the afterlife was blown around by the wind until it got tangled up with dried grass and became a Pokémon.",
     "tcgdexId": "sv02-198",
@@ -12686,8 +12884,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/199.png",
-      "large": "https://images.pokemontcg.io/sv2/199_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-199/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-199/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-199/large"
     },
     "flavorText": "Fletchinder scatters embers in tall grass where bug Pokémon might be hiding and then catches them as they come leaping out.",
     "tcgdexId": "sv02-199",
@@ -12756,8 +12955,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/200.png",
-      "large": "https://images.pokemontcg.io/sv2/200_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-200/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-200/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-200/large"
     },
     "flavorText": "The females of a pride work together to bring down prey. It's thanks to them that their pride doesn't starve.",
     "tcgdexId": "sv02-200",
@@ -12826,8 +13026,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/201.png",
-      "large": "https://images.pokemontcg.io/sv2/201_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-201/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-201/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-201/large"
     },
     "flavorText": "It lies on warm rocks and uses the heat absorbed by its square-shaped scales to create fire energy.",
     "tcgdexId": "sv02-201",
@@ -12897,8 +13098,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/202.png",
-      "large": "https://images.pokemontcg.io/sv2/202_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-202/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-202/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-202/large"
     },
     "flavorText": "The combination of Crocalor's fire energy and overflowing vitality has caused an egg-shaped fireball to appear on the Pokémon's head.",
     "tcgdexId": "sv02-202",
@@ -12955,8 +13157,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/203.png",
-      "large": "https://images.pokemontcg.io/sv2/203_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-203/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-203/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-203/large"
     },
     "flavorText": "An underpowered, pathetic Pokémon. It may jump high on rare occasions but never more than seven feet.",
     "tcgdexId": "sv02-203",
@@ -13014,8 +13217,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/204.png",
-      "large": "https://images.pokemontcg.io/sv2/204_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-204/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-204/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-204/large"
     },
     "flavorText": "The fur on its body naturally repels water. It can stay dry even when it plays in the water.",
     "tcgdexId": "sv02-204",
@@ -13083,8 +13287,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/205.png",
-      "large": "https://images.pokemontcg.io/sv2/205_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-205/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-205/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-205/large"
     },
     "flavorText": "On hot days, these Pokémon press their ice cube heads together and pass the time cooling each other down.",
     "tcgdexId": "sv02-205",
@@ -13142,8 +13347,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/206.png",
-      "large": "https://images.pokemontcg.io/sv2/206_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-206/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-206/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-206/large"
     },
     "flavorText": "This Pokémon migrated to Paldea from distant lands long ago. The gel secreted by its feathers repels water and grime.",
     "tcgdexId": "sv02-206",
@@ -13211,8 +13417,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/207.png",
-      "large": "https://images.pokemontcg.io/sv2/207_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-207/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-207/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-207/large"
     },
     "flavorText": "These Pokémon constantly run through shallow waters to train their legs, then compete with each other to see which of them kicks most gracefully.",
     "tcgdexId": "sv02-207",
@@ -13270,8 +13477,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/208.png",
-      "large": "https://images.pokemontcg.io/sv2/208_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-208/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-208/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-208/large"
     },
     "flavorText": "Frigibax absorbs heat through its dorsal fin and converts the heat into ice energy. The higher the temperature, the more energy Frigibax stores.",
     "tcgdexId": "sv02-208",
@@ -13342,8 +13550,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/209.png",
-      "large": "https://images.pokemontcg.io/sv2/209_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-209/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-209/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-209/large"
     },
     "flavorText": "Arctibax freezes the air around it, protecting its face with an ice mask and turning its dorsal fin into a blade of ice.",
     "tcgdexId": "sv02-209",
@@ -13411,8 +13620,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/210.png",
-      "large": "https://images.pokemontcg.io/sv2/210_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-210/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-210/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-210/large"
     },
     "flavorText": "This Pokémon blasts cryogenic air out from its mouth. This air can instantly freeze even liquid-hot lava.",
     "tcgdexId": "sv02-210",
@@ -13481,8 +13691,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/211.png",
-      "large": "https://images.pokemontcg.io/sv2/211_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-211/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-211/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-211/large"
     },
     "flavorText": "Its tail discharges electricity into the ground, protecting it from getting shocked.",
     "tcgdexId": "sv02-211",
@@ -13554,8 +13765,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/212.png",
-      "large": "https://images.pokemontcg.io/sv2/212_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-212/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-212/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-212/large"
     },
     "flavorText": "Its cry sounds like an incantation. It is said the cry may rarely be imbued with happiness-giving power.",
     "tcgdexId": "sv02-212",
@@ -13629,8 +13841,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/213.png",
-      "large": "https://images.pokemontcg.io/sv2/213_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-213/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-213/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-213/large"
     },
     "flavorText": "This Pokémon will hypnotize children to put them to sleep before carrying them away. Be wary of nights when the starlight is bright.",
     "tcgdexId": "sv02-213",
@@ -13707,8 +13920,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/214.png",
-      "large": "https://images.pokemontcg.io/sv2/214_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-214/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-214/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-214/large"
     },
     "flavorText": "If it loses its shovel, it will stick something else— like a branch—in its head to make do until it finds another shovel.",
     "tcgdexId": "sv02-214",
@@ -13782,8 +13996,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/215.png",
-      "large": "https://images.pokemontcg.io/sv2/215_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-215/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-215/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-215/large"
     },
     "flavorText": "The body that supports the ball barely moves. Therefore, it is thought that the true body of this Pokémon is actually inside the ball.",
     "tcgdexId": "sv02-215",
@@ -13851,8 +14066,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/216.png",
-      "large": "https://images.pokemontcg.io/sv2/216_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-216/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-216/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-216/large"
     },
     "flavorText": "It swings its handmade hammer around to protect itself, but the hammer is often stolen by Pokémon that eat metal.",
     "tcgdexId": "sv02-216",
@@ -13923,8 +14139,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/217.png",
-      "large": "https://images.pokemontcg.io/sv2/217_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-217/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-217/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-217/large"
     },
     "flavorText": "This Pokémon will attack groups of Pawniard and Bisharp, gathering metal from them in order to create a large and sturdy hammer.",
     "tcgdexId": "sv02-217",
@@ -13994,8 +14211,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/218.png",
-      "large": "https://images.pokemontcg.io/sv2/218_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-218/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-218/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-218/large"
     },
     "flavorText": "This kind of Tauros, known as the Combat Breed, is distinguished by its thick, powerful muscles and its fierce disposition.",
     "tcgdexId": "sv02-218",
@@ -14063,8 +14281,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/219.png",
-      "large": "https://images.pokemontcg.io/sv2/219_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-219/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-219/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-219/large"
     },
     "flavorText": "Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.",
     "tcgdexId": "sv02-219",
@@ -14133,8 +14352,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/220.png",
-      "large": "https://images.pokemontcg.io/sv2/220_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-220/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-220/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-220/large"
     },
     "flavorText": "It was born in a layer of rock salt deep under the earth. This species was particularly treasured in the old days, as they would share precious salt.",
     "tcgdexId": "sv02-220",
@@ -14201,8 +14421,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/221.png",
-      "large": "https://images.pokemontcg.io/sv2/221_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-221/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-221/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-221/large"
     },
     "flavorText": "After losing a territorial struggle, Wooper began living on land. The Pokémon changed over time, developing a poisonous film to protect its body.",
     "tcgdexId": "sv02-221",
@@ -14272,8 +14493,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/222.png",
-      "large": "https://images.pokemontcg.io/sv2/222_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-222/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-222/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-222/large"
     },
     "flavorText": "Extremely strong, it can change the landscape. It is so insolent that it doesn't care about others.",
     "tcgdexId": "sv02-222",
@@ -14340,8 +14562,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/223.png",
-      "large": "https://images.pokemontcg.io/sv2/223_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-223/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-223/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-223/large"
     },
     "flavorText": "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests.",
     "tcgdexId": "sv02-223",
@@ -14415,8 +14638,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/224.png",
-      "large": "https://images.pokemontcg.io/sv2/224_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-224/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-224/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-224/large"
     },
     "flavorText": "When attacked, this Pokémon will wield the tendrils on its body like fists and pelt the opponent with a storm of punches.",
     "tcgdexId": "sv02-224",
@@ -14479,8 +14703,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/225.png",
-      "large": "https://images.pokemontcg.io/sv2/225_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-225/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-225/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-225/large"
     },
     "flavorText": "This Pokémon is brave and reckless. The white markings around a Rookidee's eyes intimidate fainthearted Pokémon.",
     "tcgdexId": "sv02-225",
@@ -14550,8 +14775,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/226.png",
-      "large": "https://images.pokemontcg.io/sv2/226_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-226/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-226/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-226/large"
     },
     "flavorText": "They build huge nests with many rooms that are used for different purposes, such as eating and sleeping.",
     "tcgdexId": "sv02-226",
@@ -14622,8 +14848,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/227.png",
-      "large": "https://images.pokemontcg.io/sv2/227_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-227/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-227/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-227/large"
     },
     "flavorText": "This Pokémon apparently ties the base of its neck into a knot so that the energy stored in its belly does not escape from its beak.",
     "tcgdexId": "sv02-227",
@@ -14693,8 +14920,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/228.png",
-      "large": "https://images.pokemontcg.io/sv2/228_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-228/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-228/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-228/large"
     },
     "flavorText": "Now that the brain waves from the head and tail are synced up, the psychic power of this Pokémon is 10 times stronger than Girafarig's.",
     "tcgdexId": "sv02-228",
@@ -14766,8 +14994,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/229.png",
-      "large": "https://images.pokemontcg.io/sv2/229_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-229/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-229/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-229/large"
     },
     "flavorText": "This Pokémon uses its hard tail to make its nest by boring holes into bedrock deep underground. The nest can reach lengths of over six miles.",
     "tcgdexId": "sv02-229",
@@ -14841,8 +15070,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/230.png",
-      "large": "https://images.pokemontcg.io/sv2/230_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-230/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-230/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-230/large"
     },
     "tcgdexId": "sv02-230",
     "variants": {
@@ -14912,8 +15142,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/231.png",
-      "large": "https://images.pokemontcg.io/sv2/231_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-231/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-231/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-231/large"
     },
     "tcgdexId": "sv02-231",
     "variants": {
@@ -14990,8 +15221,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/232.png",
-      "large": "https://images.pokemontcg.io/sv2/232_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-232/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-232/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-232/large"
     },
     "tcgdexId": "sv02-232",
     "variants": {
@@ -15064,8 +15296,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/233.png",
-      "large": "https://images.pokemontcg.io/sv2/233_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-233/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-233/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-233/large"
     },
     "tcgdexId": "sv02-233",
     "variants": {
@@ -15135,8 +15368,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/234.png",
-      "large": "https://images.pokemontcg.io/sv2/234_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-234/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-234/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-234/large"
     },
     "tcgdexId": "sv02-234",
     "variants": {
@@ -15208,8 +15442,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/235.png",
-      "large": "https://images.pokemontcg.io/sv2/235_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-235/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-235/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-235/large"
     },
     "tcgdexId": "sv02-235",
     "variants": {
@@ -15278,8 +15513,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/236.png",
-      "large": "https://images.pokemontcg.io/sv2/236_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-236/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-236/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-236/large"
     },
     "tcgdexId": "sv02-236",
     "variants": {
@@ -15354,8 +15590,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/237.png",
-      "large": "https://images.pokemontcg.io/sv2/237_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-237/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-237/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-237/large"
     },
     "tcgdexId": "sv02-237",
     "variants": {
@@ -15436,8 +15673,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/238.png",
-      "large": "https://images.pokemontcg.io/sv2/238_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-238/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-238/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-238/large"
     },
     "tcgdexId": "sv02-238",
     "variants": {
@@ -15511,8 +15749,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/239.png",
-      "large": "https://images.pokemontcg.io/sv2/239_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-239/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-239/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-239/large"
     },
     "tcgdexId": "sv02-239",
     "variants": {
@@ -15586,8 +15825,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/240.png",
-      "large": "https://images.pokemontcg.io/sv2/240_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-240/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-240/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-240/large"
     },
     "tcgdexId": "sv02-240",
     "variants": {
@@ -15660,8 +15900,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/241.png",
-      "large": "https://images.pokemontcg.io/sv2/241_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-241/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-241/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-241/large"
     },
     "tcgdexId": "sv02-241",
     "variants": {
@@ -15733,8 +15974,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/242.png",
-      "large": "https://images.pokemontcg.io/sv2/242_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-242/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-242/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-242/large"
     },
     "tcgdexId": "sv02-242",
     "variants": {
@@ -15806,8 +16048,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/243.png",
-      "large": "https://images.pokemontcg.io/sv2/243_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-243/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-243/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-243/large"
     },
     "tcgdexId": "sv02-243",
     "variants": {
@@ -15879,8 +16122,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/244.png",
-      "large": "https://images.pokemontcg.io/sv2/244_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-244/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-244/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-244/large"
     },
     "tcgdexId": "sv02-244",
     "variants": {
@@ -15959,8 +16203,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/245.png",
-      "large": "https://images.pokemontcg.io/sv2/245_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-245/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-245/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-245/large"
     },
     "tcgdexId": "sv02-245",
     "variants": {
@@ -16022,8 +16267,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/246.png",
-      "large": "https://images.pokemontcg.io/sv2/246_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-246/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-246/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-246/large"
     },
     "tcgdexId": "sv02-246",
     "variants": {
@@ -16096,8 +16342,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/247.png",
-      "large": "https://images.pokemontcg.io/sv2/247_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-247/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-247/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-247/large"
     },
     "tcgdexId": "sv02-247",
     "variants": {
@@ -16129,8 +16376,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/248.png",
-      "large": "https://images.pokemontcg.io/sv2/248_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-248/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-248/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-248/large"
     },
     "tcgdexId": "sv02-248",
     "variants": {
@@ -16162,8 +16410,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/249.png",
-      "large": "https://images.pokemontcg.io/sv2/249_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-249/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-249/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-249/large"
     },
     "tcgdexId": "sv02-249",
     "variants": {
@@ -16195,8 +16444,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/250.png",
-      "large": "https://images.pokemontcg.io/sv2/250_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-250/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-250/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-250/large"
     },
     "tcgdexId": "sv02-250",
     "variants": {
@@ -16228,8 +16478,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/251.png",
-      "large": "https://images.pokemontcg.io/sv2/251_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-251/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-251/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-251/large"
     },
     "tcgdexId": "sv02-251",
     "variants": {
@@ -16261,8 +16512,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/252.png",
-      "large": "https://images.pokemontcg.io/sv2/252_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-252/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-252/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-252/large"
     },
     "tcgdexId": "sv02-252",
     "variants": {
@@ -16294,8 +16546,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/253.png",
-      "large": "https://images.pokemontcg.io/sv2/253_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-253/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-253/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-253/large"
     },
     "tcgdexId": "sv02-253",
     "variants": {
@@ -16327,8 +16580,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/254.png",
-      "large": "https://images.pokemontcg.io/sv2/254_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-254/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-254/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-254/large"
     },
     "tcgdexId": "sv02-254",
     "variants": {
@@ -16360,8 +16614,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/255.png",
-      "large": "https://images.pokemontcg.io/sv2/255_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-255/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-255/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-255/large"
     },
     "tcgdexId": "sv02-255",
     "variants": {
@@ -16431,8 +16686,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/256.png",
-      "large": "https://images.pokemontcg.io/sv2/256_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-256/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-256/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-256/large"
     },
     "tcgdexId": "sv02-256",
     "variants": {
@@ -16509,8 +16765,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/257.png",
-      "large": "https://images.pokemontcg.io/sv2/257_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-257/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-257/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-257/large"
     },
     "tcgdexId": "sv02-257",
     "variants": {
@@ -16583,8 +16840,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/258.png",
-      "large": "https://images.pokemontcg.io/sv2/258_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-258/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-258/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-258/large"
     },
     "tcgdexId": "sv02-258",
     "variants": {
@@ -16654,8 +16912,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/259.png",
-      "large": "https://images.pokemontcg.io/sv2/259_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-259/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-259/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-259/large"
     },
     "tcgdexId": "sv02-259",
     "variants": {
@@ -16727,8 +16986,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/260.png",
-      "large": "https://images.pokemontcg.io/sv2/260_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-260/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-260/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-260/large"
     },
     "tcgdexId": "sv02-260",
     "variants": {
@@ -16797,8 +17057,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/261.png",
-      "large": "https://images.pokemontcg.io/sv2/261_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-261/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-261/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-261/large"
     },
     "tcgdexId": "sv02-261",
     "variants": {
@@ -16872,8 +17133,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/262.png",
-      "large": "https://images.pokemontcg.io/sv2/262_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-262/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-262/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-262/large"
     },
     "tcgdexId": "sv02-262",
     "variants": {
@@ -16945,8 +17207,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/263.png",
-      "large": "https://images.pokemontcg.io/sv2/263_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-263/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-263/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-263/large"
     },
     "tcgdexId": "sv02-263",
     "variants": {
@@ -17019,8 +17282,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/264.png",
-      "large": "https://images.pokemontcg.io/sv2/264_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-264/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-264/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-264/large"
     },
     "tcgdexId": "sv02-264",
     "variants": {
@@ -17052,8 +17316,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/265.png",
-      "large": "https://images.pokemontcg.io/sv2/265_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-265/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-265/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-265/large"
     },
     "tcgdexId": "sv02-265",
     "variants": {
@@ -17085,8 +17350,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/266.png",
-      "large": "https://images.pokemontcg.io/sv2/266_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-266/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-266/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-266/large"
     },
     "tcgdexId": "sv02-266",
     "variants": {
@@ -17118,8 +17384,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/267.png",
-      "large": "https://images.pokemontcg.io/sv2/267_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-267/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-267/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-267/large"
     },
     "tcgdexId": "sv02-267",
     "variants": {
@@ -17151,8 +17418,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/268.png",
-      "large": "https://images.pokemontcg.io/sv2/268_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-268/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-268/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-268/large"
     },
     "tcgdexId": "sv02-268",
     "variants": {
@@ -17184,8 +17452,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/269.png",
-      "large": "https://images.pokemontcg.io/sv2/269_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-269/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-269/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-269/large"
     },
     "tcgdexId": "sv02-269",
     "variants": {
@@ -17217,8 +17486,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/270.png",
-      "large": "https://images.pokemontcg.io/sv2/270_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-270/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-270/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-270/large"
     },
     "tcgdexId": "sv02-270",
     "variants": {
@@ -17288,8 +17558,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/271.png",
-      "large": "https://images.pokemontcg.io/sv2/271_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-271/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-271/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-271/large"
     },
     "tcgdexId": "sv02-271",
     "variants": {
@@ -17362,8 +17633,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/272.png",
-      "large": "https://images.pokemontcg.io/sv2/272_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-272/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-272/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-272/large"
     },
     "tcgdexId": "sv02-272",
     "variants": {
@@ -17435,8 +17707,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/273.png",
-      "large": "https://images.pokemontcg.io/sv2/273_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-273/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-273/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-273/large"
     },
     "tcgdexId": "sv02-273",
     "variants": {
@@ -17505,8 +17778,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/274.png",
-      "large": "https://images.pokemontcg.io/sv2/274_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-274/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-274/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-274/large"
     },
     "tcgdexId": "sv02-274",
     "variants": {
@@ -17578,8 +17852,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/275.png",
-      "large": "https://images.pokemontcg.io/sv2/275_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-275/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-275/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-275/large"
     },
     "tcgdexId": "sv02-275",
     "variants": {
@@ -17611,8 +17886,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/276.png",
-      "large": "https://images.pokemontcg.io/sv2/276_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-276/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-276/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-276/large"
     },
     "tcgdexId": "sv02-276",
     "variants": {
@@ -17644,8 +17920,9 @@
     },
     "regulationMark": "G",
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/277.png",
-      "large": "https://images.pokemontcg.io/sv2/277_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-277/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-277/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-277/large"
     },
     "tcgdexId": "sv02-277",
     "variants": {
@@ -17671,8 +17948,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/278.png",
-      "large": "https://images.pokemontcg.io/sv2/278_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-278/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-278/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-278/large"
     },
     "tcgdexId": "sv02-278",
     "variants": {
@@ -17698,8 +17976,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/sv2/279.png",
-      "large": "https://images.pokemontcg.io/sv2/279_hires.png"
+      "small": "https://images.scrydex.com/pokemon/sv2-279/small",
+      "medium": "https://images.scrydex.com/pokemon/sv2-279/medium",
+      "large": "https://images.scrydex.com/pokemon/sv2-279/large"
     },
     "tcgdexId": "sv02-279",
     "variants": {

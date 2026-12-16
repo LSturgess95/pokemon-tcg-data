@@ -56,8 +56,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/1.png",
-      "large": "https://images.pokemontcg.io/basep/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-1/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-1/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-1/large"
     },
     "tcgdexId": "basep-1",
     "variants": {
@@ -126,8 +127,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/2.png",
-      "large": "https://images.pokemontcg.io/basep/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-2/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-2/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-2/large"
     },
     "tcgdexId": "basep-2",
     "variants": {
@@ -194,8 +196,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/3.png",
-      "large": "https://images.pokemontcg.io/basep/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-3/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-3/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-3/large"
     },
     "tcgdexId": "basep-3",
     "variants": {
@@ -264,8 +267,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/4.png",
-      "large": "https://images.pokemontcg.io/basep/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-4/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-4/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-4/large"
     },
     "tcgdexId": "basep-4",
     "variants": {
@@ -331,8 +335,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/5.png",
-      "large": "https://images.pokemontcg.io/basep/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-5/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-5/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-5/large"
     },
     "tcgdexId": "basep-5",
     "variants": {
@@ -399,8 +404,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/6.png",
-      "large": "https://images.pokemontcg.io/basep/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-6/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-6/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-6/large"
     },
     "tcgdexId": "basep-6",
     "variants": {
@@ -475,8 +481,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/7.png",
-      "large": "https://images.pokemontcg.io/basep/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-7/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-7/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-7/large"
     },
     "tcgdexId": "basep-7",
     "variants": {
@@ -541,8 +548,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/8.png",
-      "large": "https://images.pokemontcg.io/basep/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-8/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-8/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-8/large"
     },
     "tcgdexId": "basep-8",
     "variants": {
@@ -607,8 +615,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/9.png",
-      "large": "https://images.pokemontcg.io/basep/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-9/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-9/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-9/large"
     },
     "tcgdexId": "basep-9",
     "variants": {
@@ -673,8 +682,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/10.png",
-      "large": "https://images.pokemontcg.io/basep/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-10/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-10/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-10/large"
     },
     "tcgdexId": "basep-10",
     "variants": {
@@ -748,8 +758,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/11.png",
-      "large": "https://images.pokemontcg.io/basep/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-11/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-11/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-11/large"
     },
     "tcgdexId": "basep-11",
     "variants": {
@@ -816,8 +827,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/12.png",
-      "large": "https://images.pokemontcg.io/basep/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-12/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-12/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-12/large"
     },
     "tcgdexId": "basep-12",
     "variants": {
@@ -884,8 +896,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/13.png",
-      "large": "https://images.pokemontcg.io/basep/13_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-13/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-13/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-13/large"
     },
     "tcgdexId": "basep-13",
     "variants": {
@@ -952,8 +965,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/14.png",
-      "large": "https://images.pokemontcg.io/basep/14_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-14/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-14/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-14/large"
     },
     "tcgdexId": "basep-14",
     "variants": {
@@ -1030,8 +1044,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/15.png",
-      "large": "https://images.pokemontcg.io/basep/15_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-15/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-15/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-15/large"
     },
     "tcgdexId": "basep-15",
     "variants": {
@@ -1059,8 +1074,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/16.png",
-      "large": "https://images.pokemontcg.io/basep/16_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-16/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-16/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-16/large"
     },
     "tcgdexId": "basep-16",
     "variants": {
@@ -1128,8 +1144,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/17.png",
-      "large": "https://images.pokemontcg.io/basep/17_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-17/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-17/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-17/large"
     },
     "tcgdexId": "basep-17",
     "variants": {
@@ -1193,8 +1210,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/18.png",
-      "large": "https://images.pokemontcg.io/basep/18_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-18/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-18/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-18/large"
     },
     "tcgdexId": "basep-18",
     "variants": {
@@ -1257,8 +1275,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/19.png",
-      "large": "https://images.pokemontcg.io/basep/19_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-19/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-19/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-19/large"
     },
     "tcgdexId": "basep-19",
     "variants": {
@@ -1325,8 +1344,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/20.png",
-      "large": "https://images.pokemontcg.io/basep/20_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-20/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-20/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-20/large"
     },
     "tcgdexId": "basep-20",
     "variants": {
@@ -1383,8 +1403,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/21.png",
-      "large": "https://images.pokemontcg.io/basep/21_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-21/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-21/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-21/large"
     },
     "tcgdexId": "basep-21",
     "variants": {
@@ -1441,8 +1462,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/22.png",
-      "large": "https://images.pokemontcg.io/basep/22_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-22/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-22/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-22/large"
     },
     "tcgdexId": "basep-22",
     "variants": {
@@ -1499,8 +1521,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/23.png",
-      "large": "https://images.pokemontcg.io/basep/23_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-23/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-23/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-23/large"
     },
     "tcgdexId": "basep-23",
     "variants": {
@@ -1559,8 +1582,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/24.png",
-      "large": "https://images.pokemontcg.io/basep/24_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-24/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-24/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-24/large"
     },
     "tcgdexId": "basep-24",
     "variants": {
@@ -1629,8 +1653,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/25.png",
-      "large": "https://images.pokemontcg.io/basep/25_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-25/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-25/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-25/large"
     },
     "tcgdexId": "basep-25",
     "variants": {
@@ -1698,8 +1723,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/26.png",
-      "large": "https://images.pokemontcg.io/basep/26_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-26/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-26/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-26/large"
     },
     "tcgdexId": "basep-26",
     "variants": {
@@ -1763,8 +1789,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/27.png",
-      "large": "https://images.pokemontcg.io/basep/27_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-27/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-27/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-27/large"
     },
     "tcgdexId": "basep-27",
     "variants": {
@@ -1824,8 +1851,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/28.png",
-      "large": "https://images.pokemontcg.io/basep/28_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-28/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-28/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-28/large"
     },
     "tcgdexId": "basep-28",
     "variants": {
@@ -1884,8 +1912,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/29.png",
-      "large": "https://images.pokemontcg.io/basep/29_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-29/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-29/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-29/large"
     },
     "tcgdexId": "basep-29",
     "variants": {
@@ -1953,8 +1982,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/30.png",
-      "large": "https://images.pokemontcg.io/basep/30_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-30/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-30/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-30/large"
     },
     "tcgdexId": "basep-30",
     "variants": {
@@ -2005,8 +2035,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/31.png",
-      "large": "https://images.pokemontcg.io/basep/31_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-31/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-31/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-31/large"
     },
     "tcgdexId": "basep-31",
     "variants": {
@@ -2067,8 +2098,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/32.png",
-      "large": "https://images.pokemontcg.io/basep/32_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-32/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-32/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-32/large"
     },
     "tcgdexId": "basep-32",
     "variants": {
@@ -2142,8 +2174,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/33.png",
-      "large": "https://images.pokemontcg.io/basep/33_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-33/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-33/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-33/large"
     },
     "tcgdexId": "basep-33",
     "variants": {
@@ -2207,8 +2240,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/34.png",
-      "large": "https://images.pokemontcg.io/basep/34_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-34/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-34/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-34/large"
     },
     "tcgdexId": "basep-34",
     "variants": {
@@ -2259,8 +2293,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/35.png",
-      "large": "https://images.pokemontcg.io/basep/35_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-35/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-35/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-35/large"
     },
     "tcgdexId": "basep-35",
     "variants": {
@@ -2311,8 +2346,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/36.png",
-      "large": "https://images.pokemontcg.io/basep/36_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-36/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-36/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-36/large"
     },
     "tcgdexId": "basep-36",
     "variants": {
@@ -2379,8 +2415,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/37.png",
-      "large": "https://images.pokemontcg.io/basep/37_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-37/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-37/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-37/large"
     },
     "tcgdexId": "basep-37",
     "variants": {
@@ -2445,8 +2482,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/38.png",
-      "large": "https://images.pokemontcg.io/basep/38_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-38/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-38/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-38/large"
     },
     "tcgdexId": "basep-38",
     "variants": {
@@ -2514,8 +2552,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/39.png",
-      "large": "https://images.pokemontcg.io/basep/39_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-39/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-39/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-39/large"
     },
     "tcgdexId": "basep-39",
     "variants": {
@@ -2540,8 +2579,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/40.png",
-      "large": "https://images.pokemontcg.io/basep/40_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-40/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-40/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-40/large"
     },
     "tcgdexId": "basep-40",
     "variants": {
@@ -2570,8 +2610,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/41.png",
-      "large": "https://images.pokemontcg.io/basep/41_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-41/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-41/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-41/large"
     },
     "tcgdexId": "basep-41",
     "variants": {
@@ -2600,8 +2641,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/42.png",
-      "large": "https://images.pokemontcg.io/basep/42_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-42/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-42/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-42/large"
     },
     "tcgdexId": "basep-42",
     "variants": {
@@ -2672,8 +2714,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/43.png",
-      "large": "https://images.pokemontcg.io/basep/43_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-43/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-43/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-43/large"
     },
     "tcgdexId": "basep-43",
     "variants": {
@@ -2743,8 +2786,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/44.png",
-      "large": "https://images.pokemontcg.io/basep/44_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-44/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-44/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-44/large"
     },
     "tcgdexId": "basep-44",
     "variants": {
@@ -2809,8 +2853,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/45.png",
-      "large": "https://images.pokemontcg.io/basep/45_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-45/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-45/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-45/large"
     },
     "tcgdexId": "basep-45",
     "variants": {
@@ -2878,8 +2923,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/46.png",
-      "large": "https://images.pokemontcg.io/basep/46_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-46/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-46/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-46/large"
     },
     "tcgdexId": "basep-46",
     "variants": {
@@ -2941,8 +2987,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/47.png",
-      "large": "https://images.pokemontcg.io/basep/47_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-47/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-47/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-47/large"
     },
     "tcgdexId": "basep-47",
     "variants": {
@@ -3008,8 +3055,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/48.png",
-      "large": "https://images.pokemontcg.io/basep/48_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-48/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-48/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-48/large"
     },
     "tcgdexId": "basep-48",
     "variants": {
@@ -3083,8 +3131,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/49.png",
-      "large": "https://images.pokemontcg.io/basep/49_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-49/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-49/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-49/large"
     },
     "tcgdexId": "basep-49",
     "variants": {
@@ -3138,8 +3187,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/50.png",
-      "large": "https://images.pokemontcg.io/basep/50_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-50/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-50/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-50/large"
     },
     "tcgdexId": "basep-50",
     "variants": {
@@ -3201,8 +3251,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/51.png",
-      "large": "https://images.pokemontcg.io/basep/51_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-51/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-51/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-51/large"
     },
     "tcgdexId": "basep-51",
     "variants": {
@@ -3265,8 +3316,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/52.png",
-      "large": "https://images.pokemontcg.io/basep/52_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-52/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-52/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-52/large"
     },
     "tcgdexId": "basep-52",
     "variants": {
@@ -3328,8 +3380,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/basep/53.png",
-      "large": "https://images.pokemontcg.io/basep/53_hires.png"
+      "small": "https://images.scrydex.com/pokemon/basep-53/small",
+      "medium": "https://images.scrydex.com/pokemon/basep-53/medium",
+      "large": "https://images.scrydex.com/pokemon/basep-53/large"
     },
     "tcgdexId": "basep-53",
     "variants": {

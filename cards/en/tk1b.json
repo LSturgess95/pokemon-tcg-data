@@ -49,8 +49,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/1.png",
-      "large": "https://images.pokemontcg.io/tk1b/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-1/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-1/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-1/large"
     },
     "tcgdexId": "tk-ex-latio-1",
     "variants": {
@@ -114,8 +115,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/2.png",
-      "large": "https://images.pokemontcg.io/tk1b/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-2/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-2/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-2/large"
     },
     "tcgdexId": "tk-ex-latio-2",
     "variants": {
@@ -178,8 +180,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/3.png",
-      "large": "https://images.pokemontcg.io/tk1b/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-3/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-3/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-3/large"
     },
     "tcgdexId": "tk-ex-latio-3",
     "variants": {
@@ -250,8 +253,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/4.png",
-      "large": "https://images.pokemontcg.io/tk1b/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-4/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-4/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-4/large"
     },
     "tcgdexId": "tk-ex-latio-4",
     "variants": {
@@ -319,8 +323,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/5.png",
-      "large": "https://images.pokemontcg.io/tk1b/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-5/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-5/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-5/large"
     },
     "tcgdexId": "tk-ex-latio-5",
     "variants": {
@@ -386,8 +391,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/6.png",
-      "large": "https://images.pokemontcg.io/tk1b/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-6/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-6/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-6/large"
     },
     "tcgdexId": "tk-ex-latio-6",
     "variants": {
@@ -442,8 +448,9 @@
       "unlimited": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/7.png",
-      "large": "https://images.pokemontcg.io/tk1b/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-7/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-7/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-7/large"
     },
     "tcgdexId": "tk-ex-latio-7",
     "variants": {
@@ -472,8 +479,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/8.png",
-      "large": "https://images.pokemontcg.io/tk1b/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-8/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-8/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-8/large"
     },
     "tcgdexId": "tk-ex-latio-8",
     "variants": {
@@ -502,8 +510,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/9.png",
-      "large": "https://images.pokemontcg.io/tk1b/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-9/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-9/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-9/large"
     },
     "tcgdexId": "tk-ex-latio-9",
     "variants": {
@@ -528,8 +537,9 @@
       "expanded": "Legal"
     },
     "images": {
-      "small": "https://images.pokemontcg.io/tk1b/10.png",
-      "large": "https://images.pokemontcg.io/tk1b/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/tk1b-10/small",
+      "medium": "https://images.scrydex.com/pokemon/tk1b-10/medium",
+      "large": "https://images.scrydex.com/pokemon/tk1b-10/large"
     },
     "tcgdexId": "tk-ex-latio-10",
     "variants": {

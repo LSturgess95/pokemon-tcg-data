@@ -56,6 +56,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-1/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-1/medium",
       "large": "https://images.scrydex.com/pokemon/me5-1/large"
     },
     "tcgdexId": "me05-001",
@@ -115,6 +116,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-2/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-2/medium",
       "large": "https://images.scrydex.com/pokemon/me5-2/large"
     },
     "tcgdexId": "me05-002",
@@ -173,6 +175,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-3/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-3/medium",
       "large": "https://images.scrydex.com/pokemon/me5-3/large"
     },
     "tcgdexId": "me05-003",
@@ -245,6 +248,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-4/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-4/medium",
       "large": "https://images.scrydex.com/pokemon/me5-4/large"
     },
     "tcgdexId": "me05-004",
@@ -306,6 +310,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-5/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-5/medium",
       "large": "https://images.scrydex.com/pokemon/me5-5/large"
     },
     "tcgdexId": "me05-005",
@@ -372,6 +377,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-6/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-6/medium",
       "large": "https://images.scrydex.com/pokemon/me5-6/large"
     },
     "tcgdexId": "me05-006",
@@ -444,6 +450,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-7/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-7/medium",
       "large": "https://images.scrydex.com/pokemon/me5-7/large"
     },
     "tcgdexId": "me05-007",
@@ -519,6 +526,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-8/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-8/medium",
       "large": "https://images.scrydex.com/pokemon/me5-8/large"
     },
     "tcgdexId": "me05-008",
@@ -589,6 +597,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-9/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-9/medium",
       "large": "https://images.scrydex.com/pokemon/me5-9/large"
     },
     "tcgdexId": "me05-009",
@@ -662,6 +671,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-10/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-10/medium",
       "large": "https://images.scrydex.com/pokemon/me5-10/large"
     },
     "tcgdexId": "me05-010",
@@ -721,6 +731,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-11/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-11/medium",
       "large": "https://images.scrydex.com/pokemon/me5-11/large"
     },
     "tcgdexId": "me05-011",
@@ -781,6 +792,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-12/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-12/medium",
       "large": "https://images.scrydex.com/pokemon/me5-12/large"
     },
     "tcgdexId": "me05-012",
@@ -840,6 +852,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-13/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-13/medium",
       "large": "https://images.scrydex.com/pokemon/me5-13/large"
     },
     "tcgdexId": "me05-013",
@@ -901,6 +914,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-14/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-14/medium",
       "large": "https://images.scrydex.com/pokemon/me5-14/large"
     },
     "tcgdexId": "me05-014",
@@ -974,6 +988,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-15/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-15/medium",
       "large": "https://images.scrydex.com/pokemon/me5-15/large"
     },
     "tcgdexId": "me05-015",
@@ -1054,6 +1069,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-16/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-16/medium",
       "large": "https://images.scrydex.com/pokemon/me5-16/large"
     },
     "tcgdexId": "me05-016",
@@ -1112,6 +1128,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-17/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-17/medium",
       "large": "https://images.scrydex.com/pokemon/me5-17/large"
     },
     "tcgdexId": "me05-017",
@@ -1170,6 +1187,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-18/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-18/medium",
       "large": "https://images.scrydex.com/pokemon/me5-18/large"
     },
     "tcgdexId": "me05-018",
@@ -1230,6 +1248,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-19/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-19/medium",
       "large": "https://images.scrydex.com/pokemon/me5-19/large"
     },
     "tcgdexId": "me05-019",
@@ -1298,6 +1317,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-20/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-20/medium",
       "large": "https://images.scrydex.com/pokemon/me5-20/large"
     },
     "tcgdexId": "me05-020",
@@ -1358,6 +1378,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-21/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-21/medium",
       "large": "https://images.scrydex.com/pokemon/me5-21/large"
     },
     "tcgdexId": "me05-021",
@@ -1419,6 +1440,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-22/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-22/medium",
       "large": "https://images.scrydex.com/pokemon/me5-22/large"
     },
     "tcgdexId": "me05-022",
@@ -1487,6 +1509,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-23/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-23/medium",
       "large": "https://images.scrydex.com/pokemon/me5-23/large"
     },
     "tcgdexId": "me05-023",
@@ -1558,6 +1581,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-24/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-24/medium",
       "large": "https://images.scrydex.com/pokemon/me5-24/large"
     },
     "tcgdexId": "me05-024",
@@ -1628,6 +1652,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-25/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-25/medium",
       "large": "https://images.scrydex.com/pokemon/me5-25/large"
     },
     "tcgdexId": "me05-025",
@@ -1698,6 +1723,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-26/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-26/medium",
       "large": "https://images.scrydex.com/pokemon/me5-26/large"
     },
     "tcgdexId": "me05-026",
@@ -1771,6 +1797,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-27/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-27/medium",
       "large": "https://images.scrydex.com/pokemon/me5-27/large"
     },
     "tcgdexId": "me05-027",
@@ -1837,6 +1864,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-28/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-28/medium",
       "large": "https://images.scrydex.com/pokemon/me5-28/large"
     },
     "tcgdexId": "me05-028",
@@ -1912,6 +1940,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-29/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-29/medium",
       "large": "https://images.scrydex.com/pokemon/me5-29/large"
     },
     "tcgdexId": "me05-029",
@@ -1990,6 +2019,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-30/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-30/medium",
       "large": "https://images.scrydex.com/pokemon/me5-30/large"
     },
     "tcgdexId": "me05-030",
@@ -2063,6 +2093,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-31/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-31/medium",
       "large": "https://images.scrydex.com/pokemon/me5-31/large"
     },
     "tcgdexId": "me05-031",
@@ -2137,6 +2168,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-32/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-32/medium",
       "large": "https://images.scrydex.com/pokemon/me5-32/large"
     },
     "tcgdexId": "me05-032",
@@ -2208,6 +2240,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-33/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-33/medium",
       "large": "https://images.scrydex.com/pokemon/me5-33/large"
     },
     "tcgdexId": "me05-033",
@@ -2280,6 +2313,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-34/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-34/medium",
       "large": "https://images.scrydex.com/pokemon/me5-34/large"
     },
     "tcgdexId": "me05-034",
@@ -2344,6 +2378,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-35/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-35/medium",
       "large": "https://images.scrydex.com/pokemon/me5-35/large"
     },
     "tcgdexId": "me05-035",
@@ -2408,6 +2443,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-36/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-36/medium",
       "large": "https://images.scrydex.com/pokemon/me5-36/large"
     },
     "tcgdexId": "me05-036",
@@ -2473,6 +2509,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-37/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-37/medium",
       "large": "https://images.scrydex.com/pokemon/me5-37/large"
     },
     "tcgdexId": "me05-037",
@@ -2551,6 +2588,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-38/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-38/medium",
       "large": "https://images.scrydex.com/pokemon/me5-38/large"
     },
     "tcgdexId": "me05-038",
@@ -2617,6 +2655,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-39/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-39/medium",
       "large": "https://images.scrydex.com/pokemon/me5-39/large"
     },
     "tcgdexId": "me05-039",
@@ -2681,6 +2720,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-40/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-40/medium",
       "large": "https://images.scrydex.com/pokemon/me5-40/large"
     },
     "tcgdexId": "me05-040",
@@ -2755,6 +2795,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-41/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-41/medium",
       "large": "https://images.scrydex.com/pokemon/me5-41/large"
     },
     "tcgdexId": "me05-041",
@@ -2808,6 +2849,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-42/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-42/medium",
       "large": "https://images.scrydex.com/pokemon/me5-42/large"
     },
     "tcgdexId": "me05-042",
@@ -2869,6 +2911,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-43/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-43/medium",
       "large": "https://images.scrydex.com/pokemon/me5-43/large"
     },
     "tcgdexId": "me05-043",
@@ -2930,6 +2973,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-44/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-44/medium",
       "large": "https://images.scrydex.com/pokemon/me5-44/large"
     },
     "tcgdexId": "me05-044",
@@ -3001,6 +3045,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-45/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-45/medium",
       "large": "https://images.scrydex.com/pokemon/me5-45/large"
     },
     "tcgdexId": "me05-045",
@@ -3069,6 +3114,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-46/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-46/medium",
       "large": "https://images.scrydex.com/pokemon/me5-46/large"
     },
     "tcgdexId": "me05-046",
@@ -3137,6 +3183,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-47/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-47/medium",
       "large": "https://images.scrydex.com/pokemon/me5-47/large"
     },
     "tcgdexId": "me05-047",
@@ -3212,6 +3259,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-48/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-48/medium",
       "large": "https://images.scrydex.com/pokemon/me5-48/large"
     },
     "tcgdexId": "me05-048",
@@ -3286,6 +3334,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-49/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-49/medium",
       "large": "https://images.scrydex.com/pokemon/me5-49/large"
     },
     "tcgdexId": "me05-049",
@@ -3363,6 +3412,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-50/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-50/medium",
       "large": "https://images.scrydex.com/pokemon/me5-50/large"
     },
     "tcgdexId": "me05-050",
@@ -3431,6 +3481,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-51/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-51/medium",
       "large": "https://images.scrydex.com/pokemon/me5-51/large"
     },
     "tcgdexId": "me05-051",
@@ -3500,6 +3551,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-52/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-52/medium",
       "large": "https://images.scrydex.com/pokemon/me5-52/large"
     },
     "tcgdexId": "me05-052",
@@ -3568,6 +3620,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-53/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-53/medium",
       "large": "https://images.scrydex.com/pokemon/me5-53/large"
     },
     "tcgdexId": "me05-053",
@@ -3639,6 +3692,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-54/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-54/medium",
       "large": "https://images.scrydex.com/pokemon/me5-54/large"
     },
     "tcgdexId": "me05-054",
@@ -3710,6 +3764,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-55/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-55/medium",
       "large": "https://images.scrydex.com/pokemon/me5-55/large"
     },
     "tcgdexId": "me05-055",
@@ -3780,6 +3835,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-56/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-56/medium",
       "large": "https://images.scrydex.com/pokemon/me5-56/large"
     },
     "tcgdexId": "me05-056",
@@ -3840,6 +3896,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-57/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-57/medium",
       "large": "https://images.scrydex.com/pokemon/me5-57/large"
     },
     "tcgdexId": "me05-057",
@@ -3913,6 +3970,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-58/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-58/medium",
       "large": "https://images.scrydex.com/pokemon/me5-58/large"
     },
     "tcgdexId": "me05-058",
@@ -3971,6 +4029,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-59/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-59/medium",
       "large": "https://images.scrydex.com/pokemon/me5-59/large"
     },
     "tcgdexId": "me05-059",
@@ -4035,6 +4094,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-60/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-60/medium",
       "large": "https://images.scrydex.com/pokemon/me5-60/large"
     },
     "tcgdexId": "me05-060",
@@ -4103,6 +4163,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-61/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-61/medium",
       "large": "https://images.scrydex.com/pokemon/me5-61/large"
     },
     "tcgdexId": "me05-061",
@@ -4180,6 +4241,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-62/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-62/medium",
       "large": "https://images.scrydex.com/pokemon/me5-62/large"
     },
     "tcgdexId": "me05-062",
@@ -4246,6 +4308,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-63/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-63/medium",
       "large": "https://images.scrydex.com/pokemon/me5-63/large"
     },
     "tcgdexId": "me05-063",
@@ -4324,6 +4387,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-64/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-64/medium",
       "large": "https://images.scrydex.com/pokemon/me5-64/large"
     },
     "tcgdexId": "me05-064",
@@ -4408,6 +4472,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-65/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-65/medium",
       "large": "https://images.scrydex.com/pokemon/me5-65/large"
     },
     "tcgdexId": "me05-065",
@@ -4472,6 +4537,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-66/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-66/medium",
       "large": "https://images.scrydex.com/pokemon/me5-66/large"
     },
     "tcgdexId": "me05-066",
@@ -4535,6 +4601,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-67/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-67/medium",
       "large": "https://images.scrydex.com/pokemon/me5-67/large"
     },
     "tcgdexId": "me05-067",
@@ -4608,6 +4675,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-68/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-68/medium",
       "large": "https://images.scrydex.com/pokemon/me5-68/large"
     },
     "tcgdexId": "me05-068",
@@ -4668,6 +4736,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-69/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-69/medium",
       "large": "https://images.scrydex.com/pokemon/me5-69/large"
     },
     "tcgdexId": "me05-069",
@@ -4737,6 +4806,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-70/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-70/medium",
       "large": "https://images.scrydex.com/pokemon/me5-70/large"
     },
     "tcgdexId": "me05-070",
@@ -4813,6 +4883,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-71/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-71/medium",
       "large": "https://images.scrydex.com/pokemon/me5-71/large"
     },
     "tcgdexId": "me05-071",
@@ -4853,6 +4924,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-72/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-72/medium",
       "large": "https://images.scrydex.com/pokemon/me5-72/large"
     },
     "tcgdexId": "me05-072",
@@ -4893,6 +4965,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-73/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-73/medium",
       "large": "https://images.scrydex.com/pokemon/me5-73/large"
     },
     "tcgdexId": "me05-073",
@@ -4925,6 +4998,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-74/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-74/medium",
       "large": "https://images.scrydex.com/pokemon/me5-74/large"
     },
     "tcgdexId": "me05-074",
@@ -4957,6 +5031,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-75/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-75/medium",
       "large": "https://images.scrydex.com/pokemon/me5-75/large"
     },
     "tcgdexId": "me05-075",
@@ -4989,6 +5064,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-76/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-76/medium",
       "large": "https://images.scrydex.com/pokemon/me5-76/large"
     },
     "tcgdexId": "me05-076",
@@ -5021,6 +5097,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-77/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-77/medium",
       "large": "https://images.scrydex.com/pokemon/me5-77/large"
     },
     "tcgdexId": "me05-077",
@@ -5053,6 +5130,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-78/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-78/medium",
       "large": "https://images.scrydex.com/pokemon/me5-78/large"
     },
     "tcgdexId": "me05-078",
@@ -5085,6 +5163,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-79/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-79/medium",
       "large": "https://images.scrydex.com/pokemon/me5-79/large"
     },
     "tcgdexId": "me05-079",
@@ -5117,6 +5196,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-80/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-80/medium",
       "large": "https://images.scrydex.com/pokemon/me5-80/large"
     },
     "tcgdexId": "me05-080",
@@ -5149,6 +5229,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-81/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-81/medium",
       "large": "https://images.scrydex.com/pokemon/me5-81/large"
     },
     "tcgdexId": "me05-081",
@@ -5181,6 +5262,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-82/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-82/medium",
       "large": "https://images.scrydex.com/pokemon/me5-82/large"
     },
     "tcgdexId": "me05-082",
@@ -5212,6 +5294,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-83/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-83/medium",
       "large": "https://images.scrydex.com/pokemon/me5-83/large"
     },
     "tcgdexId": "me05-083",
@@ -5243,6 +5326,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-84/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-84/medium",
       "large": "https://images.scrydex.com/pokemon/me5-84/large"
     },
     "tcgdexId": "me05-084",
@@ -5301,6 +5385,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-85/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-85/medium",
       "large": "https://images.scrydex.com/pokemon/me5-85/large"
     },
     "tcgdexId": "me05-085",
@@ -5361,6 +5446,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-86/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-86/medium",
       "large": "https://images.scrydex.com/pokemon/me5-86/large"
     },
     "tcgdexId": "me05-086",
@@ -5420,6 +5506,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-87/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-87/medium",
       "large": "https://images.scrydex.com/pokemon/me5-87/large"
     },
     "tcgdexId": "me05-087",
@@ -5488,6 +5575,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-88/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-88/medium",
       "large": "https://images.scrydex.com/pokemon/me5-88/large"
     },
     "tcgdexId": "me05-088",
@@ -5559,6 +5647,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-89/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-89/medium",
       "large": "https://images.scrydex.com/pokemon/me5-89/large"
     },
     "tcgdexId": "me05-089",
@@ -5637,6 +5726,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-90/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-90/medium",
       "large": "https://images.scrydex.com/pokemon/me5-90/large"
     },
     "tcgdexId": "me05-090",
@@ -5703,6 +5793,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-91/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-91/medium",
       "large": "https://images.scrydex.com/pokemon/me5-91/large"
     },
     "tcgdexId": "me05-091",
@@ -5774,6 +5865,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-92/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-92/medium",
       "large": "https://images.scrydex.com/pokemon/me5-92/large"
     },
     "tcgdexId": "me05-092",
@@ -5851,6 +5943,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-93/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-93/medium",
       "large": "https://images.scrydex.com/pokemon/me5-93/large"
     },
     "tcgdexId": "me05-093",
@@ -5924,6 +6017,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-94/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-94/medium",
       "large": "https://images.scrydex.com/pokemon/me5-94/large"
     },
     "tcgdexId": "me05-094",
@@ -5993,6 +6087,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-95/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-95/medium",
       "large": "https://images.scrydex.com/pokemon/me5-95/large"
     },
     "tcgdexId": "me05-095",
@@ -6065,6 +6160,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-96/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-96/medium",
       "large": "https://images.scrydex.com/pokemon/me5-96/large"
     },
     "tcgdexId": "me05-096",
@@ -6145,6 +6241,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-97/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-97/medium",
       "large": "https://images.scrydex.com/pokemon/me5-97/large"
     },
     "tcgdexId": "me05-097",
@@ -6218,6 +6315,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-98/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-98/medium",
       "large": "https://images.scrydex.com/pokemon/me5-98/large"
     },
     "tcgdexId": "me05-098",
@@ -6296,6 +6394,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-99/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-99/medium",
       "large": "https://images.scrydex.com/pokemon/me5-99/large"
     },
     "tcgdexId": "me05-099",
@@ -6367,6 +6466,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-100/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-100/medium",
       "large": "https://images.scrydex.com/pokemon/me5-100/large"
     },
     "tcgdexId": "me05-100",
@@ -6442,6 +6542,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-101/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-101/medium",
       "large": "https://images.scrydex.com/pokemon/me5-101/large"
     },
     "tcgdexId": "me05-101",
@@ -6513,6 +6614,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-102/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-102/medium",
       "large": "https://images.scrydex.com/pokemon/me5-102/large"
     },
     "tcgdexId": "me05-102",
@@ -6597,6 +6699,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-103/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-103/medium",
       "large": "https://images.scrydex.com/pokemon/me5-103/large"
     },
     "tcgdexId": "me05-103",
@@ -6629,6 +6732,7 @@
     "regulationMark": "I",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-104/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-104/medium",
       "large": "https://images.scrydex.com/pokemon/me5-104/large"
     },
     "tcgdexId": "me05-104",
@@ -6661,6 +6765,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-105/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-105/medium",
       "large": "https://images.scrydex.com/pokemon/me5-105/large"
     },
     "tcgdexId": "me05-105",
@@ -6692,6 +6797,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-106/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-106/medium",
       "large": "https://images.scrydex.com/pokemon/me5-106/large"
     },
     "tcgdexId": "me05-106",
@@ -6723,6 +6829,7 @@
     "regulationMark": "I",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-107/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-107/medium",
       "large": "https://images.scrydex.com/pokemon/me5-107/large"
     },
     "tcgdexId": "me05-107",
@@ -6755,6 +6862,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-108/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-108/medium",
       "large": "https://images.scrydex.com/pokemon/me5-108/large"
     },
     "tcgdexId": "me05-108",
@@ -6787,6 +6895,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-109/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-109/medium",
       "large": "https://images.scrydex.com/pokemon/me5-109/large"
     },
     "tcgdexId": "me05-109",
@@ -6819,6 +6928,7 @@
     "regulationMark": "I",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-110/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-110/medium",
       "large": "https://images.scrydex.com/pokemon/me5-110/large"
     },
     "tcgdexId": "me05-110",
@@ -6851,6 +6961,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-111/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-111/medium",
       "large": "https://images.scrydex.com/pokemon/me5-111/large"
     },
     "tcgdexId": "me05-111",
@@ -6883,6 +6994,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-112/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-112/medium",
       "large": "https://images.scrydex.com/pokemon/me5-112/large"
     },
     "tcgdexId": "me05-112",
@@ -6915,6 +7027,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-113/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-113/medium",
       "large": "https://images.scrydex.com/pokemon/me5-113/large"
     },
     "tcgdexId": "me05-113",
@@ -6988,6 +7101,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-114/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-114/medium",
       "large": "https://images.scrydex.com/pokemon/me5-114/large"
     },
     "tcgdexId": "me05-114",
@@ -7061,6 +7175,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-115/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-115/medium",
       "large": "https://images.scrydex.com/pokemon/me5-115/large"
     },
     "tcgdexId": "me05-115",
@@ -7136,6 +7251,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-116/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-116/medium",
       "large": "https://images.scrydex.com/pokemon/me5-116/large"
     },
     "tcgdexId": "me05-116",
@@ -7207,6 +7323,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-117/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-117/medium",
       "large": "https://images.scrydex.com/pokemon/me5-117/large"
     },
     "tcgdexId": "me05-117",
@@ -7239,6 +7356,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-118/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-118/medium",
       "large": "https://images.scrydex.com/pokemon/me5-118/large"
     },
     "tcgdexId": "me05-118",
@@ -7271,6 +7389,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-119/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-119/medium",
       "large": "https://images.scrydex.com/pokemon/me5-119/large"
     },
     "tcgdexId": "me05-119",
@@ -7346,6 +7465,7 @@
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me5-120/small",
+      "medium": "https://images.scrydex.com/pokemon/me5-120/medium",
       "large": "https://images.scrydex.com/pokemon/me5-120/large"
     },
     "tcgdexId": "me05-120",

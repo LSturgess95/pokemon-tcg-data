@@ -56,8 +56,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/1.png",
-      "large": "https://images.pokemontcg.io/mcd22/1_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-1/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-1/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-1/large"
     },
     "tcgdexId": "2022swsh-1",
     "variants": {
@@ -124,8 +125,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/2.png",
-      "large": "https://images.pokemontcg.io/mcd22/2_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-2/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-2/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-2/large"
     },
     "tcgdexId": "2022swsh-2",
     "variants": {
@@ -183,8 +185,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/3.png",
-      "large": "https://images.pokemontcg.io/mcd22/3_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-3/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-3/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-3/large"
     },
     "tcgdexId": "2022swsh-3",
     "variants": {
@@ -254,8 +257,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/4.png",
-      "large": "https://images.pokemontcg.io/mcd22/4_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-4/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-4/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-4/large"
     },
     "tcgdexId": "2022swsh-4",
     "variants": {
@@ -311,8 +315,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/5.png",
-      "large": "https://images.pokemontcg.io/mcd22/5_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-5/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-5/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-5/large"
     },
     "tcgdexId": "2022swsh-5",
     "variants": {
@@ -377,8 +382,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/6.png",
-      "large": "https://images.pokemontcg.io/mcd22/6_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-6/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-6/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-6/large"
     },
     "tcgdexId": "2022swsh-6",
     "variants": {
@@ -447,8 +453,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/7.png",
-      "large": "https://images.pokemontcg.io/mcd22/7_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-7/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-7/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-7/large"
     },
     "tcgdexId": "2022swsh-7",
     "variants": {
@@ -506,8 +513,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/8.png",
-      "large": "https://images.pokemontcg.io/mcd22/8_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-8/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-8/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-8/large"
     },
     "tcgdexId": "2022swsh-8",
     "variants": {
@@ -568,8 +576,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/9.png",
-      "large": "https://images.pokemontcg.io/mcd22/9_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-9/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-9/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-9/large"
     },
     "tcgdexId": "2022swsh-9",
     "variants": {
@@ -634,8 +643,9 @@
     },
     "regulationMark": "D",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/10.png",
-      "large": "https://images.pokemontcg.io/mcd22/10_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-10/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-10/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-10/large"
     },
     "tcgdexId": "2022swsh-10",
     "variants": {
@@ -689,8 +699,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/11.png",
-      "large": "https://images.pokemontcg.io/mcd22/11_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-11/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-11/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-11/large"
     },
     "tcgdexId": "2022swsh-11",
     "variants": {
@@ -760,8 +771,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/12.png",
-      "large": "https://images.pokemontcg.io/mcd22/12_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-12/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-12/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-12/large"
     },
     "tcgdexId": "2022swsh-12",
     "variants": {
@@ -834,8 +846,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/13.png",
-      "large": "https://images.pokemontcg.io/mcd22/13_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-13/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-13/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-13/large"
     },
     "tcgdexId": "2022swsh-13",
     "variants": {
@@ -895,8 +908,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/14.png",
-      "large": "https://images.pokemontcg.io/mcd22/14_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-14/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-14/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-14/large"
     },
     "tcgdexId": "2022swsh-14",
     "variants": {
@@ -952,8 +966,9 @@
     },
     "regulationMark": "E",
     "images": {
-      "small": "https://images.pokemontcg.io/mcd22/15.png",
-      "large": "https://images.pokemontcg.io/mcd22/15_hires.png"
+      "small": "https://images.scrydex.com/pokemon/mcd22-15/small",
+      "medium": "https://images.scrydex.com/pokemon/mcd22-15/medium",
+      "large": "https://images.scrydex.com/pokemon/mcd22-15/large"
     },
     "tcgdexId": "2022swsh-15",
     "variants": {

@@ -48,6 +48,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-58/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-58/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-58/large"
     },
     "tcgdexId": "30th-c-014",
@@ -118,6 +119,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-4/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-4/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-4/large"
     },
     "tcgdexId": "30th-c-001",
@@ -141,6 +143,7 @@
     "rarity": "Rare Holo",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-18/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-18/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-18/large"
     },
     "tcgdexId": "30th-c-005",
@@ -204,6 +207,7 @@
     "rarity": "Common",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-69/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-69/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-69/large"
     },
     "tcgdexId": "30th-c-015",
@@ -261,6 +265,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-25/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-25/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-25/large"
     },
     "tcgdexId": "30th-c-007",
@@ -324,6 +329,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-106/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-106/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-106/large"
     },
     "tcgdexId": "30th-c-024",
@@ -397,6 +403,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-149/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-149/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-149/large"
     },
     "tcgdexId": "30th-c-029",
@@ -456,6 +463,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-5/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-5/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-5/large"
     },
     "tcgdexId": "30th-c-002",
@@ -538,6 +546,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-19/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-19/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-19/large"
     },
     "tcgdexId": "30th-c-006",
@@ -619,6 +628,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-108/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-108/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-108/large"
     },
     "tcgdexId": "30th-c-025",
@@ -691,6 +701,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-11/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-11/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-11/large"
     },
     "tcgdexId": "30th-c-003",
@@ -757,6 +768,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-106p/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-106p/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-106p/large"
     },
     "tcgdexId": "30th-c-022",
@@ -815,6 +827,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-43/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-43/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-43/large"
     },
     "tcgdexId": "30th-c-010",
@@ -875,6 +888,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-47/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-47/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-47/large"
     },
     "tcgdexId": "30th-c-011",
@@ -944,6 +958,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-94/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-94/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-94/large"
     },
     "tcgdexId": "30th-c-018",
@@ -1016,6 +1031,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-99/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-99/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-99/large"
     }
   },
@@ -1080,6 +1096,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-100/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-100/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-100/large"
     }
   },
@@ -1099,6 +1116,7 @@
     "rarity": "Rare Ultra",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-101/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-101/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-101/large"
     },
     "tcgdexId": "30th-c-021",
@@ -1163,6 +1181,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-85/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-85/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-85/large"
     },
     "tcgdexId": "30th-c-016",
@@ -1227,6 +1246,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-11g/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-11g/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-11g/large"
     },
     "tcgdexId": "30th-c-004",
@@ -1293,6 +1313,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-106m/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-106m/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-106m/large"
     },
     "tcgdexId": "30th-c-023",
@@ -1334,6 +1355,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-41/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-41/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-41/large"
     },
     "tcgdexId": "30th-c-009",
@@ -1415,6 +1437,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-89/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-89/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-89/large"
     },
     "tcgdexId": "30th-c-017",
@@ -1493,6 +1516,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-57/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-57/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-57/large"
     },
     "tcgdexId": "30th-c-013",
@@ -1570,6 +1594,7 @@
     ],
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-33/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-33/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-33/large"
     },
     "tcgdexId": "30th-c-008",
@@ -1642,6 +1667,7 @@
     "regulationMark": "D",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-138/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-138/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-138/large"
     },
     "tcgdexId": "30th-c-028",
@@ -1697,6 +1723,7 @@
     "regulationMark": "D",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-50/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-50/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-50/large"
     },
     "tcgdexId": "30th-c-012",
@@ -1765,6 +1792,7 @@
     "regulationMark": "E",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-114/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-114/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-114/large"
     },
     "tcgdexId": "30th-c-026",
@@ -1831,6 +1859,7 @@
     "regulationMark": "F",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-123/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-123/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-123/large"
     },
     "tcgdexId": "30th-c-027",
@@ -1883,6 +1912,7 @@
     "regulationMark": "G",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55c-203/small",
+      "medium": "https://images.scrydex.com/pokemon/me55c-203/medium",
       "large": "https://images.scrydex.com/pokemon/me55c-203/large"
     },
     "tcgdexId": "30th-c-030",
