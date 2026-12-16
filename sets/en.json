@@ -8,7 +8,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "BS",
+    "scrydexCode": "BS",
     "releaseDate": "1999/01/09",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -25,7 +25,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "JU",
+    "scrydexCode": "JU",
     "releaseDate": "1999/06/16",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -42,7 +42,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "PR",
+    "scrydexCode": "PR",
     "releaseDate": "1999/07/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -59,7 +59,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "FO",
+    "scrydexCode": "FO",
     "releaseDate": "1999/10/10",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -76,7 +76,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "B2",
+    "scrydexCode": "B2",
     "releaseDate": "2000/02/24",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -93,7 +93,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "TR",
+    "scrydexCode": "TR",
     "releaseDate": "2000/04/24",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -110,7 +110,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "G1",
+    "scrydexCode": "G1",
     "releaseDate": "2000/08/14",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -127,7 +127,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "G2",
+    "scrydexCode": "G2",
     "releaseDate": "2000/10/16",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -144,7 +144,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "N1",
+    "scrydexCode": "N1",
     "releaseDate": "2000/12/16",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -161,7 +161,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "N2",
+    "scrydexCode": "N2",
     "releaseDate": "2001/06/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -194,7 +194,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "N3",
+    "scrydexCode": "N3",
     "releaseDate": "2001/09/21",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -211,7 +211,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "N4",
+    "scrydexCode": "N4",
     "releaseDate": "2002/02/28",
     "updatedAt": "2020/09/25 10:09:00",
     "images": {
@@ -228,7 +228,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "LC",
+    "scrydexCode": "LC",
     "releaseDate": "2002/05/24",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -245,7 +245,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "EX",
+    "scrydexCode": "EX",
     "releaseDate": "2002/09/15",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -262,7 +262,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "BP",
+    "scrydexCode": "BP",
     "releaseDate": "2002/12/01",
     "updatedAt": "2021/10/16 09:52:00",
     "images": {
@@ -279,7 +279,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "AQ",
+    "scrydexCode": "AQ",
     "releaseDate": "2003/01/15",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -296,7 +296,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "SK",
+    "scrydexCode": "SK",
     "releaseDate": "2003/05/12",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -313,7 +313,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "RS",
+    "scrydexCode": "RS",
     "releaseDate": "2003/07/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -330,7 +330,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "SS",
+    "scrydexCode": "SS",
     "releaseDate": "2003/09/18",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -347,7 +347,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "DR",
+    "scrydexCode": "DR",
     "releaseDate": "2003/11/24",
     "updatedAt": "2023/02/16 05:47:00",
     "images": {
@@ -364,7 +364,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "PR-NP",
+    "scrydexCode": "PR-NP",
     "releaseDate": "2003/10/01",
     "updatedAt": "2020/05/01 16:06:00",
     "images": {
@@ -381,7 +381,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "MA",
+    "scrydexCode": "MA",
     "releaseDate": "2004/03/01",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -430,7 +430,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "HL",
+    "scrydexCode": "HL",
     "releaseDate": "2004/06/01",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -447,7 +447,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "RG",
+    "scrydexCode": "RG",
     "releaseDate": "2004/09/01",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -480,7 +480,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "TRR",
+    "scrydexCode": "TRR",
     "releaseDate": "2004/11/01",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -497,7 +497,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "DX",
+    "scrydexCode": "DX",
     "releaseDate": "2005/02/01",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -514,7 +514,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "EM",
+    "scrydexCode": "EM",
     "releaseDate": "2005/05/01",
     "updatedAt": "2020/02/08 09:00:00",
     "images": {
@@ -531,7 +531,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "UF",
+    "scrydexCode": "UF",
     "releaseDate": "2005/08/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -564,7 +564,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "DS",
+    "scrydexCode": "DS",
     "releaseDate": "2005/10/31",
     "updatedAt": "2020/05/01 16:06:00",
     "images": {
@@ -581,7 +581,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "LM",
+    "scrydexCode": "LM",
     "releaseDate": "2006/02/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -646,7 +646,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "HP",
+    "scrydexCode": "HP",
     "releaseDate": "2006/05/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -663,7 +663,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "CG",
+    "scrydexCode": "CG",
     "releaseDate": "2006/08/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -696,7 +696,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "DF",
+    "scrydexCode": "DF",
     "releaseDate": "2006/11/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -729,7 +729,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "PK",
+    "scrydexCode": "PK",
     "releaseDate": "2007/02/02",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -746,7 +746,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "DP",
+    "scrydexCode": "DP",
     "releaseDate": "2007/05/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -763,7 +763,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "PR-DPP",
+    "scrydexCode": "PR-DPP",
     "releaseDate": "2007/05/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -780,7 +780,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "MT",
+    "scrydexCode": "MT",
     "releaseDate": "2007/08/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -813,7 +813,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "SW",
+    "scrydexCode": "SW",
     "releaseDate": "2007/11/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -830,7 +830,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "GE",
+    "scrydexCode": "GE",
     "releaseDate": "2008/02/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -863,7 +863,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "MD",
+    "scrydexCode": "MD",
     "releaseDate": "2008/05/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -880,7 +880,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "LA",
+    "scrydexCode": "LA",
     "releaseDate": "2008/08/01",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -913,7 +913,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "SF",
+    "scrydexCode": "SF",
     "releaseDate": "2008/11/01",
     "updatedAt": "2020/05/01 16:06:00",
     "images": {
@@ -930,7 +930,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "PL",
+    "scrydexCode": "PL",
     "releaseDate": "2009/02/11",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -963,7 +963,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "RR",
+    "scrydexCode": "RR",
     "releaseDate": "2009/05/16",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -980,7 +980,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "SV",
+    "scrydexCode": "SV",
     "releaseDate": "2009/08/19",
     "updatedAt": "2018/03/07 22:40:00",
     "images": {
@@ -997,7 +997,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "AR",
+    "scrydexCode": "AR",
     "releaseDate": "2009/11/04",
     "updatedAt": "2021/07/15 11:30:00",
     "images": {
@@ -1030,7 +1030,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "HS",
+    "scrydexCode": "HS",
     "releaseDate": "2010/02/10",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1047,7 +1047,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "PR-HS",
+    "scrydexCode": "PR-HS",
     "releaseDate": "2010/02/10",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -1064,7 +1064,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "UL",
+    "scrydexCode": "UL",
     "releaseDate": "2010/05/12",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1081,7 +1081,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "UD",
+    "scrydexCode": "UD",
     "releaseDate": "2010/08/18",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1098,7 +1098,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "TM",
+    "scrydexCode": "TM",
     "releaseDate": "2010/11/03",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1115,7 +1115,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "CL",
+    "scrydexCode": "CL",
     "releaseDate": "2011/02/09",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1133,7 +1133,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PR-BLW",
+    "scrydexCode": "PR-BLW",
     "releaseDate": "2011/03/01",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1151,7 +1151,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BLW",
+    "scrydexCode": "BLW",
     "releaseDate": "2011/04/25",
     "updatedAt": "2018/11/29 19:56:00",
     "images": {
@@ -1186,7 +1186,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "EPO",
+    "scrydexCode": "EPO",
     "releaseDate": "2011/08/31",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1204,7 +1204,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "NVI",
+    "scrydexCode": "NVI",
     "releaseDate": "2011/11/16",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1222,7 +1222,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "NXD",
+    "scrydexCode": "NXD",
     "releaseDate": "2012/02/08",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -1240,7 +1240,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DEX",
+    "scrydexCode": "DEX",
     "releaseDate": "2012/05/09",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1275,7 +1275,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DRX",
+    "scrydexCode": "DRX",
     "releaseDate": "2012/08/15",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1293,7 +1293,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DRV",
+    "scrydexCode": "DRV",
     "releaseDate": "2012/10/05",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -1311,7 +1311,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BCR",
+    "scrydexCode": "BCR",
     "releaseDate": "2012/11/07",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1329,7 +1329,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PLS",
+    "scrydexCode": "PLS",
     "releaseDate": "2013/02/06",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1347,7 +1347,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PLF",
+    "scrydexCode": "PLF",
     "releaseDate": "2013/05/08",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1365,7 +1365,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PLB",
+    "scrydexCode": "PLB",
     "releaseDate": "2013/08/14",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1383,7 +1383,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PR-XY",
+    "scrydexCode": "PR-XY",
     "releaseDate": "2013/10/12",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1401,7 +1401,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "LTR",
+    "scrydexCode": "LTR",
     "releaseDate": "2013/11/06",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1419,7 +1419,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "KSS",
+    "scrydexCode": "KSS",
     "releaseDate": "2013/11/08",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1437,7 +1437,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "XY",
+    "scrydexCode": "XY",
     "releaseDate": "2014/02/05",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1455,7 +1455,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "FLF",
+    "scrydexCode": "FLF",
     "releaseDate": "2014/05/07",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1490,7 +1490,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "FFI",
+    "scrydexCode": "FFI",
     "releaseDate": "2014/08/13",
     "updatedAt": "2018/03/04 10:35:00",
     "images": {
@@ -1508,7 +1508,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PHF",
+    "scrydexCode": "PHF",
     "releaseDate": "2014/11/05",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1526,7 +1526,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PRC",
+    "scrydexCode": "PRC",
     "releaseDate": "2015/02/04",
     "updatedAt": "2020/05/01 16:06:00",
     "images": {
@@ -1544,7 +1544,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DCR",
+    "scrydexCode": "DCR",
     "releaseDate": "2015/03/25",
     "updatedAt": "2019/01/28 16:44:00",
     "images": {
@@ -1562,7 +1562,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "ROS",
+    "scrydexCode": "ROS",
     "releaseDate": "2015/05/06",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1580,7 +1580,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "AOR",
+    "scrydexCode": "AOR",
     "releaseDate": "2015/08/12",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1598,7 +1598,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BKT",
+    "scrydexCode": "BKT",
     "releaseDate": "2015/11/04",
     "updatedAt": "2019/04/10 19:59:00",
     "images": {
@@ -1633,7 +1633,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BKP",
+    "scrydexCode": "BKP",
     "releaseDate": "2016/02/03",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1651,7 +1651,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "GEN",
+    "scrydexCode": "GEN",
     "releaseDate": "2016/02/22",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1669,7 +1669,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "FCO",
+    "scrydexCode": "FCO",
     "releaseDate": "2016/05/02",
     "updatedAt": "2018/09/03 11:49:00",
     "images": {
@@ -1687,7 +1687,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "STS",
+    "scrydexCode": "STS",
     "releaseDate": "2016/08/03",
     "updatedAt": "2019/04/10 19:59:00",
     "images": {
@@ -1722,7 +1722,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "EVO",
+    "scrydexCode": "EVO",
     "releaseDate": "2016/11/02",
     "updatedAt": "2020/09/25 10:09:00",
     "images": {
@@ -1740,7 +1740,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SUM",
+    "scrydexCode": "SUM",
     "releaseDate": "2017/02/03",
     "updatedAt": "2019/04/10 19:59:00",
     "images": {
@@ -1758,7 +1758,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PR-SM",
+    "scrydexCode": "PR-SM",
     "releaseDate": "2017/02/03",
     "updatedAt": "2020/05/01 16:06:00",
     "images": {
@@ -1776,7 +1776,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "GRI",
+    "scrydexCode": "GRI",
     "releaseDate": "2017/05/05",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -1794,7 +1794,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BUS",
+    "scrydexCode": "BUS",
     "releaseDate": "2017/08/05",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -1812,7 +1812,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SLG",
+    "scrydexCode": "SLG",
     "releaseDate": "2017/10/06",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -1830,7 +1830,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CIN",
+    "scrydexCode": "CIN",
     "releaseDate": "2017/11/03",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -1865,7 +1865,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "UPR",
+    "scrydexCode": "UPR",
     "releaseDate": "2018/02/02",
     "updatedAt": "2019/02/19 23:25:00",
     "images": {
@@ -1883,7 +1883,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "FLI",
+    "scrydexCode": "FLI",
     "releaseDate": "2018/05/04",
     "updatedAt": "2019/02/19 23:25:00",
     "images": {
@@ -1901,7 +1901,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CES",
+    "scrydexCode": "CES",
     "releaseDate": "2018/08/03",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -1919,7 +1919,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DRM",
+    "scrydexCode": "DRM",
     "releaseDate": "2018/09/07",
     "updatedAt": "2018/10/01 21:54:00",
     "images": {
@@ -1954,7 +1954,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "LOT",
+    "scrydexCode": "LOT",
     "releaseDate": "2018/11/02",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -1972,7 +1972,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "TEU",
+    "scrydexCode": "TEU",
     "releaseDate": "2019/02/01",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -1990,7 +1990,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DET",
+    "scrydexCode": "DET",
     "releaseDate": "2019/04/05",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -2008,7 +2008,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "UNB",
+    "scrydexCode": "UNB",
     "releaseDate": "2019/05/03",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -2026,7 +2026,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "UNM",
+    "scrydexCode": "UNM",
     "releaseDate": "2019/08/02",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -2044,7 +2044,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "HIF",
+    "scrydexCode": "HIF",
     "releaseDate": "2019/08/23",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -2062,7 +2062,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "HIF",
+    "scrydexCode": "HIF",
     "releaseDate": "2019/08/23",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -2097,7 +2097,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CEC",
+    "scrydexCode": "CEC",
     "releaseDate": "2019/11/01",
     "updatedAt": "2021/09/01 05:37:00",
     "images": {
@@ -2116,7 +2116,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PR-SW",
+    "scrydexCode": "PR-SW",
     "releaseDate": "2019/11/15",
     "updatedAt": "2022/07/23 20:15:00",
     "images": {
@@ -2134,7 +2134,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SSH",
+    "scrydexCode": "SSH",
     "releaseDate": "2020/02/07",
     "updatedAt": "2020/08/14 09:35:00",
     "images": {
@@ -2152,7 +2152,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "RCL",
+    "scrydexCode": "RCL",
     "releaseDate": "2020/05/01",
     "updatedAt": "2020/09/25 10:09:00",
     "images": {
@@ -2170,7 +2170,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DAA",
+    "scrydexCode": "DAA",
     "releaseDate": "2020/08/14",
     "updatedAt": "2020/10/25 13:45:00",
     "images": {
@@ -2188,7 +2188,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "FUT20",
+    "scrydexCode": "FUT20",
     "releaseDate": "2020/09/11",
     "updatedAt": "2022/10/10 15:12:00",
     "images": {
@@ -2206,7 +2206,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CPA",
+    "scrydexCode": "CPA",
     "releaseDate": "2020/09/25",
     "updatedAt": "2020/10/25 13:45:00",
     "images": {
@@ -2224,7 +2224,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "VIV",
+    "scrydexCode": "VIV",
     "releaseDate": "2020/11/13",
     "updatedAt": "2020/11/13 16:20:00",
     "images": {
@@ -2242,7 +2242,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SHF",
+    "scrydexCode": "SHF",
     "releaseDate": "2021/02/19",
     "updatedAt": "2021/02/24 16:17:00",
     "images": {
@@ -2260,7 +2260,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SHF",
+    "scrydexCode": "SHF",
     "releaseDate": "2021/02/19",
     "updatedAt": "2021/02/24 16:17:00",
     "images": {
@@ -2278,7 +2278,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BST",
+    "scrydexCode": "BST",
     "releaseDate": "2021/03/19",
     "updatedAt": "2021/03/19 15:12:00",
     "images": {
@@ -2296,7 +2296,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CRE",
+    "scrydexCode": "CRE",
     "releaseDate": "2021/06/18",
     "updatedAt": "2021/06/18 12:12:00",
     "images": {
@@ -2314,7 +2314,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "EVS",
+    "scrydexCode": "EVS",
     "releaseDate": "2021/08/27",
     "updatedAt": "2021/08/27 10:17:00",
     "images": {
@@ -2349,7 +2349,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CEL",
+    "scrydexCode": "CEL",
     "releaseDate": "2021/10/08",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -2366,7 +2366,7 @@
     "legalities": {
       "unlimited": "Legal"
     },
-    "ptcgoCode": "CEL",
+    "scrydexCode": "CEL",
     "releaseDate": "2021/10/08",
     "updatedAt": "2022/10/11 21:39:00",
     "images": {
@@ -2384,7 +2384,7 @@
       "unlimited": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "FST",
+    "scrydexCode": "FST",
     "releaseDate": "2021/11/12",
     "updatedAt": "2021/11/12 07:32:00",
     "images": {
@@ -2403,7 +2403,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BRS",
+    "scrydexCode": "BRS",
     "releaseDate": "2022/02/25",
     "updatedAt": "2022/02/23 09:45:00",
     "images": {
@@ -2422,7 +2422,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BRS",
+    "scrydexCode": "BRS",
     "releaseDate": "2022/02/25",
     "updatedAt": "2022/02/23 09:45:00",
     "images": {
@@ -2441,7 +2441,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "ASR",
+    "scrydexCode": "ASR",
     "releaseDate": "2022/05/27",
     "updatedAt": "2022/05/27 09:45:00",
     "images": {
@@ -2460,7 +2460,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "ASR",
+    "scrydexCode": "ASR",
     "releaseDate": "2022/05/27",
     "updatedAt": "2022/05/27 09:45:00",
     "images": {
@@ -2479,7 +2479,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PGO",
+    "scrydexCode": "PGO",
     "releaseDate": "2022/07/01",
     "updatedAt": "2022/07/06 17:07:00",
     "images": {
@@ -2516,7 +2516,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "LOR",
+    "scrydexCode": "LOR",
     "releaseDate": "2022/09/09",
     "updatedAt": "2022/09/09 13:45:00",
     "images": {
@@ -2535,7 +2535,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "LOR",
+    "scrydexCode": "LOR",
     "releaseDate": "2022/09/09",
     "updatedAt": "2022/09/09 13:45:00",
     "images": {
@@ -2554,7 +2554,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SIT",
+    "scrydexCode": "SIT",
     "releaseDate": "2022/11/11",
     "updatedAt": "2022/09/09 11:45:00",
     "images": {
@@ -2573,7 +2573,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SIT",
+    "scrydexCode": "SIT",
     "releaseDate": "2022/11/11",
     "updatedAt": "2022/11/11 11:45:00",
     "images": {
@@ -2592,7 +2592,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CRZ",
+    "scrydexCode": "CRZ",
     "releaseDate": "2023/01/20",
     "updatedAt": "2023/01/19 15:45:00",
     "images": {
@@ -2611,7 +2611,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CRZ",
+    "scrydexCode": "CRZ",
     "releaseDate": "2023/01/20",
     "updatedAt": "2023/01/19 15:45:00",
     "images": {
@@ -2630,7 +2630,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PR-SV",
+    "scrydexCode": "PR-SV",
     "releaseDate": "2023/01/01",
     "updatedAt": "2024/11/07 22:00:00",
     "images": {
@@ -2649,7 +2649,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SVE",
+    "scrydexCode": "SVE",
     "releaseDate": "2023/03/31",
     "updatedAt": "2023/07/20 15:45:00",
     "images": {
@@ -2668,7 +2668,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SVI",
+    "scrydexCode": "SVI",
     "releaseDate": "2023/03/31",
     "updatedAt": "2023/03/31 15:45:00",
     "images": {
@@ -2687,7 +2687,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PAL",
+    "scrydexCode": "PAL",
     "releaseDate": "2023/06/09",
     "updatedAt": "2023/06/09 15:00:00",
     "images": {
@@ -2706,7 +2706,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "OBF",
+    "scrydexCode": "OBF",
     "releaseDate": "2023/08/11",
     "updatedAt": "2023/08/11 15:00:00",
     "images": {
@@ -2725,7 +2725,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "MEW",
+    "scrydexCode": "MEW",
     "releaseDate": "2023/09/22",
     "updatedAt": "2023/09/22 15:00:00",
     "images": {
@@ -2744,7 +2744,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PAR",
+    "scrydexCode": "PAR",
     "releaseDate": "2023/11/03",
     "updatedAt": "2023/11/03 15:00:00",
     "images": {
@@ -2763,7 +2763,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PAF",
+    "scrydexCode": "PAF",
     "releaseDate": "2024/01/26",
     "updatedAt": "2024/01/25 15:00:00",
     "images": {
@@ -2782,7 +2782,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "TEF",
+    "scrydexCode": "TEF",
     "releaseDate": "2024/03/22",
     "updatedAt": "2024/03/22 15:00:00",
     "images": {
@@ -2801,7 +2801,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "TWM",
+    "scrydexCode": "TWM",
     "releaseDate": "2024/05/24",
     "updatedAt": "2024/05/24 15:00:00",
     "images": {
@@ -2820,7 +2820,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SFA",
+    "scrydexCode": "SFA",
     "releaseDate": "2024/08/02",
     "updatedAt": "2024/08/02 15:00:00",
     "images": {
@@ -2839,7 +2839,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SCR",
+    "scrydexCode": "SCR",
     "releaseDate": "2024/09/13",
     "updatedAt": "2024/08/02 15:00:00",
     "images": {
@@ -2858,7 +2858,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "SSP",
+    "scrydexCode": "SSP",
     "releaseDate": "2024/11/08",
     "updatedAt": "2024/11/07 22:00:00",
     "images": {
@@ -2877,7 +2877,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PRE",
+    "scrydexCode": "PRE",
     "releaseDate": "2025/01/17",
     "updatedAt": "2025/01/16 22:00:00",
     "images": {
@@ -2896,7 +2896,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "JTG",
+    "scrydexCode": "JTG",
     "releaseDate": "2025/03/28",
     "updatedAt": "2025/03/27 16:00:00",
     "images": {
@@ -2915,7 +2915,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DRI",
+    "scrydexCode": "DRI",
     "releaseDate": "2025/05/30",
     "updatedAt": "2025/05/29 22:00:00",
     "images": {
@@ -2934,7 +2934,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "BLK",
+    "scrydexCode": "BLK",
     "releaseDate": "2025/07/18",
     "updatedAt": "2025/07/17 15:00:00",
     "images": {
@@ -2953,7 +2953,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "WHT",
+    "scrydexCode": "WHT",
     "releaseDate": "2025/07/18",
     "updatedAt": "2025/07/17 15:00:00",
     "images": {
@@ -2972,7 +2972,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "MEG",
+    "scrydexCode": "MEG",
     "releaseDate": "2025/09/26",
     "updatedAt": "2025/09/25 15:00:00",
     "images": {
@@ -2991,7 +2991,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PFL",
+    "scrydexCode": "PFL",
     "releaseDate": "2025/11/14",
     "updatedAt": "2025/09/25 15:00:00",
     "images": {
@@ -3010,7 +3010,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "ASC",
+    "scrydexCode": "ASC",
     "releaseDate": "2026/01/30",
     "updatedAt": "2026/01/30 15:00:00",
     "images": {
@@ -3029,7 +3029,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "POR",
+    "scrydexCode": "POR",
     "releaseDate": "2026/03/27",
     "updatedAt": "2026/03/26 15:00:00",
     "images": {
@@ -3048,7 +3048,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "CRI",
+    "scrydexCode": "CRI",
     "releaseDate": "2026/05/22",
     "updatedAt": "2026/05/21 15:00:00",
     "images": {
@@ -3067,7 +3067,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "PBL",
+    "scrydexCode": "PBL",
     "releaseDate": "2026/07/17",
     "updatedAt": "2026/07/16 15:00:00",
     "images": {
@@ -3086,7 +3086,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "30C",
+    "scrydexCode": "30C",
     "releaseDate": "2026/09/16",
     "updatedAt": "2026/09/14 15:00:00",
     "images": {
@@ -3104,7 +3104,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "30C",
+    "scrydexCode": "30C",
     "releaseDate": "2026/09/16",
     "updatedAt": "2026/09/14 15:00:00",
     "images": {
@@ -3123,7 +3123,7 @@
       "standard": "Legal",
       "expanded": "Legal"
     },
-    "ptcgoCode": "DLR",
+    "scrydexCode": "DLR",
     "releaseDate": "2026/11/06",
     "updatedAt": "2026/11/06 15:00:00",
     "images": {
