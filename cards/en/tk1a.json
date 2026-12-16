@@ -49,6 +49,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/1.png",
       "large": "https://images.pokemontcg.io/tk1a/1_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -109,6 +117,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/2.png",
       "large": "https://images.pokemontcg.io/tk1a/2_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -167,6 +183,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/3.png",
       "large": "https://images.pokemontcg.io/tk1a/3_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -223,6 +247,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/4.png",
       "large": "https://images.pokemontcg.io/tk1a/4_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -281,6 +313,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/5.png",
       "large": "https://images.pokemontcg.io/tk1a/5_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -339,6 +379,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/6.png",
       "large": "https://images.pokemontcg.io/tk1a/6_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-6",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -388,6 +436,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/7.png",
       "large": "https://images.pokemontcg.io/tk1a/7_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-7",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -410,6 +466,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/8.png",
       "large": "https://images.pokemontcg.io/tk1a/8_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-8",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -432,6 +496,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/9.png",
       "large": "https://images.pokemontcg.io/tk1a/9_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-9",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -450,6 +522,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk1a/10.png",
       "large": "https://images.pokemontcg.io/tk1a/10_hires.png"
+    },
+    "tcgdexId": "tk-ex-latia-10",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

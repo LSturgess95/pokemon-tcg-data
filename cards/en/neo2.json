@@ -54,6 +54,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/1.png",
       "large": "https://images.pokemontcg.io/neo2/1_hires.png"
+    },
+    "tcgdexId": "neo2-1",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -120,6 +128,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/2.png",
       "large": "https://images.pokemontcg.io/neo2/2_hires.png"
+    },
+    "tcgdexId": "neo2-2",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -179,6 +195,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/3.png",
       "large": "https://images.pokemontcg.io/neo2/3_hires.png"
+    },
+    "tcgdexId": "neo2-3",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -241,6 +265,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/4.png",
       "large": "https://images.pokemontcg.io/neo2/4_hires.png"
+    },
+    "tcgdexId": "neo2-4",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -302,6 +334,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/5.png",
       "large": "https://images.pokemontcg.io/neo2/5_hires.png"
+    },
+    "tcgdexId": "neo2-5",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -361,6 +401,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/6.png",
       "large": "https://images.pokemontcg.io/neo2/6_hires.png"
+    },
+    "tcgdexId": "neo2-6",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -428,6 +476,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/7.png",
       "large": "https://images.pokemontcg.io/neo2/7_hires.png"
+    },
+    "tcgdexId": "neo2-7",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -489,6 +545,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/8.png",
       "large": "https://images.pokemontcg.io/neo2/8_hires.png"
+    },
+    "tcgdexId": "neo2-8",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -552,6 +616,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/9.png",
       "large": "https://images.pokemontcg.io/neo2/9_hires.png"
+    },
+    "tcgdexId": "neo2-9",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -619,6 +691,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/10.png",
       "large": "https://images.pokemontcg.io/neo2/10_hires.png"
+    },
+    "tcgdexId": "neo2-10",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -674,6 +754,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/11.png",
       "large": "https://images.pokemontcg.io/neo2/11_hires.png"
+    },
+    "tcgdexId": "neo2-11",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -739,6 +827,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/12.png",
       "large": "https://images.pokemontcg.io/neo2/12_hires.png"
+    },
+    "tcgdexId": "neo2-12",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -800,6 +896,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/13.png",
       "large": "https://images.pokemontcg.io/neo2/13_hires.png"
+    },
+    "tcgdexId": "neo2-13",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -858,6 +962,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/14.png",
       "large": "https://images.pokemontcg.io/neo2/14_hires.png"
+    },
+    "tcgdexId": "neo2-14",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -928,6 +1040,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/15.png",
       "large": "https://images.pokemontcg.io/neo2/15_hires.png"
+    },
+    "tcgdexId": "neo2-15",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -978,6 +1098,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/16.png",
       "large": "https://images.pokemontcg.io/neo2/16_hires.png"
+    },
+    "tcgdexId": "neo2-16",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1042,6 +1170,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/17.png",
       "large": "https://images.pokemontcg.io/neo2/17_hires.png"
+    },
+    "tcgdexId": "neo2-17",
+    "variants": {
+      "firstEdition": true,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1104,6 +1240,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/18.png",
       "large": "https://images.pokemontcg.io/neo2/18_hires.png"
+    },
+    "tcgdexId": "neo2-18",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1167,6 +1311,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/19.png",
       "large": "https://images.pokemontcg.io/neo2/19_hires.png"
+    },
+    "tcgdexId": "neo2-19",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1228,6 +1380,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/20.png",
       "large": "https://images.pokemontcg.io/neo2/20_hires.png"
+    },
+    "tcgdexId": "neo2-20",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1294,6 +1454,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/21.png",
       "large": "https://images.pokemontcg.io/neo2/21_hires.png"
+    },
+    "tcgdexId": "neo2-21",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1353,6 +1521,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/22.png",
       "large": "https://images.pokemontcg.io/neo2/22_hires.png"
+    },
+    "tcgdexId": "neo2-22",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1415,6 +1591,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/23.png",
       "large": "https://images.pokemontcg.io/neo2/23_hires.png"
+    },
+    "tcgdexId": "neo2-23",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1476,6 +1660,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/24.png",
       "large": "https://images.pokemontcg.io/neo2/24_hires.png"
+    },
+    "tcgdexId": "neo2-24",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1535,6 +1727,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/25.png",
       "large": "https://images.pokemontcg.io/neo2/25_hires.png"
+    },
+    "tcgdexId": "neo2-25",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1602,6 +1802,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/26.png",
       "large": "https://images.pokemontcg.io/neo2/26_hires.png"
+    },
+    "tcgdexId": "neo2-26",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1663,6 +1871,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/27.png",
       "large": "https://images.pokemontcg.io/neo2/27_hires.png"
+    },
+    "tcgdexId": "neo2-27",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1726,6 +1942,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/28.png",
       "large": "https://images.pokemontcg.io/neo2/28_hires.png"
+    },
+    "tcgdexId": "neo2-28",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1793,6 +2017,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/29.png",
       "large": "https://images.pokemontcg.io/neo2/29_hires.png"
+    },
+    "tcgdexId": "neo2-29",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1848,6 +2080,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/30.png",
       "large": "https://images.pokemontcg.io/neo2/30_hires.png"
+    },
+    "tcgdexId": "neo2-30",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1913,6 +2153,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/31.png",
       "large": "https://images.pokemontcg.io/neo2/31_hires.png"
+    },
+    "tcgdexId": "neo2-31",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1974,6 +2222,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/32.png",
       "large": "https://images.pokemontcg.io/neo2/32_hires.png"
+    },
+    "tcgdexId": "neo2-32",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2032,6 +2288,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/33.png",
       "large": "https://images.pokemontcg.io/neo2/33_hires.png"
+    },
+    "tcgdexId": "neo2-33",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2102,6 +2366,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/34.png",
       "large": "https://images.pokemontcg.io/neo2/34_hires.png"
+    },
+    "tcgdexId": "neo2-34",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2152,6 +2424,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/35.png",
       "large": "https://images.pokemontcg.io/neo2/35_hires.png"
+    },
+    "tcgdexId": "neo2-35",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2216,6 +2496,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/36.png",
       "large": "https://images.pokemontcg.io/neo2/36_hires.png"
+    },
+    "tcgdexId": "neo2-36",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2277,6 +2565,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/37.png",
       "large": "https://images.pokemontcg.io/neo2/37_hires.png"
+    },
+    "tcgdexId": "neo2-37",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2348,6 +2644,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/38.png",
       "large": "https://images.pokemontcg.io/neo2/38_hires.png"
+    },
+    "tcgdexId": "neo2-38",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2409,6 +2713,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/39.png",
       "large": "https://images.pokemontcg.io/neo2/39_hires.png"
+    },
+    "tcgdexId": "neo2-39",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2449,6 +2761,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/40.png",
       "large": "https://images.pokemontcg.io/neo2/40_hires.png"
+    },
+    "tcgdexId": "neo2-40",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2503,6 +2823,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/41.png",
       "large": "https://images.pokemontcg.io/neo2/41_hires.png"
+    },
+    "tcgdexId": "neo2-41",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2567,6 +2895,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/42.png",
       "large": "https://images.pokemontcg.io/neo2/42_hires.png"
+    },
+    "tcgdexId": "neo2-42",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2628,6 +2964,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/43.png",
       "large": "https://images.pokemontcg.io/neo2/43_hires.png"
+    },
+    "tcgdexId": "neo2-43",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2692,6 +3036,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/44.png",
       "large": "https://images.pokemontcg.io/neo2/44_hires.png"
+    },
+    "tcgdexId": "neo2-44",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2761,6 +3113,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/45.png",
       "large": "https://images.pokemontcg.io/neo2/45_hires.png"
+    },
+    "tcgdexId": "neo2-45",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2819,6 +3179,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/46.png",
       "large": "https://images.pokemontcg.io/neo2/46_hires.png"
+    },
+    "tcgdexId": "neo2-46",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2877,6 +3245,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/47.png",
       "large": "https://images.pokemontcg.io/neo2/47_hires.png"
+    },
+    "tcgdexId": "neo2-47",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2935,6 +3311,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/48.png",
       "large": "https://images.pokemontcg.io/neo2/48_hires.png"
+    },
+    "tcgdexId": "neo2-48",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2993,6 +3377,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/49.png",
       "large": "https://images.pokemontcg.io/neo2/49_hires.png"
+    },
+    "tcgdexId": "neo2-49",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3051,6 +3443,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/50.png",
       "large": "https://images.pokemontcg.io/neo2/50_hires.png"
+    },
+    "tcgdexId": "neo2-50",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3109,6 +3509,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/51.png",
       "large": "https://images.pokemontcg.io/neo2/51_hires.png"
+    },
+    "tcgdexId": "neo2-51",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3175,6 +3583,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/52.png",
       "large": "https://images.pokemontcg.io/neo2/52_hires.png"
+    },
+    "tcgdexId": "neo2-52",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3226,6 +3642,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/53.png",
       "large": "https://images.pokemontcg.io/neo2/53_hires.png"
+    },
+    "tcgdexId": "neo2-53",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3276,6 +3700,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/54.png",
       "large": "https://images.pokemontcg.io/neo2/54_hires.png"
+    },
+    "tcgdexId": "neo2-54",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3329,6 +3761,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/55.png",
       "large": "https://images.pokemontcg.io/neo2/55_hires.png"
+    },
+    "tcgdexId": "neo2-55",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3389,6 +3829,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/56.png",
       "large": "https://images.pokemontcg.io/neo2/56_hires.png"
+    },
+    "tcgdexId": "neo2-56",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3446,6 +3894,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/57.png",
       "large": "https://images.pokemontcg.io/neo2/57_hires.png"
+    },
+    "tcgdexId": "neo2-57",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3498,6 +3954,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/58.png",
       "large": "https://images.pokemontcg.io/neo2/58_hires.png"
+    },
+    "tcgdexId": "neo2-58",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3555,6 +4019,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/59.png",
       "large": "https://images.pokemontcg.io/neo2/59_hires.png"
+    },
+    "tcgdexId": "neo2-59",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3614,6 +4086,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/60.png",
       "large": "https://images.pokemontcg.io/neo2/60_hires.png"
+    },
+    "tcgdexId": "neo2-60",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3666,6 +4146,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/61.png",
       "large": "https://images.pokemontcg.io/neo2/61_hires.png"
+    },
+    "tcgdexId": "neo2-61",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3726,6 +4214,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/62.png",
       "large": "https://images.pokemontcg.io/neo2/62_hires.png"
+    },
+    "tcgdexId": "neo2-62",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3793,6 +4289,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/63.png",
       "large": "https://images.pokemontcg.io/neo2/63_hires.png"
+    },
+    "tcgdexId": "neo2-63",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3845,6 +4349,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/64.png",
       "large": "https://images.pokemontcg.io/neo2/64_hires.png"
+    },
+    "tcgdexId": "neo2-64",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3912,6 +4424,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/65.png",
       "large": "https://images.pokemontcg.io/neo2/65_hires.png"
+    },
+    "tcgdexId": "neo2-65",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3958,6 +4478,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/66.png",
       "large": "https://images.pokemontcg.io/neo2/66_hires.png"
+    },
+    "tcgdexId": "neo2-66",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4016,6 +4544,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/67.png",
       "large": "https://images.pokemontcg.io/neo2/67_hires.png"
+    },
+    "tcgdexId": "neo2-67",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4074,6 +4610,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/68.png",
       "large": "https://images.pokemontcg.io/neo2/68_hires.png"
+    },
+    "tcgdexId": "neo2-68",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4132,6 +4676,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/69.png",
       "large": "https://images.pokemontcg.io/neo2/69_hires.png"
+    },
+    "tcgdexId": "neo2-69",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4183,6 +4735,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/70.png",
       "large": "https://images.pokemontcg.io/neo2/70_hires.png"
+    },
+    "tcgdexId": "neo2-70",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4250,6 +4810,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/71.png",
       "large": "https://images.pokemontcg.io/neo2/71_hires.png"
+    },
+    "tcgdexId": "neo2-71",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4268,6 +4836,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/72.png",
       "large": "https://images.pokemontcg.io/neo2/72_hires.png"
+    },
+    "tcgdexId": "neo2-72",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4286,6 +4862,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/73.png",
       "large": "https://images.pokemontcg.io/neo2/73_hires.png"
+    },
+    "tcgdexId": "neo2-73",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4304,6 +4888,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/74.png",
       "large": "https://images.pokemontcg.io/neo2/74_hires.png"
+    },
+    "tcgdexId": "neo2-74",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4322,6 +4914,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/neo2/75.png",
       "large": "https://images.pokemontcg.io/neo2/75_hires.png"
+    },
+    "tcgdexId": "neo2-75",
+    "variants": {
+      "firstEdition": true,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

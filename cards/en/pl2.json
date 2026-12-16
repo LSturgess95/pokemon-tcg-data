@@ -65,6 +65,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/1.png",
       "large": "https://images.pokemontcg.io/pl2/1_hires.png"
+    },
+    "tcgdexId": "pl2-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -135,6 +143,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/2.png",
       "large": "https://images.pokemontcg.io/pl2/2_hires.png"
+    },
+    "tcgdexId": "pl2-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -199,6 +215,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/3.png",
       "large": "https://images.pokemontcg.io/pl2/3_hires.png"
+    },
+    "tcgdexId": "pl2-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -217,9 +241,7 @@
     "attacks": [
       {
         "name": "Incite",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Search your discard pile for up to 2 Supporter cards, show them to your opponent, and put them into your hand."
@@ -257,6 +279,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/4.png",
       "large": "https://images.pokemontcg.io/pl2/4_hires.png"
+    },
+    "tcgdexId": "pl2-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -326,6 +356,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/5.png",
       "large": "https://images.pokemontcg.io/pl2/5_hires.png"
+    },
+    "tcgdexId": "pl2-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -384,6 +422,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/6.png",
       "large": "https://images.pokemontcg.io/pl2/6_hires.png"
+    },
+    "tcgdexId": "pl2-6",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -408,9 +454,7 @@
     "attacks": [
       {
         "name": "Detour",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "If you have a Supporter card in play, use the effect of that card as the effect of this attack."
@@ -449,6 +493,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/7.png",
       "large": "https://images.pokemontcg.io/pl2/7_hires.png"
+    },
+    "tcgdexId": "pl2-7",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -506,6 +558,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/8.png",
       "large": "https://images.pokemontcg.io/pl2/8_hires.png"
+    },
+    "tcgdexId": "pl2-8",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -572,6 +632,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/9.png",
       "large": "https://images.pokemontcg.io/pl2/9_hires.png"
+    },
+    "tcgdexId": "pl2-9",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -636,6 +704,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/10.png",
       "large": "https://images.pokemontcg.io/pl2/10_hires.png"
+    },
+    "tcgdexId": "pl2-10",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -696,6 +772,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/11.png",
       "large": "https://images.pokemontcg.io/pl2/11_hires.png"
+    },
+    "tcgdexId": "pl2-11",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -754,6 +838,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/12.png",
       "large": "https://images.pokemontcg.io/pl2/12_hires.png"
+    },
+    "tcgdexId": "pl2-12",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -827,6 +919,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/13.png",
       "large": "https://images.pokemontcg.io/pl2/13_hires.png"
+    },
+    "tcgdexId": "pl2-13",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -907,6 +1007,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/14.png",
       "large": "https://images.pokemontcg.io/pl2/14_hires.png"
+    },
+    "tcgdexId": "pl2-14",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -965,6 +1073,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/15.png",
       "large": "https://images.pokemontcg.io/pl2/15_hires.png"
+    },
+    "tcgdexId": "pl2-15",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -983,9 +1099,7 @@
     "attacks": [
       {
         "name": "Hand Refresh",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Each player shuffles his or her hand into his or her deck and draws up to 4 cards. (You draw your cards first.)"
@@ -1031,6 +1145,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/16.png",
       "large": "https://images.pokemontcg.io/pl2/16_hires.png"
+    },
+    "tcgdexId": "pl2-16",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1100,6 +1222,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/17.png",
       "large": "https://images.pokemontcg.io/pl2/17_hires.png"
+    },
+    "tcgdexId": "pl2-17",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1158,6 +1288,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/18.png",
       "large": "https://images.pokemontcg.io/pl2/18_hires.png"
+    },
+    "tcgdexId": "pl2-18",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1223,6 +1361,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/19.png",
       "large": "https://images.pokemontcg.io/pl2/19_hires.png"
+    },
+    "tcgdexId": "pl2-19",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1283,6 +1429,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/20.png",
       "large": "https://images.pokemontcg.io/pl2/20_hires.png"
+    },
+    "tcgdexId": "pl2-20",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1354,6 +1508,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/21.png",
       "large": "https://images.pokemontcg.io/pl2/21_hires.png"
+    },
+    "tcgdexId": "pl2-21",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1435,6 +1597,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/22.png",
       "large": "https://images.pokemontcg.io/pl2/22_hires.png"
+    },
+    "tcgdexId": "pl2-22",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1506,6 +1676,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/23.png",
       "large": "https://images.pokemontcg.io/pl2/23_hires.png"
+    },
+    "tcgdexId": "pl2-23",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1524,9 +1702,7 @@
     "attacks": [
       {
         "name": "Focus Energy",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "During your next turn, Heracross E4's Megahorn attack's base damage is 100."
@@ -1565,6 +1741,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/24.png",
       "large": "https://images.pokemontcg.io/pl2/24_hires.png"
+    },
+    "tcgdexId": "pl2-24",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1641,6 +1825,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/25.png",
       "large": "https://images.pokemontcg.io/pl2/25_hires.png"
+    },
+    "tcgdexId": "pl2-25",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1708,6 +1900,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/26.png",
       "large": "https://images.pokemontcg.io/pl2/26_hires.png"
+    },
+    "tcgdexId": "pl2-26",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1775,6 +1975,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/27.png",
       "large": "https://images.pokemontcg.io/pl2/27_hires.png"
+    },
+    "tcgdexId": "pl2-27",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1793,9 +2001,7 @@
     "attacks": [
       {
         "name": "Magic Heal",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Flip 3 coins. Remove a number of damage counters equal to the number of heads from your Pokémon in any way you like."
@@ -1833,6 +2039,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/28.png",
       "large": "https://images.pokemontcg.io/pl2/28_hires.png"
+    },
+    "tcgdexId": "pl2-28",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1909,6 +2123,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/29.png",
       "large": "https://images.pokemontcg.io/pl2/29_hires.png"
+    },
+    "tcgdexId": "pl2-29",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -1983,6 +2205,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/30.png",
       "large": "https://images.pokemontcg.io/pl2/30_hires.png"
+    },
+    "tcgdexId": "pl2-30",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2043,6 +2273,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/31.png",
       "large": "https://images.pokemontcg.io/pl2/31_hires.png"
+    },
+    "tcgdexId": "pl2-31",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2112,6 +2350,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/32.png",
       "large": "https://images.pokemontcg.io/pl2/32_hires.png"
+    },
+    "tcgdexId": "pl2-32",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2129,9 +2375,7 @@
     "attacks": [
       {
         "name": "Pick and Collect",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Search your discard pile for up to 4 basic Energy cards, show them to your opponent, and put them into your hand."
@@ -2175,6 +2419,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/33.png",
       "large": "https://images.pokemontcg.io/pl2/33_hires.png"
+    },
+    "tcgdexId": "pl2-33",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2241,6 +2493,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/34.png",
       "large": "https://images.pokemontcg.io/pl2/34_hires.png"
+    },
+    "tcgdexId": "pl2-34",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2304,6 +2564,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/35.png",
       "large": "https://images.pokemontcg.io/pl2/35_hires.png"
+    },
+    "tcgdexId": "pl2-35",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2366,6 +2634,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/36.png",
       "large": "https://images.pokemontcg.io/pl2/36_hires.png"
+    },
+    "tcgdexId": "pl2-36",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2431,6 +2707,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/37.png",
       "large": "https://images.pokemontcg.io/pl2/37_hires.png"
+    },
+    "tcgdexId": "pl2-37",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2490,6 +2774,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/38.png",
       "large": "https://images.pokemontcg.io/pl2/38_hires.png"
+    },
+    "tcgdexId": "pl2-38",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2554,6 +2846,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/39.png",
       "large": "https://images.pokemontcg.io/pl2/39_hires.png"
+    },
+    "tcgdexId": "pl2-39",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2619,6 +2919,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/40.png",
       "large": "https://images.pokemontcg.io/pl2/40_hires.png"
+    },
+    "tcgdexId": "pl2-40",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2686,6 +2994,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/41.png",
       "large": "https://images.pokemontcg.io/pl2/41_hires.png"
+    },
+    "tcgdexId": "pl2-41",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2750,6 +3066,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/42.png",
       "large": "https://images.pokemontcg.io/pl2/42_hires.png"
+    },
+    "tcgdexId": "pl2-42",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2810,6 +3134,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/43.png",
       "large": "https://images.pokemontcg.io/pl2/43_hires.png"
+    },
+    "tcgdexId": "pl2-43",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2881,6 +3213,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/44.png",
       "large": "https://images.pokemontcg.io/pl2/44_hires.png"
+    },
+    "tcgdexId": "pl2-44",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -2955,6 +3295,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/45.png",
       "large": "https://images.pokemontcg.io/pl2/45_hires.png"
+    },
+    "tcgdexId": "pl2-45",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3019,6 +3367,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/46.png",
       "large": "https://images.pokemontcg.io/pl2/46_hires.png"
+    },
+    "tcgdexId": "pl2-46",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3037,9 +3393,7 @@
     "attacks": [
       {
         "name": "Pickup Power",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Flip 3 coins. For each heads, search your discard pile for a basic Energy card, show it to your opponent, and put it into your hand."
@@ -3072,6 +3426,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/47.png",
       "large": "https://images.pokemontcg.io/pl2/47_hires.png"
+    },
+    "tcgdexId": "pl2-47",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3131,6 +3493,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/48.png",
       "large": "https://images.pokemontcg.io/pl2/48_hires.png"
+    },
+    "tcgdexId": "pl2-48",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3200,6 +3570,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/49.png",
       "large": "https://images.pokemontcg.io/pl2/49_hires.png"
+    },
+    "tcgdexId": "pl2-49",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3260,6 +3638,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/50.png",
       "large": "https://images.pokemontcg.io/pl2/50_hires.png"
+    },
+    "tcgdexId": "pl2-50",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3330,6 +3716,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/51.png",
       "large": "https://images.pokemontcg.io/pl2/51_hires.png"
+    },
+    "tcgdexId": "pl2-51",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3406,6 +3800,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/52.png",
       "large": "https://images.pokemontcg.io/pl2/52_hires.png"
+    },
+    "tcgdexId": "pl2-52",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3474,6 +3876,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/53.png",
       "large": "https://images.pokemontcg.io/pl2/53_hires.png"
+    },
+    "tcgdexId": "pl2-53",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3539,6 +3949,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/54.png",
       "large": "https://images.pokemontcg.io/pl2/54_hires.png"
+    },
+    "tcgdexId": "pl2-54",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3599,6 +4017,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/55.png",
       "large": "https://images.pokemontcg.io/pl2/55_hires.png"
+    },
+    "tcgdexId": "pl2-55",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3657,6 +4083,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/56.png",
       "large": "https://images.pokemontcg.io/pl2/56_hires.png"
+    },
+    "tcgdexId": "pl2-56",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3724,6 +4158,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/57.png",
       "large": "https://images.pokemontcg.io/pl2/57_hires.png"
+    },
+    "tcgdexId": "pl2-57",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3790,6 +4232,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/58.png",
       "large": "https://images.pokemontcg.io/pl2/58_hires.png"
+    },
+    "tcgdexId": "pl2-58",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3817,9 +4267,7 @@
     "attacks": [
       {
         "name": "Signs of Evolution",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Search your deck for up to 2 cards that evolve from Eevee, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
@@ -3857,6 +4305,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/59.png",
       "large": "https://images.pokemontcg.io/pl2/59_hires.png"
+    },
+    "tcgdexId": "pl2-59",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3915,6 +4371,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/60.png",
       "large": "https://images.pokemontcg.io/pl2/60_hires.png"
+    },
+    "tcgdexId": "pl2-60",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -3981,6 +4445,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/61.png",
       "large": "https://images.pokemontcg.io/pl2/61_hires.png"
+    },
+    "tcgdexId": "pl2-61",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4045,6 +4517,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/62.png",
       "large": "https://images.pokemontcg.io/pl2/62_hires.png"
+    },
+    "tcgdexId": "pl2-62",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4108,6 +4588,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/63.png",
       "large": "https://images.pokemontcg.io/pl2/63_hires.png"
+    },
+    "tcgdexId": "pl2-63",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4177,6 +4665,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/64.png",
       "large": "https://images.pokemontcg.io/pl2/64_hires.png"
+    },
+    "tcgdexId": "pl2-64",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4243,6 +4739,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/65.png",
       "large": "https://images.pokemontcg.io/pl2/65_hires.png"
+    },
+    "tcgdexId": "pl2-65",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4303,6 +4807,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/66.png",
       "large": "https://images.pokemontcg.io/pl2/66_hires.png"
+    },
+    "tcgdexId": "pl2-66",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4360,6 +4872,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/67.png",
       "large": "https://images.pokemontcg.io/pl2/67_hires.png"
+    },
+    "tcgdexId": "pl2-67",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4421,6 +4941,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/68.png",
       "large": "https://images.pokemontcg.io/pl2/68_hires.png"
+    },
+    "tcgdexId": "pl2-68",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4481,6 +5009,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/69.png",
       "large": "https://images.pokemontcg.io/pl2/69_hires.png"
+    },
+    "tcgdexId": "pl2-69",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4541,6 +5077,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/70.png",
       "large": "https://images.pokemontcg.io/pl2/70_hires.png"
+    },
+    "tcgdexId": "pl2-70",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4602,6 +5146,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/71.png",
       "large": "https://images.pokemontcg.io/pl2/71_hires.png"
+    },
+    "tcgdexId": "pl2-71",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4663,6 +5215,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/72.png",
       "large": "https://images.pokemontcg.io/pl2/72_hires.png"
+    },
+    "tcgdexId": "pl2-72",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4727,6 +5287,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/73.png",
       "large": "https://images.pokemontcg.io/pl2/73_hires.png"
+    },
+    "tcgdexId": "pl2-73",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4791,6 +5359,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/74.png",
       "large": "https://images.pokemontcg.io/pl2/74_hires.png"
+    },
+    "tcgdexId": "pl2-74",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4859,6 +5435,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/75.png",
       "large": "https://images.pokemontcg.io/pl2/75_hires.png"
+    },
+    "tcgdexId": "pl2-75",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4923,6 +5507,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/76.png",
       "large": "https://images.pokemontcg.io/pl2/76_hires.png"
+    },
+    "tcgdexId": "pl2-76",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -4944,9 +5536,7 @@
     "attacks": [
       {
         "name": "Find Ice",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Search your deck for up to 2 Water Energy cards, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
@@ -4986,6 +5576,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/77.png",
       "large": "https://images.pokemontcg.io/pl2/77_hires.png"
+    },
+    "tcgdexId": "pl2-77",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5052,6 +5650,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/78.png",
       "large": "https://images.pokemontcg.io/pl2/78_hires.png"
+    },
+    "tcgdexId": "pl2-78",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5112,6 +5718,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/79.png",
       "large": "https://images.pokemontcg.io/pl2/79_hires.png"
+    },
+    "tcgdexId": "pl2-79",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5132,9 +5746,7 @@
     "attacks": [
       {
         "name": "Healing Sea",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Flip 2 coins. Choose 1 of your Pokémon. For each heads, remove 1 damage counter from that Pokémon."
@@ -5174,6 +5786,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/80.png",
       "large": "https://images.pokemontcg.io/pl2/80_hires.png"
+    },
+    "tcgdexId": "pl2-80",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5244,6 +5864,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/81.png",
       "large": "https://images.pokemontcg.io/pl2/81_hires.png"
+    },
+    "tcgdexId": "pl2-81",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5306,6 +5934,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/82.png",
       "large": "https://images.pokemontcg.io/pl2/82_hires.png"
+    },
+    "tcgdexId": "pl2-82",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5366,6 +6002,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/83.png",
       "large": "https://images.pokemontcg.io/pl2/83_hires.png"
+    },
+    "tcgdexId": "pl2-83",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5430,6 +6074,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/84.png",
       "large": "https://images.pokemontcg.io/pl2/84_hires.png"
+    },
+    "tcgdexId": "pl2-84",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5495,6 +6147,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/85.png",
       "large": "https://images.pokemontcg.io/pl2/85_hires.png"
+    },
+    "tcgdexId": "pl2-85",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5515,9 +6175,7 @@
     "attacks": [
       {
         "name": "Rescue String",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Search your discard pile for up to 5 Pokémon, show them to your opponent, and shuffle them into your deck."
@@ -5555,6 +6213,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/86.png",
       "large": "https://images.pokemontcg.io/pl2/86_hires.png"
+    },
+    "tcgdexId": "pl2-86",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5620,6 +6286,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/87.png",
       "large": "https://images.pokemontcg.io/pl2/87_hires.png"
+    },
+    "tcgdexId": "pl2-87",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5642,6 +6316,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/88.png",
       "large": "https://images.pokemontcg.io/pl2/88_hires.png"
+    },
+    "tcgdexId": "pl2-88",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5664,6 +6346,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/89.png",
       "large": "https://images.pokemontcg.io/pl2/89_hires.png"
+    },
+    "tcgdexId": "pl2-89",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5686,6 +6376,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/90.png",
       "large": "https://images.pokemontcg.io/pl2/90_hires.png"
+    },
+    "tcgdexId": "pl2-90",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5708,6 +6406,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/91.png",
       "large": "https://images.pokemontcg.io/pl2/91_hires.png"
+    },
+    "tcgdexId": "pl2-91",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5730,6 +6436,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/92.png",
       "large": "https://images.pokemontcg.io/pl2/92_hires.png"
+    },
+    "tcgdexId": "pl2-92",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5752,6 +6466,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/93.png",
       "large": "https://images.pokemontcg.io/pl2/93_hires.png"
+    },
+    "tcgdexId": "pl2-93",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5774,6 +6496,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/94.png",
       "large": "https://images.pokemontcg.io/pl2/94_hires.png"
+    },
+    "tcgdexId": "pl2-94",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5808,6 +6538,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/95.png",
       "large": "https://images.pokemontcg.io/pl2/95_hires.png"
+    },
+    "tcgdexId": "pl2-95",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5829,6 +6567,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/96.png",
       "large": "https://images.pokemontcg.io/pl2/96_hires.png"
+    },
+    "tcgdexId": "pl2-96",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5851,6 +6597,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/97.png",
       "large": "https://images.pokemontcg.io/pl2/97_hires.png"
+    },
+    "tcgdexId": "pl2-97",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5873,6 +6627,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/98.png",
       "large": "https://images.pokemontcg.io/pl2/98_hires.png"
+    },
+    "tcgdexId": "pl2-98",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5894,6 +6656,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/99.png",
       "large": "https://images.pokemontcg.io/pl2/99_hires.png"
+    },
+    "tcgdexId": "pl2-99",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5915,6 +6685,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/100.png",
       "large": "https://images.pokemontcg.io/pl2/100_hires.png"
+    },
+    "tcgdexId": "pl2-100",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5936,6 +6714,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/101.png",
       "large": "https://images.pokemontcg.io/pl2/101_hires.png"
+    },
+    "tcgdexId": "pl2-101",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -5957,6 +6743,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/102.png",
       "large": "https://images.pokemontcg.io/pl2/102_hires.png"
+    },
+    "tcgdexId": "pl2-102",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -6019,6 +6813,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/103.png",
       "large": "https://images.pokemontcg.io/pl2/103_hires.png"
+    },
+    "tcgdexId": "pl2-103",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6075,6 +6877,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/104.png",
       "large": "https://images.pokemontcg.io/pl2/104_hires.png"
+    },
+    "tcgdexId": "pl2-104",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6137,6 +6947,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/105.png",
       "large": "https://images.pokemontcg.io/pl2/105_hires.png"
+    },
+    "tcgdexId": "pl2-105",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6198,6 +7016,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/106.png",
       "large": "https://images.pokemontcg.io/pl2/106_hires.png"
+    },
+    "tcgdexId": "pl2-106",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6268,6 +7094,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/107.png",
       "large": "https://images.pokemontcg.io/pl2/107_hires.png"
+    },
+    "tcgdexId": "pl2-107",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6325,6 +7159,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/108.png",
       "large": "https://images.pokemontcg.io/pl2/108_hires.png"
+    },
+    "tcgdexId": "pl2-108",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6387,6 +7229,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/109.png",
       "large": "https://images.pokemontcg.io/pl2/109_hires.png"
+    },
+    "tcgdexId": "pl2-109",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6454,6 +7304,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/110.png",
       "large": "https://images.pokemontcg.io/pl2/110_hires.png"
+    },
+    "tcgdexId": "pl2-110",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6518,6 +7376,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/111.png",
       "large": "https://images.pokemontcg.io/pl2/111_hires.png"
+    },
+    "tcgdexId": "pl2-111",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6579,6 +7445,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/112.png",
       "large": "https://images.pokemontcg.io/pl2/112_hires.png"
+    },
+    "tcgdexId": "pl2-112",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6641,6 +7515,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/113.png",
       "large": "https://images.pokemontcg.io/pl2/113_hires.png"
+    },
+    "tcgdexId": "pl2-113",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6694,6 +7576,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/114.png",
       "large": "https://images.pokemontcg.io/pl2/114_hires.png"
+    },
+    "tcgdexId": "pl2-114",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -6762,6 +7652,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/RT1.png",
       "large": "https://images.pokemontcg.io/pl2/RT1_hires.png"
+    },
+    "tcgdexId": "pl2-RT1",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -6836,6 +7734,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/RT2.png",
       "large": "https://images.pokemontcg.io/pl2/RT2_hires.png"
+    },
+    "tcgdexId": "pl2-RT2",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -6907,6 +7813,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/RT3.png",
       "large": "https://images.pokemontcg.io/pl2/RT3_hires.png"
+    },
+    "tcgdexId": "pl2-RT3",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -6980,6 +7894,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/RT4.png",
       "large": "https://images.pokemontcg.io/pl2/RT4_hires.png"
+    },
+    "tcgdexId": "pl2-RT4",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -7051,6 +7973,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/RT5.png",
       "large": "https://images.pokemontcg.io/pl2/RT5_hires.png"
+    },
+    "tcgdexId": "pl2-RT5",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -7073,6 +8003,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pl2/RT6.png",
       "large": "https://images.pokemontcg.io/pl2/RT6_hires.png"
+    },
+    "tcgdexId": "pl2-RT6",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
     }
   }
 ]

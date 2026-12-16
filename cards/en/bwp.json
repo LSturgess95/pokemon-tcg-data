@@ -55,6 +55,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW01.png",
       "large": "https://images.pokemontcg.io/bwp/BW01_hires.png"
+    },
+    "tcgdexId": "bwp-BW01",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -108,6 +116,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW02.png",
       "large": "https://images.pokemontcg.io/bwp/BW02_hires.png"
+    },
+    "tcgdexId": "bwp-BW02",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -160,6 +176,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW03.png",
       "large": "https://images.pokemontcg.io/bwp/BW03_hires.png"
+    },
+    "tcgdexId": "bwp-BW03",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -221,6 +245,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW004.png",
       "large": "https://images.pokemontcg.io/bwp/BW004_hires.png"
+    },
+    "tcgdexId": "bwp-BW04",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -282,6 +314,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW005.png",
       "large": "https://images.pokemontcg.io/bwp/BW005_hires.png"
+    },
+    "tcgdexId": "bwp-BW05",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -349,6 +389,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW06.png",
       "large": "https://images.pokemontcg.io/bwp/BW06_hires.png"
+    },
+    "tcgdexId": "bwp-BW06",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -410,6 +458,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW07.png",
       "large": "https://images.pokemontcg.io/bwp/BW07_hires.png"
+    },
+    "tcgdexId": "bwp-BW07",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -471,6 +527,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW08.png",
       "large": "https://images.pokemontcg.io/bwp/BW08_hires.png"
+    },
+    "tcgdexId": "bwp-BW08",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -536,6 +600,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW09.png",
       "large": "https://images.pokemontcg.io/bwp/BW09_hires.png"
+    },
+    "tcgdexId": "bwp-BW09",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -582,6 +654,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW10.png",
       "large": "https://images.pokemontcg.io/bwp/BW10_hires.png"
+    },
+    "tcgdexId": "bwp-BW10",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -640,6 +720,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW11.png",
       "large": "https://images.pokemontcg.io/bwp/BW11_hires.png"
+    },
+    "tcgdexId": "bwp-BW11",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -698,6 +786,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW12.png",
       "large": "https://images.pokemontcg.io/bwp/BW12_hires.png"
+    },
+    "tcgdexId": "bwp-BW12",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -759,6 +855,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW13.png",
       "large": "https://images.pokemontcg.io/bwp/BW13_hires.png"
+    },
+    "tcgdexId": "bwp-BW13",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -817,6 +921,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW14.png",
       "large": "https://images.pokemontcg.io/bwp/BW14_hires.png"
+    },
+    "tcgdexId": "bwp-BW14",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -875,6 +987,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW15.png",
       "large": "https://images.pokemontcg.io/bwp/BW15_hires.png"
+    },
+    "tcgdexId": "bwp-BW15",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -921,6 +1041,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW16.png",
       "large": "https://images.pokemontcg.io/bwp/BW16_hires.png"
+    },
+    "tcgdexId": "bwp-BW16",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -978,6 +1106,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW17.png",
       "large": "https://images.pokemontcg.io/bwp/BW17_hires.png"
+    },
+    "tcgdexId": "bwp-BW17",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1031,6 +1167,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW18.png",
       "large": "https://images.pokemontcg.io/bwp/BW18_hires.png"
+    },
+    "tcgdexId": "bwp-BW18",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1097,6 +1241,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW19.png",
       "large": "https://images.pokemontcg.io/bwp/BW19_hires.png"
+    },
+    "tcgdexId": "bwp-BW19",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1160,6 +1312,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW20.png",
       "large": "https://images.pokemontcg.io/bwp/BW20_hires.png"
+    },
+    "tcgdexId": "bwp-BW20",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1222,6 +1382,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW21.png",
       "large": "https://images.pokemontcg.io/bwp/BW21_hires.png"
+    },
+    "tcgdexId": "bwp-BW21",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1281,6 +1449,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW22.png",
       "large": "https://images.pokemontcg.io/bwp/BW22_hires.png"
+    },
+    "tcgdexId": "bwp-BW22",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1342,6 +1518,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW23.png",
       "large": "https://images.pokemontcg.io/bwp/BW23_hires.png"
+    },
+    "tcgdexId": "bwp-BW23",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1403,6 +1587,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW24.png",
       "large": "https://images.pokemontcg.io/bwp/BW24_hires.png"
+    },
+    "tcgdexId": "bwp-BW24",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1471,6 +1663,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW25.png",
       "large": "https://images.pokemontcg.io/bwp/BW25_hires.png"
+    },
+    "tcgdexId": "bwp-BW25",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1517,6 +1717,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW26.png",
       "large": "https://images.pokemontcg.io/bwp/BW26_hires.png"
+    },
+    "tcgdexId": "bwp-BW26",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1578,6 +1786,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW27.png",
       "large": "https://images.pokemontcg.io/bwp/BW27_hires.png"
+    },
+    "tcgdexId": "bwp-BW27",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1601,6 +1817,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW28.png",
       "large": "https://images.pokemontcg.io/bwp/BW28_hires.png"
+    },
+    "tcgdexId": "bwp-BW28",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1624,6 +1848,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW29.png",
       "large": "https://images.pokemontcg.io/bwp/BW29_hires.png"
+    },
+    "tcgdexId": "bwp-BW29",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1647,6 +1879,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW30.png",
       "large": "https://images.pokemontcg.io/bwp/BW30_hires.png"
+    },
+    "tcgdexId": "bwp-BW30",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1670,6 +1910,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW31.png",
       "large": "https://images.pokemontcg.io/bwp/BW31_hires.png"
+    },
+    "tcgdexId": "bwp-BW31",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1726,6 +1974,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW32.png",
       "large": "https://images.pokemontcg.io/bwp/BW32_hires.png"
+    },
+    "tcgdexId": "bwp-BW32",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1787,6 +2043,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW33.png",
       "large": "https://images.pokemontcg.io/bwp/BW33_hires.png"
+    },
+    "tcgdexId": "bwp-BW33",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1850,6 +2114,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW34.png",
       "large": "https://images.pokemontcg.io/bwp/BW34_hires.png"
+    },
+    "tcgdexId": "bwp-BW34",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1911,6 +2183,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW35.png",
       "large": "https://images.pokemontcg.io/bwp/BW35_hires.png"
+    },
+    "tcgdexId": "bwp-BW35",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -1978,6 +2258,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW36.png",
       "large": "https://images.pokemontcg.io/bwp/BW36_hires.png"
+    },
+    "tcgdexId": "bwp-BW36",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2045,6 +2333,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW37.png",
       "large": "https://images.pokemontcg.io/bwp/BW37_hires.png"
+    },
+    "tcgdexId": "bwp-BW37",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2112,6 +2408,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW38.png",
       "large": "https://images.pokemontcg.io/bwp/BW38_hires.png"
+    },
+    "tcgdexId": "bwp-BW38",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2135,6 +2439,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW39.png",
       "large": "https://images.pokemontcg.io/bwp/BW39_hires.png"
+    },
+    "tcgdexId": "bwp-BW39",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2195,6 +2507,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW40.png",
       "large": "https://images.pokemontcg.io/bwp/BW40_hires.png"
+    },
+    "tcgdexId": "bwp-BW40",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2254,6 +2574,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW41.png",
       "large": "https://images.pokemontcg.io/bwp/BW41_hires.png"
+    },
+    "tcgdexId": "bwp-BW41",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2319,6 +2647,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW42.png",
       "large": "https://images.pokemontcg.io/bwp/BW42_hires.png"
+    },
+    "tcgdexId": "bwp-BW42",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2384,6 +2720,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW43.png",
       "large": "https://images.pokemontcg.io/bwp/BW43_hires.png"
+    },
+    "tcgdexId": "bwp-BW43",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2445,6 +2789,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW44.png",
       "large": "https://images.pokemontcg.io/bwp/BW44_hires.png"
+    },
+    "tcgdexId": "bwp-BW44",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2512,6 +2864,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW45.png",
       "large": "https://images.pokemontcg.io/bwp/BW45_hires.png"
+    },
+    "tcgdexId": "bwp-BW45",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2579,6 +2939,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW46.png",
       "large": "https://images.pokemontcg.io/bwp/BW46_hires.png"
+    },
+    "tcgdexId": "bwp-BW46",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2643,6 +3011,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW47.png",
       "large": "https://images.pokemontcg.io/bwp/BW47_hires.png"
+    },
+    "tcgdexId": "bwp-BW47",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2701,6 +3077,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW48.png",
       "large": "https://images.pokemontcg.io/bwp/BW48_hires.png"
+    },
+    "tcgdexId": "bwp-BW48",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2766,6 +3150,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW49.png",
       "large": "https://images.pokemontcg.io/bwp/BW49_hires.png"
+    },
+    "tcgdexId": "bwp-BW49",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2789,6 +3181,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW50.png",
       "large": "https://images.pokemontcg.io/bwp/BW50_hires.png"
+    },
+    "tcgdexId": "bwp-BW50",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2850,6 +3250,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW51.png",
       "large": "https://images.pokemontcg.io/bwp/BW51_hires.png"
+    },
+    "tcgdexId": "bwp-BW51",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2902,6 +3310,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW52.png",
       "large": "https://images.pokemontcg.io/bwp/BW52_hires.png"
+    },
+    "tcgdexId": "bwp-BW52",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -2961,6 +3377,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW53.png",
       "large": "https://images.pokemontcg.io/bwp/BW53_hires.png"
+    },
+    "tcgdexId": "bwp-BW53",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3023,6 +3447,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW54.png",
       "large": "https://images.pokemontcg.io/bwp/BW54_hires.png"
+    },
+    "tcgdexId": "bwp-BW54",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3082,6 +3514,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW55.png",
       "large": "https://images.pokemontcg.io/bwp/BW55_hires.png"
+    },
+    "tcgdexId": "bwp-BW55",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3143,6 +3583,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW56.png",
       "large": "https://images.pokemontcg.io/bwp/BW56_hires.png"
+    },
+    "tcgdexId": "bwp-BW56",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3206,6 +3654,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW57.png",
       "large": "https://images.pokemontcg.io/bwp/BW57_hires.png"
+    },
+    "tcgdexId": "bwp-BW57",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3268,6 +3724,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW58.png",
       "large": "https://images.pokemontcg.io/bwp/BW58_hires.png"
+    },
+    "tcgdexId": "bwp-BW58",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3330,6 +3794,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW59.png",
       "large": "https://images.pokemontcg.io/bwp/BW59_hires.png"
+    },
+    "tcgdexId": "bwp-BW59",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3389,6 +3861,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW60.png",
       "large": "https://images.pokemontcg.io/bwp/BW60_hires.png"
+    },
+    "tcgdexId": "bwp-BW60",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3450,6 +3930,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW61.png",
       "large": "https://images.pokemontcg.io/bwp/BW61_hires.png"
+    },
+    "tcgdexId": "bwp-BW61",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3517,6 +4005,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW62.png",
       "large": "https://images.pokemontcg.io/bwp/BW62_hires.png"
+    },
+    "tcgdexId": "bwp-BW62",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3584,6 +4080,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW63.png",
       "large": "https://images.pokemontcg.io/bwp/BW63_hires.png"
+    },
+    "tcgdexId": "bwp-BW63",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3643,6 +4147,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW64.png",
       "large": "https://images.pokemontcg.io/bwp/BW64_hires.png"
+    },
+    "tcgdexId": "bwp-BW64",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3694,6 +4206,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW65.png",
       "large": "https://images.pokemontcg.io/bwp/BW65_hires.png"
+    },
+    "tcgdexId": "bwp-BW65",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3750,6 +4270,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW66.png",
       "large": "https://images.pokemontcg.io/bwp/BW66_hires.png"
+    },
+    "tcgdexId": "bwp-BW66",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3811,6 +4339,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW67.png",
       "large": "https://images.pokemontcg.io/bwp/BW67_hires.png"
+    },
+    "tcgdexId": "bwp-BW67",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3870,6 +4406,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW68.png",
       "large": "https://images.pokemontcg.io/bwp/BW68_hires.png"
+    },
+    "tcgdexId": "bwp-BW68",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3929,6 +4473,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW69.png",
       "large": "https://images.pokemontcg.io/bwp/BW69_hires.png"
+    },
+    "tcgdexId": "bwp-BW69",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -3992,6 +4544,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW70.png",
       "large": "https://images.pokemontcg.io/bwp/BW70_hires.png"
+    },
+    "tcgdexId": "bwp-BW70",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4053,6 +4613,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW71.png",
       "large": "https://images.pokemontcg.io/bwp/BW71_hires.png"
+    },
+    "tcgdexId": "bwp-BW71",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4118,6 +4686,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW72.png",
       "large": "https://images.pokemontcg.io/bwp/BW72_hires.png"
+    },
+    "tcgdexId": "bwp-BW72",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4187,6 +4763,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW73.png",
       "large": "https://images.pokemontcg.io/bwp/BW73_hires.png"
+    },
+    "tcgdexId": "bwp-BW73",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4252,6 +4836,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW74.png",
       "large": "https://images.pokemontcg.io/bwp/BW74_hires.png"
+    },
+    "tcgdexId": "bwp-BW74",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4313,6 +4905,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW75.png",
       "large": "https://images.pokemontcg.io/bwp/BW75_hires.png"
+    },
+    "tcgdexId": "bwp-BW75",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4370,6 +4970,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW76.png",
       "large": "https://images.pokemontcg.io/bwp/BW76_hires.png"
+    },
+    "tcgdexId": "bwp-BW76",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4432,6 +5040,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW77.png",
       "large": "https://images.pokemontcg.io/bwp/BW77_hires.png"
+    },
+    "tcgdexId": "bwp-BW77",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4493,6 +5109,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW78.png",
       "large": "https://images.pokemontcg.io/bwp/BW78_hires.png"
+    },
+    "tcgdexId": "bwp-BW78",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4562,6 +5186,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW79.png",
       "large": "https://images.pokemontcg.io/bwp/BW79_hires.png"
+    },
+    "tcgdexId": "bwp-BW79",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4623,6 +5255,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW80.png",
       "large": "https://images.pokemontcg.io/bwp/BW80_hires.png"
+    },
+    "tcgdexId": "bwp-BW80",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4687,6 +5327,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW81.png",
       "large": "https://images.pokemontcg.io/bwp/BW81_hires.png"
+    },
+    "tcgdexId": "bwp-BW81",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4748,6 +5396,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW82.png",
       "large": "https://images.pokemontcg.io/bwp/BW82_hires.png"
+    },
+    "tcgdexId": "bwp-BW82",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4817,6 +5473,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW83.png",
       "large": "https://images.pokemontcg.io/bwp/BW83_hires.png"
+    },
+    "tcgdexId": "bwp-BW83",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4876,6 +5540,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW84.png",
       "large": "https://images.pokemontcg.io/bwp/BW84_hires.png"
+    },
+    "tcgdexId": "bwp-BW84",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4935,6 +5607,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW85.png",
       "large": "https://images.pokemontcg.io/bwp/BW85_hires.png"
+    },
+    "tcgdexId": "bwp-BW85",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -4998,6 +5678,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW86.png",
       "large": "https://images.pokemontcg.io/bwp/BW86_hires.png"
+    },
+    "tcgdexId": "bwp-BW86",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5063,6 +5751,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW87.png",
       "large": "https://images.pokemontcg.io/bwp/BW87_hires.png"
+    },
+    "tcgdexId": "bwp-BW87",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5123,6 +5819,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW88.png",
       "large": "https://images.pokemontcg.io/bwp/BW88_hires.png"
+    },
+    "tcgdexId": "bwp-BW88",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5184,6 +5888,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW89.png",
       "large": "https://images.pokemontcg.io/bwp/BW89_hires.png"
+    },
+    "tcgdexId": "bwp-BW89",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5243,6 +5955,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW90.png",
       "large": "https://images.pokemontcg.io/bwp/BW90_hires.png"
+    },
+    "tcgdexId": "bwp-BW90",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5299,6 +6019,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW91.png",
       "large": "https://images.pokemontcg.io/bwp/BW91_hires.png"
+    },
+    "tcgdexId": "bwp-BW91",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5357,6 +6085,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW92.png",
       "large": "https://images.pokemontcg.io/bwp/BW92_hires.png"
+    },
+    "tcgdexId": "bwp-BW92",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5425,6 +6161,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW93.png",
       "large": "https://images.pokemontcg.io/bwp/BW93_hires.png"
+    },
+    "tcgdexId": "bwp-BW93",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5493,6 +6237,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW94.png",
       "large": "https://images.pokemontcg.io/bwp/BW94_hires.png"
+    },
+    "tcgdexId": "bwp-BW94",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5516,6 +6268,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW95.png",
       "large": "https://images.pokemontcg.io/bwp/BW95_hires.png"
+    },
+    "tcgdexId": "bwp-BW95",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5585,6 +6345,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW96.png",
       "large": "https://images.pokemontcg.io/bwp/BW96_hires.png"
+    },
+    "tcgdexId": "bwp-BW96",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5653,6 +6421,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW97.png",
       "large": "https://images.pokemontcg.io/bwp/BW97_hires.png"
+    },
+    "tcgdexId": "bwp-BW97",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5708,6 +6484,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW98.png",
       "large": "https://images.pokemontcg.io/bwp/BW98_hires.png"
+    },
+    "tcgdexId": "bwp-BW98",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5769,6 +6553,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW99.png",
       "large": "https://images.pokemontcg.io/bwp/BW99_hires.png"
+    },
+    "tcgdexId": "bwp-BW99",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5792,6 +6584,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW100.png",
       "large": "https://images.pokemontcg.io/bwp/BW100_hires.png"
+    },
+    "tcgdexId": "bwp-BW100",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -5853,6 +6653,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/bwp/BW101.png",
       "large": "https://images.pokemontcg.io/bwp/BW101_hires.png"
+    },
+    "tcgdexId": "bwp-BW101",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

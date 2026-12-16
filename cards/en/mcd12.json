@@ -64,6 +64,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/1.png",
       "large": "https://images.pokemontcg.io/mcd12/1_hires.png"
+    },
+    "tcgdexId": "2012bw-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -130,6 +138,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/2.png",
       "large": "https://images.pokemontcg.io/mcd12/2_hires.png"
+    },
+    "tcgdexId": "2012bw-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -191,6 +207,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/3.png",
       "large": "https://images.pokemontcg.io/mcd12/3_hires.png"
+    },
+    "tcgdexId": "2012bw-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -255,6 +279,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/4.png",
       "large": "https://images.pokemontcg.io/mcd12/4_hires.png"
+    },
+    "tcgdexId": "2012bw-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -318,6 +350,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/5.png",
       "large": "https://images.pokemontcg.io/mcd12/5_hires.png"
+    },
+    "tcgdexId": "2012bw-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -371,6 +411,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/6.png",
       "large": "https://images.pokemontcg.io/mcd12/6_hires.png"
+    },
+    "tcgdexId": "2012bw-6",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -422,6 +470,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/7.png",
       "large": "https://images.pokemontcg.io/mcd12/7_hires.png"
+    },
+    "tcgdexId": "2012bw-7",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -480,6 +536,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/8.png",
       "large": "https://images.pokemontcg.io/mcd12/8_hires.png"
+    },
+    "tcgdexId": "2012bw-8",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -537,6 +601,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/9.png",
       "large": "https://images.pokemontcg.io/mcd12/9_hires.png"
+    },
+    "tcgdexId": "2012bw-9",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -593,6 +665,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/10.png",
       "large": "https://images.pokemontcg.io/mcd12/10_hires.png"
+    },
+    "tcgdexId": "2012bw-10",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -661,6 +741,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/11.png",
       "large": "https://images.pokemontcg.io/mcd12/11_hires.png"
+    },
+    "tcgdexId": "2012bw-11",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -705,6 +793,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd12/12.png",
       "large": "https://images.pokemontcg.io/mcd12/12_hires.png"
+    },
+    "tcgdexId": "2012bw-12",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

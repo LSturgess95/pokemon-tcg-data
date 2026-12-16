@@ -60,6 +60,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/1.png",
       "large": "https://images.pokemontcg.io/pop8/1_hires.png"
+    },
+    "tcgdexId": "pop8-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -121,6 +129,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/2.png",
       "large": "https://images.pokemontcg.io/pop8/2_hires.png"
+    },
+    "tcgdexId": "pop8-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -186,6 +202,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/3.png",
       "large": "https://images.pokemontcg.io/pop8/3_hires.png"
+    },
+    "tcgdexId": "pop8-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -255,6 +279,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/4.png",
       "large": "https://images.pokemontcg.io/pop8/4_hires.png"
+    },
+    "tcgdexId": "pop8-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -318,6 +350,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/5.png",
       "large": "https://images.pokemontcg.io/pop8/5_hires.png"
+    },
+    "tcgdexId": "pop8-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -384,6 +424,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/6.png",
       "large": "https://images.pokemontcg.io/pop8/6_hires.png"
+    },
+    "tcgdexId": "pop8-6",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -449,6 +497,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/7.png",
       "large": "https://images.pokemontcg.io/pop8/7_hires.png"
+    },
+    "tcgdexId": "pop8-7",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -513,6 +569,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/8.png",
       "large": "https://images.pokemontcg.io/pop8/8_hires.png"
+    },
+    "tcgdexId": "pop8-8",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -534,6 +598,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/9.png",
       "large": "https://images.pokemontcg.io/pop8/9_hires.png"
+    },
+    "tcgdexId": "pop8-9",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -557,6 +629,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/10.png",
       "large": "https://images.pokemontcg.io/pop8/10_hires.png"
+    },
+    "tcgdexId": "pop8-10",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -579,6 +659,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/11.png",
       "large": "https://images.pokemontcg.io/pop8/11_hires.png"
+    },
+    "tcgdexId": "pop8-11",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -599,9 +687,7 @@
     "attacks": [
       {
         "name": "Scratch",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "10",
         "text": ""
@@ -640,6 +726,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/12.png",
       "large": "https://images.pokemontcg.io/pop8/12_hires.png"
+    },
+    "tcgdexId": "pop8-12",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -701,6 +795,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/13.png",
       "large": "https://images.pokemontcg.io/pop8/13_hires.png"
+    },
+    "tcgdexId": "pop8-13",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -728,9 +830,7 @@
     "attacks": [
       {
         "name": "Lively",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Remove 2 damage counters from 1 of your Pokémon."
@@ -759,6 +859,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/14.png",
       "large": "https://images.pokemontcg.io/pop8/14_hires.png"
+    },
+    "tcgdexId": "pop8-14",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -779,9 +887,7 @@
     "attacks": [
       {
         "name": "Peck",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "10",
         "text": ""
@@ -820,6 +926,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/15.png",
       "large": "https://images.pokemontcg.io/pop8/15_hires.png"
+    },
+    "tcgdexId": "pop8-15",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -878,6 +992,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/16.png",
       "large": "https://images.pokemontcg.io/pop8/16_hires.png"
+    },
+    "tcgdexId": "pop8-16",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": true,
+      "wPromo": false
     }
   },
   {
@@ -898,9 +1020,7 @@
     "attacks": [
       {
         "name": "Tackle",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "10",
         "text": ""
@@ -945,6 +1065,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/pop8/17.png",
       "large": "https://images.pokemontcg.io/pop8/17_hires.png"
+    },
+    "tcgdexId": "pop8-17",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

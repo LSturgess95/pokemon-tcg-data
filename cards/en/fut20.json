@@ -56,6 +56,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/fut20/1.png",
       "large": "https://images.pokemontcg.io/fut20/1_hires.png"
+    },
+    "tcgdexId": "fut2020-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -114,6 +122,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/fut20/2.png",
       "large": "https://images.pokemontcg.io/fut20/2_hires.png"
+    },
+    "tcgdexId": "fut2020-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -173,6 +189,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/fut20/3.png",
       "large": "https://images.pokemontcg.io/fut20/3_hires.png"
+    },
+    "tcgdexId": "fut2020-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -231,6 +255,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/fut20/4.png",
       "large": "https://images.pokemontcg.io/fut20/4_hires.png"
+    },
+    "tcgdexId": "fut2020-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -289,6 +321,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/fut20/5.png",
       "large": "https://images.pokemontcg.io/fut20/5_hires.png"
+    },
+    "tcgdexId": "fut2020-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

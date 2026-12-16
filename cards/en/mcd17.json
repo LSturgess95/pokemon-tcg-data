@@ -57,6 +57,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/1.png",
       "large": "https://images.pokemontcg.io/mcd17/1_hires.png"
+    },
+    "tcgdexId": "2017sm-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -109,6 +117,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/2.png",
       "large": "https://images.pokemontcg.io/mcd17/2_hires.png"
+    },
+    "tcgdexId": "2017sm-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -169,6 +185,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/3.png",
       "large": "https://images.pokemontcg.io/mcd17/3_hires.png"
+    },
+    "tcgdexId": "2017sm-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -229,6 +253,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/4.png",
       "large": "https://images.pokemontcg.io/mcd17/4_hires.png"
+    },
+    "tcgdexId": "2017sm-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -296,6 +328,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/5.png",
       "large": "https://images.pokemontcg.io/mcd17/5_hires.png"
+    },
+    "tcgdexId": "2017sm-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -346,6 +386,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/6.png",
       "large": "https://images.pokemontcg.io/mcd17/6_hires.png"
+    },
+    "tcgdexId": "2017sm-6",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -409,6 +457,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/7.png",
       "large": "https://images.pokemontcg.io/mcd17/7_hires.png"
+    },
+    "tcgdexId": "2017sm-7",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -428,9 +484,7 @@
     "attacks": [
       {
         "name": "Fury Swipes",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "10×",
         "text": "Flip 3 coins. This attack does 10 damage for each heads."
@@ -465,6 +519,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/8.png",
       "large": "https://images.pokemontcg.io/mcd17/8_hires.png"
+    },
+    "tcgdexId": "2017sm-8",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -484,9 +546,7 @@
     "attacks": [
       {
         "name": "Spelunk",
-        "cost": [
-
-        ],
+        "cost": [],
         "convertedEnergyCost": 0,
         "damage": "",
         "text": "Look at the top 3 cards of your deck and put them back in any order."
@@ -530,6 +590,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/9.png",
       "large": "https://images.pokemontcg.io/mcd17/9_hires.png"
+    },
+    "tcgdexId": "2017sm-9",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -586,6 +654,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/10.png",
       "large": "https://images.pokemontcg.io/mcd17/10_hires.png"
+    },
+    "tcgdexId": "2017sm-10",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -642,6 +718,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/11.png",
       "large": "https://images.pokemontcg.io/mcd17/11_hires.png"
+    },
+    "tcgdexId": "2017sm-11",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -702,6 +786,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/mcd17/12.png",
       "large": "https://images.pokemontcg.io/mcd17/12_hires.png"
+    },
+    "tcgdexId": "2017sm-12",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

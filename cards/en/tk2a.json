@@ -54,6 +54,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/1.png",
       "large": "https://images.pokemontcg.io/tk2a/1_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-1",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -112,6 +120,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/2.png",
       "large": "https://images.pokemontcg.io/tk2a/2_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-2",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -168,6 +184,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/3.png",
       "large": "https://images.pokemontcg.io/tk2a/3_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-3",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -226,6 +250,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/4.png",
       "large": "https://images.pokemontcg.io/tk2a/4_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-4",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -288,6 +320,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/5.png",
       "large": "https://images.pokemontcg.io/tk2a/5_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-5",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -349,6 +389,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/6.png",
       "large": "https://images.pokemontcg.io/tk2a/6_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-6",
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -397,6 +445,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/7.png",
       "large": "https://images.pokemontcg.io/tk2a/7_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-7",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -419,6 +475,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/8.png",
       "large": "https://images.pokemontcg.io/tk2a/8_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-8",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -441,6 +505,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/9.png",
       "large": "https://images.pokemontcg.io/tk2a/9_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-9",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -462,6 +534,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/10.png",
       "large": "https://images.pokemontcg.io/tk2a/10_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-10",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -480,6 +560,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/11.png",
       "large": "https://images.pokemontcg.io/tk2a/11_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-11",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   },
   {
@@ -498,6 +586,14 @@
     "images": {
       "small": "https://images.pokemontcg.io/tk2a/12.png",
       "large": "https://images.pokemontcg.io/tk2a/12_hires.png"
+    },
+    "tcgdexId": "tk-ex-p-12",
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
     }
   }
 ]

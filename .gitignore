@@ -1,2 +1,5 @@
 cards/en/v1/
 .idea/
+# tools/Hydrator build output
+bin/
+obj/
