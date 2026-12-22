@@ -1,0 +1,14 @@
+{
+  "id": "ecard3",
+  "name": "Skyridge",
+  "series": "E-Card",
+  "code": "SK",
+  "total": 182,
+  "printed_total": 144,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2003/05/12",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/ecard3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ecard3-symbol/symbol"
+}

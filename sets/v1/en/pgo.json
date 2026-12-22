@@ -1,0 +1,14 @@
+{
+  "id": "pgo",
+  "name": "Pokémon GO",
+  "series": "Sword & Shield",
+  "code": "PGO",
+  "total": 88,
+  "printed_total": 78,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2022/07/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/pgo-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/pgo-symbol/symbol"
+}

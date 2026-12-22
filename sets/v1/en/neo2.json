@@ -1,0 +1,14 @@
+{
+  "id": "neo2",
+  "name": "Neo Discovery",
+  "series": "Neo",
+  "code": "N2",
+  "total": 75,
+  "printed_total": 75,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2001/06/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/neo2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo2-symbol/symbol"
+}

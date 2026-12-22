@@ -3,3 +3,6 @@ cards/en/v1/
 # tools/Hydrator build output
 bin/
 obj/
+
+# tools/FullDataCrawler progress log
+tools/FullDataCrawler/crawl.log

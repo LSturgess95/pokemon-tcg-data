@@ -1,0 +1,14 @@
+{
+  "id": "np",
+  "name": "Nintendo Black Star Promos",
+  "series": "NP",
+  "code": "PR-NP",
+  "total": 40,
+  "printed_total": 40,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2003/10/01",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/np-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/np-symbol/symbol"
+}

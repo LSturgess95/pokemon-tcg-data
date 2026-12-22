@@ -1,0 +1,14 @@
+{
+  "id": "base3",
+  "name": "Fossil",
+  "series": "Base",
+  "code": "FO",
+  "total": 62,
+  "printed_total": 62,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "1999/10/10",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/base3-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base3-symbol/symbol"
+}

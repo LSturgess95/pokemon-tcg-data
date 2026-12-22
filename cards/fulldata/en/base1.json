@@ -101,6 +101,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 1,
+    "tcgdexId": "base1-1",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -244,6 +245,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 2,
+    "tcgdexId": "base1-2",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -393,6 +395,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 3,
+    "tcgdexId": "base1-3",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -542,6 +545,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 4,
+    "tcgdexId": "base1-4",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -706,6 +710,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 5,
+    "tcgdexId": "base1-5",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -860,6 +865,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 6,
+    "tcgdexId": "base1-6",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -1003,6 +1009,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 7,
+    "tcgdexId": "base1-7",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -1147,6 +1154,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 8,
+    "tcgdexId": "base1-8",
     "variants": [
       {
         "name": "firstEditionFourthPrintHolofoil",
@@ -1284,6 +1292,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 9,
+    "tcgdexId": "base1-9",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -1428,6 +1437,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 10,
+    "tcgdexId": "base1-10",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -1576,6 +1586,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 11,
+    "tcgdexId": "base1-11",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -1722,6 +1733,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 12,
+    "tcgdexId": "base1-12",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -1882,6 +1894,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 13,
+    "tcgdexId": "base1-13",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -2029,6 +2042,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 14,
+    "tcgdexId": "base1-14",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -2172,6 +2186,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 15,
+    "tcgdexId": "base1-15",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -2320,6 +2335,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 16,
+    "tcgdexId": "base1-16",
     "variants": [
       {
         "name": "firstEditionShadowlessHolofoil",
@@ -2469,6 +2485,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 17,
+    "tcgdexId": "base1-17",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -2617,6 +2634,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 18,
+    "tcgdexId": "base1-18",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -2770,6 +2788,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 19,
+    "tcgdexId": "base1-19",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -2912,6 +2931,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 20,
+    "tcgdexId": "base1-20",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3053,6 +3073,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 21,
+    "tcgdexId": "base1-21",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3203,6 +3224,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 22,
+    "tcgdexId": "base1-22",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3352,6 +3374,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 23,
+    "tcgdexId": "base1-23",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3498,6 +3521,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 24,
+    "tcgdexId": "base1-24",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3647,6 +3671,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 25,
+    "tcgdexId": "base1-25",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3778,6 +3803,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 26,
+    "tcgdexId": "base1-26",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -3925,6 +3951,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 27,
+    "tcgdexId": "base1-27",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4057,6 +4084,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 28,
+    "tcgdexId": "base1-28",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4200,6 +4228,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 29,
+    "tcgdexId": "base1-29",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4346,6 +4375,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 30,
+    "tcgdexId": "base1-30",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4489,6 +4519,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 31,
+    "tcgdexId": "base1-31",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4636,6 +4667,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 32,
+    "tcgdexId": "base1-32",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4781,6 +4813,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 33,
+    "tcgdexId": "base1-33",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -4930,6 +4963,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 34,
+    "tcgdexId": "base1-34",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5070,6 +5104,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 35,
+    "tcgdexId": "base1-35",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5214,6 +5249,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 36,
+    "tcgdexId": "base1-36",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5361,6 +5397,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 37,
+    "tcgdexId": "base1-37",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5506,6 +5543,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 38,
+    "tcgdexId": "base1-38",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5652,6 +5690,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 39,
+    "tcgdexId": "base1-39",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5801,6 +5840,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 40,
+    "tcgdexId": "base1-40",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -5932,6 +5972,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 41,
+    "tcgdexId": "base1-41",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6077,6 +6118,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 42,
+    "tcgdexId": "base1-42",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6206,6 +6248,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 43,
+    "tcgdexId": "base1-43",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6338,6 +6381,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 44,
+    "tcgdexId": "base1-44",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6474,6 +6518,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 45,
+    "tcgdexId": "base1-45",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6615,6 +6660,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 46,
+    "tcgdexId": "base1-46",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6764,6 +6810,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 47,
+    "tcgdexId": "base1-47",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -6898,6 +6945,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 48,
+    "tcgdexId": "base1-48",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7039,6 +7087,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 49,
+    "tcgdexId": "base1-49",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7178,6 +7227,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 50,
+    "tcgdexId": "base1-50",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7310,6 +7360,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 51,
+    "tcgdexId": "base1-51",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7441,6 +7492,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 52,
+    "tcgdexId": "base1-52",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7582,6 +7634,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 53,
+    "tcgdexId": "base1-53",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7727,6 +7780,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 54,
+    "tcgdexId": "base1-54",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -7858,6 +7912,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 55,
+    "tcgdexId": "base1-55",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -8001,6 +8056,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 56,
+    "tcgdexId": "base1-56",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -8138,6 +8194,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 57,
+    "tcgdexId": "base1-57",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -8279,6 +8336,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 58,
+    "tcgdexId": "base1-58",
     "variants": [
       {
         "name": "e3Stamp",
@@ -8490,6 +8548,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 59,
+    "tcgdexId": "base1-59",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -8632,6 +8691,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 60,
+    "tcgdexId": "base1-60",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -8766,6 +8826,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 61,
+    "tcgdexId": "base1-61",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -8902,6 +8963,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 62,
+    "tcgdexId": "base1-62",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9043,6 +9105,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 63,
+    "tcgdexId": "base1-63",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9193,6 +9256,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 64,
+    "tcgdexId": "base1-64",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9324,6 +9388,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 65,
+    "tcgdexId": "base1-65",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9468,6 +9533,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 66,
+    "tcgdexId": "base1-66",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9599,6 +9665,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 67,
+    "tcgdexId": "base1-67",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9731,6 +9798,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 68,
+    "tcgdexId": "base1-68",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9862,6 +9930,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 69,
+    "tcgdexId": "base1-69",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -9972,6 +10041,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 70,
+    "tcgdexId": "base1-70",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10082,6 +10152,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 71,
+    "tcgdexId": "base1-71",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10192,6 +10263,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 72,
+    "tcgdexId": "base1-72",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10302,6 +10374,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 73,
+    "tcgdexId": "base1-73",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10412,6 +10485,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 74,
+    "tcgdexId": "base1-74",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10522,6 +10596,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 75,
+    "tcgdexId": "base1-75",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10632,6 +10707,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 76,
+    "tcgdexId": "base1-76",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10742,6 +10818,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 77,
+    "tcgdexId": "base1-77",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10852,6 +10929,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 78,
+    "tcgdexId": "base1-78",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -10962,6 +11040,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 79,
+    "tcgdexId": "base1-79",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11072,6 +11151,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 80,
+    "tcgdexId": "base1-80",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11182,6 +11262,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 81,
+    "tcgdexId": "base1-81",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11292,6 +11373,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 82,
+    "tcgdexId": "base1-82",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11402,6 +11484,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 83,
+    "tcgdexId": "base1-83",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11512,6 +11595,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 84,
+    "tcgdexId": "base1-84",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11622,6 +11706,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 85,
+    "tcgdexId": "base1-85",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11732,6 +11817,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 86,
+    "tcgdexId": "base1-86",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11842,6 +11928,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 87,
+    "tcgdexId": "base1-87",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -11952,6 +12039,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 88,
+    "tcgdexId": "base1-88",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12062,6 +12150,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 89,
+    "tcgdexId": "base1-89",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12172,6 +12261,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 90,
+    "tcgdexId": "base1-90",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12282,6 +12372,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 91,
+    "tcgdexId": "base1-91",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12392,6 +12483,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 92,
+    "tcgdexId": "base1-92",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12502,6 +12594,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 93,
+    "tcgdexId": "base1-93",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12612,6 +12705,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 94,
+    "tcgdexId": "base1-94",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12722,6 +12816,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 95,
+    "tcgdexId": "base1-95",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12834,6 +12929,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 96,
+    "tcgdexId": "base1-96",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -12944,6 +13040,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 97,
+    "tcgdexId": "base1-97",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -13054,6 +13151,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 98,
+    "tcgdexId": "base1-98",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -13164,6 +13262,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 99,
+    "tcgdexId": "base1-99",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -13274,6 +13373,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 100,
+    "tcgdexId": "base1-100",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -13384,6 +13484,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 101,
+    "tcgdexId": "base1-101",
     "variants": [
       {
         "name": "firstEditionShadowless",
@@ -13494,6 +13595,7 @@
     "language": "English",
     "language_code": "EN",
     "expansion_sort_order": 102,
+    "tcgdexId": "base1-102",
     "variants": [
       {
         "name": "firstEditionShadowless",

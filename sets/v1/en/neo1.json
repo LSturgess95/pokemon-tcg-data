@@ -1,0 +1,14 @@
+{
+  "id": "neo1",
+  "name": "Neo Genesis",
+  "series": "Neo",
+  "code": "N1",
+  "total": 111,
+  "printed_total": 111,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2000/12/16",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/neo1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/neo1-symbol/symbol"
+}

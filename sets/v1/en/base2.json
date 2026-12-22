@@ -1,0 +1,14 @@
+{
+  "id": "base2",
+  "name": "Jungle",
+  "series": "Base",
+  "code": "JU",
+  "total": 64,
+  "printed_total": 64,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "1999/06/16",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/base2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base2-symbol/symbol"
+}

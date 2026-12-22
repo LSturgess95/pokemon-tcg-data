@@ -1,0 +1,14 @@
+{
+  "id": "ex2",
+  "name": "Sandstorm",
+  "series": "EX",
+  "code": "SS",
+  "total": 100,
+  "printed_total": 100,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2003/09/18",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/ex2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ex2-symbol/symbol"
+}

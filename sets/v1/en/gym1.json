@@ -1,0 +1,14 @@
+{
+  "id": "gym1",
+  "name": "Gym Heroes",
+  "series": "Gym",
+  "code": "G1",
+  "total": 132,
+  "printed_total": 132,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2000/08/14",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/gym1-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/gym1-symbol/symbol"
+}

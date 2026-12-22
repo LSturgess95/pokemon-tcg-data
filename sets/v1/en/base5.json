@@ -1,0 +1,14 @@
+{
+  "id": "base5",
+  "name": "Team Rocket",
+  "series": "Base",
+  "code": "TR",
+  "total": 83,
+  "printed_total": 82,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2000/04/24",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/base5-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/base5-symbol/symbol"
+}

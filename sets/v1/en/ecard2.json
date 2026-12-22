@@ -1,0 +1,14 @@
+{
+  "id": "ecard2",
+  "name": "Aquapolis",
+  "series": "E-Card",
+  "code": "AQ",
+  "total": 182,
+  "printed_total": 147,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2003/01/15",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/ecard2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/ecard2-symbol/symbol"
+}

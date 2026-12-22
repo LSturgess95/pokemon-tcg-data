@@ -1,0 +1,14 @@
+{
+  "id": "sv2",
+  "name": "Paldea Evolved",
+  "series": "Scarlet & Violet",
+  "code": "PAL",
+  "total": 279,
+  "printed_total": 193,
+  "language": "English",
+  "language_code": "EN",
+  "release_date": "2023/06/09",
+  "is_online_only": false,
+  "logo": "https://images.scrydex.com/pokemon/sv2-logo/logo",
+  "symbol": "https://images.scrydex.com/pokemon/sv2-symbol/symbol"
+}
