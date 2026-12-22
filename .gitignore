@@ -6,3 +6,9 @@ obj/
 
 # tools/FullDataCrawler progress log
 tools/FullDataCrawler/crawl.log
+
+# Local images
+/images/
+
+# tools/ImageCrawler progress log
+tools/ImageCrawler/crawl.log

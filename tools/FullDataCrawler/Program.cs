@@ -1,5 +1,5 @@
 // Crawls scrydex.com card pages for every set in sets/v1/en and writes
-// cards/fulldata/en/{setId}.json, without prices, marketplaces or pop_reports.
+// cards/v1/en/{setId}.json, without prices, marketplaces or pop_reports.
 //
 // Usage (from the repo root):
 //   dotnet run --project tools/FullDataCrawler -c Release -- [--delay 1.5] [setId ...]
@@ -19,6 +19,7 @@ using System.Net;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
 using Hydrator.Data;
+using Shared;
 
 var delay = TimeSpan.FromSeconds(1.5);
 var onlySets = new List<string>();
@@ -35,7 +36,7 @@ for (var i = 0; i < args.Length; i++)
 }
 
 var root = FindRoot();
-var outDir = Path.Combine(root, "cards", "fulldata", "en");
+var outDir = Path.Combine(root, "cards", "v1", "en");
 Directory.CreateDirectory(outDir);
 using var log = new StreamWriter(Path.Combine(root, "tools", "FullDataCrawler", "crawl.log"), append: true) { AutoFlush = true };
 void Log(string message)
@@ -78,14 +79,15 @@ if (todo.Count == 0) return 0;
 using var cts = new CancellationTokenSource();
 Console.CancelKeyPress += (_, e) => { e.Cancel = true; cts.Cancel(); Log("Ctrl+C: stopping after the current request."); };
 
-var client = new ScrydexClient(delay, Log);
+var http = new ThrottledClient(delay, Log);
+var client = new ScrydexClient(http, Log);
 var saved = new List<string>();
 var incomplete = new List<string>();
 var timer = Stopwatch.StartNew();
 try
 {
     // The expansions index links to every set page.
-    var index = await client.GetAsync("https://scrydex.com/pokemon/expansions", cts.Token)
+    var index = await http.GetStringAsync("https://scrydex.com/pokemon/expansions", cts.Token)
         ?? throw new StopCrawlException("the expansions index returned 404");
     var setLinks = Regex.Matches(index, "href=\"(/pokemon/expansions/[^\"?#]+)[^\"]*\"")
         .Select(m => m.Groups[1].Value).Distinct()
@@ -105,7 +107,7 @@ try
         var cardLinks = new List<string>();
         for (var page = 1; ; page++)
         {
-            var setPage = await client.GetAsync($"https://scrydex.com{setLink}" + (page > 1 ? $"?page={page}" : ""), cts.Token);
+            var setPage = await http.GetStringAsync($"https://scrydex.com{setLink}" + (page > 1 ? $"?page={page}" : ""), cts.Token);
             var newLinks = setPage is null ? [] : Regex.Matches(setPage, "href=\"(/pokemon/cards/[^\"?#]+)[^\"]*\"")
                 .Select(m => m.Groups[1].Value)
                 .Where(l => l[(l.LastIndexOf('/') + 1)..].StartsWith(setId + "-", StringComparison.Ordinal))
@@ -167,7 +169,7 @@ catch (StopCrawlException e)
     Log($"STOPPED: {e.Message}");
 }
 
-Log($"Finished in {timer.Elapsed:h\\h\\ mm\\m}: {saved.Count} sets completed, {client.Requests:N0} requests. " +
+Log($"Finished in {timer.Elapsed:h\\h\\ mm\\m}: {saved.Count} sets completed, {http.Requests:N0} requests. " +
     (incomplete.Count > 0 ? $"Not complete: {string.Join(", ", incomplete)}." : ""));
 return incomplete.Count > 0 || cts.IsCancellationRequested ? 1 : 0;
 
@@ -186,72 +188,17 @@ static string FindRoot()
     throw new InvalidOperationException("Run this from inside the pokemon-tcg-data repo.");
 }
 
-sealed class StopCrawlException(string message) : Exception(message);
-
-sealed class ScrydexClient(TimeSpan delay, Action<string> log)
+sealed class ScrydexClient(ThrottledClient http, Action<string> log)
 {
-    // Waits after a "too many requests", server error or network failure; the run stops after the last one.
-    static readonly TimeSpan[] Backoff = [TimeSpan.FromSeconds(30), TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(2), TimeSpan.FromMinutes(4), TimeSpan.FromMinutes(8)];
     static readonly string[] Removed = ["prices", "marketplaces", "pop_reports"];
     const int MaxConsecutiveCardFailures = 5;
 
-    readonly HttpClient http = CreateHttpClient();
-    DateTime lastRequest = DateTime.MinValue;
     int consecutiveCardFailures;
-
-    public int Requests { get; private set; }
-
-    static HttpClient CreateHttpClient()
-    {
-        var http = new HttpClient(new SocketsHttpHandler { AutomaticDecompression = DecompressionMethods.All })
-        {
-            Timeout = TimeSpan.FromSeconds(60),
-        };
-        http.DefaultRequestHeaders.UserAgent.ParseAdd("Mozilla/5.0");
-        return http;
-    }
-
-    /// <summary>Fetches a page; null on 404. Throws StopCrawlException when Scrydex blocks or keeps failing.</summary>
-    public async Task<string?> GetAsync(string url, CancellationToken ct)
-    {
-        for (var attempt = 0; ; attempt++)
-        {
-            var wait = lastRequest + delay - DateTime.UtcNow;
-            if (wait > TimeSpan.Zero) await Task.Delay(wait, ct);
-            lastRequest = DateTime.UtcNow;
-            Requests++;
-
-            string problem;
-            TimeSpan? retryAfter = null;
-            try
-            {
-                using var response = await http.GetAsync(url, ct);
-                if (response.IsSuccessStatusCode) return await response.Content.ReadAsStringAsync(ct);
-                if (response.StatusCode == HttpStatusCode.NotFound) return null;
-                if (response.StatusCode is HttpStatusCode.Forbidden or HttpStatusCode.Unauthorized)
-                    throw new StopCrawlException($"HTTP {(int)response.StatusCode} for {url}: Scrydex appears to be blocking requests.");
-                if ((int)response.StatusCode != 429 && (int)response.StatusCode < 500)
-                    throw new StopCrawlException($"unexpected HTTP {(int)response.StatusCode} for {url}.");
-                problem = $"HTTP {(int)response.StatusCode}";
-                retryAfter = response.Headers.RetryAfter?.Delta;
-            }
-            catch (Exception e) when (e is HttpRequestException || (e is TaskCanceledException && !ct.IsCancellationRequested))
-            {
-                problem = e is TaskCanceledException ? "timed out" : e.Message;
-            }
-
-            if (attempt >= Backoff.Length)
-                throw new StopCrawlException($"{url} still failing after {Backoff.Length} retries ({problem}).");
-            var pause = retryAfter > Backoff[attempt] ? retryAfter.Value : Backoff[attempt];
-            log($"  {problem} for {url}; waiting {pause.TotalSeconds:0}s before retry {attempt + 1}/{Backoff.Length}.");
-            await Task.Delay(pause, ct);
-        }
-    }
 
     /// <summary>Fetches a card page and returns its API data without prices, marketplaces or pop_reports; null if unavailable.</summary>
     public async Task<JsonNode?> GetCardAsync(string url, string cardId, CancellationToken ct)
     {
-        var page = await GetAsync(url, ct);
+        var page = await http.GetStringAsync(url, ct);
         JsonNode? card = null;
         string problem = "page not found (404)";
         if (page is not null)

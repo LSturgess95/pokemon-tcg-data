@@ -13,6 +13,8 @@
   <ItemGroup>
     <!-- Same JSON formatting as the Hydrator's output. -->
     <Compile Include="..\Hydrator\Data\JsonDataWriter.cs" Link="JsonDataWriter.cs" />
+    <!-- Throttling and retries, shared with ImageCrawler. -->
+    <Compile Include="..\Shared\ThrottledClient.cs" Link="ThrottledClient.cs" />
   </ItemGroup>
 
 </Project>
